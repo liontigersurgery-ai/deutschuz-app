@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="DeutschUz" />
+  <title>DeutschUz — Nemis tilini o‘rganing</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --primary: #1a73e8;
+      --der: #1973e8;
+      --die: #e0386b;
+      --das: #21a65c;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 84px;
+    }
+    .app-shell { max-width: 520px; margin: 0 auto; min-height: 100vh; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(244, 246, 250, 0.9);
+      backdrop-filter: blur(12px);
+      padding: 14px 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+    .logo-box {
+      width: 32px; height: 32px; border-radius: 9px; background: #111;
+      display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 15px;
+    }
+    .logo-box span { color: #f59e0b; }
+    .header-right { display: flex; align-items: center; gap: 8px; }
+    .script-toggle {
+      display: flex; background: #e5e7eb; border-radius: 999px; padding: 3px;
+    }
+    .script-toggle button {
+      border: 0; background: transparent; padding: 4px 10px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; cursor: pointer; color: var(--muted);
+    }
+    .script-toggle button.active { background: #fff; color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .streak-pill {
+      background: #ffedd5; color: #ea580c; font-weight: 700; font-size: 12px;
+      padding: 5px 10px; border-radius: 999px;
+    }
+    main { padding: 16px; }
+    .card {
+      background: var(--card); border-radius: 18px; padding: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 14px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .feature-btn {
+      background: var(--card); border: 0; border-radius: 18px; padding: 16px;
+      text-align: left; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      transition: transform 0.12s;
+    }
+    .feature-btn:active { transform: scale(0.97); }
+    .feature-icon {
+      width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center;
+      font-size: 18px; margin-bottom: 10px;
+    }
+    .feature-title { font-weight: 700; font-size: 15px; margin-bottom: 2px; color: var(--text); }
+    .feature-sub { font-size: 12px; color: var(--muted); }
+    .badge {
+      display: inline-block; padding: 3px 9px; border-radius: 999px;
+      font-size: 11px; font-weight: 700;
+    }
+    .der { background: rgba(25,115,232,0.12); color: var(--der); }
+    .die { background: rgba(224,56,107,0.12); color: var(--die); }
+    .das { background: rgba(33,166,92,0.12); color: var(--das); }
+    .speak-btn {
+      border: 0; background: rgba(26,115,232,0.1); color: var(--primary);
+      width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 15px;
+    }
+    .search-input {
+      width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border);
+      font-size: 15px; margin-bottom: 12px; outline: none; background: #fff;
+    }
+    .progress-bar { height: 8px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin: 10px 0; }
+    .progress-fill { height: 100%; background: var(--primary); border-radius: 999px; transition: width 0.3s; }
+    .flashcard {
+      background: #fff; border-radius: 24px; padding: 28px 20px; min-height: 240px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,0.06); cursor: pointer;
+      margin: 16px 0;
+    }
+    .srs-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .srs-btn {
+      border: 0; padding: 12px 6px; border-radius: 12px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    .primary-btn {
+      width: 100%; border: 0; background: var(--primary); color: #fff;
+      padding: 14px; border-radius: 14px; font-size: 15px; font-weight: 700; cursor: pointer;
+    }
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: rgba(255,255,255,0.94); backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: flex; justify-content: space-around; padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+      max-width: 520px; margin: 0 auto;
+    }
+    .nav-item {
+      border: 0; background: transparent; display: flex; flex-direction: column;
+      align-items: center; gap: 3px; font-size: 11px; color: var(--muted); cursor: pointer;
+      font-weight: 600;
+    }
+    .nav-item.active { color: var(--primary); }
+    .nav-item span.ico { font-size: 19px; }
+  </style>
+</head>
+<body>
+<div class="app-shell">
+  <header>
+    <div class="brand">
+      <div class="logo-box">D<span>U</span></div>
+      <div>DeutschUz</div>
+    </div>
+    <div class="header-right">
+      <div class="script-toggle">
+        <button id="btn-lat" class="active" onclick="setScript('latin')">Lotin</button>
+        <button id="btn-cyr" onclick="setScript('cyrillic')">Кирилл</button>
+      </div>
+      <div class="streak-pill">🔥 <span id="streak-val">1</span></div>
+    </div>
+  </header>
+
+  <main id="app-content"></main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" onclick="switchTab('home', this)"><span class="ico">🏠</span><span data-t="Bosh sahifa">Bosh sahifa</span></button>
+    <button class="nav-item" onclick="switchTab('dict', this)"><span class="ico">📖</span><span data-t="Lug‘at">Lug‘at</span></button>
+    <button class="nav-item" onclick="switchTab('learn', this)"><span class="ico">🗂️</span><span data-t="Yodlash">Yodlash</span></button>
+    <button class="nav-item" onclick="switchTab('grammar', this)"><span class="ico">📘</span><span data-t="Grammatika">Grammatika</span></button>
+    <button class="nav-item" onclick="switchTab('game', this)"><span class="ico">🎮</span><span data-t="O‘yin">O‘yin</span></button>
+  </nav>
+</div>
+
+<script>
+const WORDS = [
+  { id: 'w1', de: 'Tisch', art: 'der', pl: 'die Tische', uz: 'stol', lvl: 'A1', exDe: 'Das Buch liegt auf dem Tisch.', exUz: 'Kitob stol ustida yotibdi.' },
+  { id: 'w2', de: 'Lampe', art: 'die', pl: 'die Lampen', uz: 'lampa, chiroq', lvl: 'A1', exDe: 'Die Lampe ist sehr hell.', exUz: 'Chiroq juda yorug‘.' },
+  { id: 'w3', de: 'Buch', art: 'das', pl: 'die Bücher', uz: 'kitob', lvl: 'A1', exDe: 'Ich lese jeden Tag ein Buch.', exUz: 'Men har kuni bir kitob o‘qiyman.' },
+  { id: 'w4', de: 'Haus', art: 'das', pl: 'die Häuser', uz: 'uy', lvl: 'A1', exDe: 'Unser Haus hat einen Garten.', exUz: 'Uyimizning bog‘i bor.' },
+  { id: 'w5', de: 'Familie', art: 'die', pl: 'die Familien', uz: 'oila', lvl: 'A1', exDe: 'Meine Familie wohnt in Taschkent.', exUz: 'Oilam Toshkentda yashaydi.' },
+  { id: 'w6', de: 'Bahnhof', art: 'der', pl: 'die Bahnhöfe', uz: 'vokzal', lvl: 'A2', exDe: 'Der Zug fährt vom Bahnhof ab.', exUz: 'Poyezd vokzaldan jo‘naydi.' },
+  { id: 'w7', de: 'Ausbildung', art: 'die', pl: 'die Ausbildungen', uz: 'kasbiy ta‘lim', lvl: 'B1', exDe: 'Er macht eine Ausbildung.', exUz: 'U kasbiy ta‘lim olyapti.' },
+  { id: 'w8', de: 'Vertrag', art: 'der', pl: 'die Verträge', uz: 'shartnoma', lvl: 'B1', exDe: 'Bitte unterschreiben Sie den Vertrag.', exUz: 'Shartnomaga imzo qo‘ying.' },
+  { id: 'w9', de: 'Wasser', art: 'das', pl: '', uz: 'suv', lvl: 'A1', exDe: 'Ein Glas Wasser, bitte.', exUz: 'Bir stakan suv, iltimos.' },
+  { id: 'w10', de: 'Arzt', art: 'der', pl: 'die Ärzte', uz: 'shifokor', lvl: 'A2', exDe: 'Ich gehe morgen zum Arzt.', exUz: 'Ertaga shifokorga boraman.' }
+];
+
+const GRAMMAR = [
+  { num: 1, lvl: 'A1', title: 'Artikl: der, die, das', rule: 'Nemis tilida otlar 3 jinsga bo‘linadi: der (mujskoy), die (jenskiy), das (sredniy). Yangi so‘zni doim artikli bilan yodlang!' },
+  { num: 2, lvl: 'A1', title: 'sein va haben fe‘llari', rule: 'ich bin / habe, du bist / hast, er/sie/es ist / hat, wir sind / haben.' },
+  { num: 3, lvl: 'A2', title: 'Nominativ va Akkusativ', rule: 'Akkusativda faqat der artikli den ga o‘zgaradi (Ich sehe den Tisch).' },
+  { num: 4, lvl: 'B1', title: 'Perfekt (O‘tgan zamon)', rule: 'haben yoki sein + Partizip II (Ich habe Deutsch gelernt).' }
+];
+
+let state = {
+  tab: 'home',
+  script: localStorage.getItem('du_script') || 'latin',
+  xp: Number(localStorage.getItem('du_xp') || 0),
+  today: Number(localStorage.getItem('du_today') || 0),
+  goal: 10,
+  cardIdx: 0,
+  flipped: false,
+  gameIdx: 0,
+  gameScore: 0,
+  gameMsg: '',
+  query: ''
+};
+
+function toCyr(str) {
+  if (state.script === 'latin') return str;
+  const multi = [
+    ['O‘','Ў'],['o‘','ў'],['G‘','Ғ'],['g‘','ғ'],['Sh','Ш'],['sh','ш'],
+    ['Ch','Ч'],['ch','ч'],['Ng','Нг'],['ng','нг'],['Ya','Я'],['ya','я'],
+    ['Yo','Ё'],['yo','ё'],['Yu','Ю'],['yu','ю'],['Ye','Е'],['ye','е']
+  ];
+  let s = str;
+  for (const [a, b] of multi) s = s.split(a).join(b);
+  const map = {A:'А',a:'а',B:'Б',b:'б',D:'Д',d:'д',E:'Э',e:'э',F:'Ф',f:'ф',G:'Г',g:'г',H:'Ҳ',h:'ҳ',I:'И',i:'и',J:'Ж',j:'ж',K:'К',k:'к',L:'Л',l:'л',M:'М',m:'м',N:'Н',n:'н',O:'О',o:'о',P:'П',p:'п',Q:'Қ',q:'қ',R:'Р',r:'р',S:'С',s:'с',T:'Т',t:'т',U:'У',u:'у',V:'В',v:'в',X:'Х',x:'х',Y:'Й',y:'й',Z:'З',z:'з'};
+  return [...s].map(c => map[c] || c).join('');
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE';
+  u.rate = 0.92;
+  window.speechSynthesis.speak(u);
+}
+
+function setScript(s) {
+  state.script = s;
+  localStorage.setItem('du_script', s);
+  document.getElementById('btn-lat').classList.toggle('active', s === 'latin');
+  document.getElementById('btn-cyr').classList.toggle('active', s === 'cyrillic');
+  document.querySelectorAll('[data-t]').forEach(el => el.textContent = toCyr(el.dataset.t));
+  render();
+}
+
+function switchTab(tab, btn) {
+  state.tab = tab;
+  document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  render();
+}
+
+function render() {
+  const root = document.getElementById('app-content');
+  if (state.tab === 'home') {
+    const pct = Math.min(100, (state.today / state.goal) * 100);
+    const w = WORDS[0];
+    root.innerHTML = `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <b>${toCyr('Kunlik maqsad')}</b>
+          <span style="color:var(--primary);font-weight:700">${state.today}/${state.goal} ${toCyr('so‘z')}</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+        <div style="font-size:12px;color:var(--muted)">XP: ${state.xp}</div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:14px">
+        <button class="feature-btn" onclick="switchTab('dict', document.querySelectorAll('.nav-item')[1])">
+          <div class="feature-icon" style="background:#dbeafe">📖</div>
+          <div class="feature-title">${toCyr('Lug‘at')}</div>
+          <div class="feature-sub">${toCyr('So‘zlar va talaffuz')}</div>
+        </button>
+        <button class="feature-btn" onclick="switchTab('learn', document.querySelectorAll('.nav-item')[2])">
+          <div class="feature-icon" style="background:#dcfce7">🗂️</div>
+          <div class="feature-title">${toCyr('So‘z yodlash')}</div>
+          <div class="feature-sub">${toCyr('3D kartochkalar')}</div>
+        </button>
+        <button class="feature-btn" onclick="switchTab('grammar', document.querySelectorAll('.nav-item')[3])">
+          <div class="feature-icon" style="background:#ffedd5">📘</div>
+          <div class="feature-title">${toCyr('Grammatika')}</div>
+          <div class="feature-sub">${toCyr('A1–B1 qoidalar')}</div>
+        </button>
+        <button class="feature-btn" onclick="switchTab('game', document.querySelectorAll('.nav-item')[4])">
+          <div class="feature-icon" style="background:#f3e8ff">🎮</div>
+          <div class="feature-title">${toCyr('der·die·das')}</div>
+          <div class="feature-sub">${toCyr('Artikl o‘yini')}</div>
+        </button>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+          <b>${toCyr('Kun so‘zi')}</b>
+          <span class="badge der">${w.lvl}</span>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <span class="badge ${w.art}">${w.art}</span>
+            <span style="font-size:22px;font-weight:800;margin-left:6px">${w.de}</span>
+            <div style="margin-top:4px;color:var(--muted)">${toCyr(w.uz)}</div>
+          </div>
+          <button class="speak-btn" onclick="speak('${w.art} ${w.de}')">🔊</button>
+        </div>
+        <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:13px">
+          <div>${w.exDe}</div>
+          <div style="color:var(--muted);font-size:12px">${toCyr(w.exUz)}</div>
+        </div>
+      </div>
+    `;
+  } else if (state.tab === 'dict') {
+    const q = state.query.toLowerCase();
+    const list = WORDS.filter(w => !q || w.de.toLowerCase().includes(q) || w.uz.toLowerCase().includes(q));
+    root.innerHTML = `
+      <input class="search-input" placeholder="${toCyr('Nemischa yoki o‘zbekcha qidiring...')}" value="${state.query}" oninput="state.query=this.value;render()" />
+      ${list.map(w => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <span class="badge ${w.art}">${w.art}</span>
+              <b style="font-size:17px;margin-left:6px">${w.de}</b>
+              <span style="font-size:11px;color:var(--muted);margin-left:6px">${w.lvl}</span>
+            </div>
+            <button class="speak-btn" onclick="speak('${w.art} ${w.de}')">🔊</button>
+          </div>
+          <div style="margin:6px 0;font-weight:500">${toCyr(w.uz)}</div>
+          <div style="font-size:12px;color:var(--muted)">${w.exDe} — ${toCyr(w.exUz)}</div>
+        </div>
+      `).join('')}
+    `;
+  } else if (state.tab === 'learn') {
+    const w = WORDS[state.cardIdx % WORDS.length];
+    root.innerHTML = `
+      <div class="flashcard" onclick="state.flipped=!state.flipped;render()">
+        ${!state.flipped ? `
+          <span class="badge ${w.art}" style="margin-bottom:10px">${w.art}</span>
+          <div style="font-size:32px;font-weight:800">${w.de}</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:12px">${toCyr('Tarjimasini ko‘rish uchun bosing')}</div>
+        ` : `
+          <div style="font-size:24px;font-weight:800;margin-bottom:8px">${toCyr(w.uz)}</div>
+          ${w.pl ? `<div style="font-size:13px;color:var(--muted);margin-bottom:10px">${toCyr('Ko‘plik')}: ${w.pl}</div>` : ''}
+          <div style="font-size:14px">${w.exDe}</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px">${toCyr(w.exUz)}</div>
+        `}
+      </div>
+      ${state.flipped ? `
+        <div class="srs-row">
+          <button class="srs-btn" style="background:#fee2e2;color:#dc2626" onclick="rateCard(1)">${toCyr('Qayta')}</button>
+          <button class="srs-btn" style="background:#ffedd5;color:#ea580c" onclick="rateCard(2)">${toCyr('Qiyin')}</button>
+          <button class="srs-btn" style="background:#dbeafe;color:#2563eb" onclick="rateCard(3)">${toCyr('Yaxshi')}</button>
+          <button class="srs-btn" style="background:#dcfce7;color:#16a34a" onclick="rateCard(4)">${toCyr('Oson')}</button>
+        </div>
+      ` : `<button class="primary-btn" onclick="speak('${w.art} ${w.de}')">🔊 ${toCyr('Talaffuzni eshitish')}</button>`}
+    `;
+  } else if (state.tab === 'grammar') {
+    root.innerHTML = GRAMMAR.map(g => `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+          <b>${g.num}. ${toCyr(g.title)}</b>
+          <span class="badge der">${g.lvl}</span>
+        </div>
+        <div style="font-size:14px;color:var(--muted);line-height:1.5">${toCyr(g.rule)}</div>
+      </div>
+    `).join('');
+  } else if (state.tab === 'game') {
+    const w = WORDS[state.gameIdx % WORDS.length];
+    root.innerHTML = `
+      <div class="card" style="text-align:center;padding:28px 16px">
+        <div style="font-size:13px;color:var(--muted);margin-bottom:8px">${toCyr('Ball')}: <b>${state.gameScore}</b></div>
+        <div style="font-size:34px;font-weight:800">${w.de}</div>
+        <div style="font-size:16px;color:var(--muted);margin:6px 0 14px">${toCyr(w.uz)}</div>
+        ${state.gameMsg ? `<div style="font-weight:700;margin-bottom:12px;color:${state.gameMsg.includes('To‘g‘ri') ? '#16a34a' : '#dc2626'}">${toCyr(state.gameMsg)}</div>` : ''}
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+          <button class="srs-btn der" style="padding:16px" onclick="checkArt('der')">der</button>
+          <button class="srs-btn die" style="padding:16px" onclick="checkArt('die')">die</button>
+          <button class="srs-btn das" style="padding:16px" onclick="checkArt('das')">das</button>
+        </div>
+      </div>
+    `;
+  }
+}
+
+function rateCard(q) {
+  state.today++;
+  state.xp += q * 5;
+  localStorage.setItem('du_today', state.today);
+  localStorage.setItem('du_xp', state.xp);
+  state.flipped = false;
+  state.cardIdx++;
+  render();
+}
+
+function checkArt(art) {
+  const w = WORDS[state.gameIdx % WORDS.length];
+  if (art === w.art) {
+    state.gameScore += 10;
+    state.xp += 10;
+    state.gameMsg = 'To‘g‘ri! +10 XP';
+  } else {
+    state.gameMsg = `Xato! To‘g‘ri: ${w.art} ${w.de}`;
+  }
+  localStorage.setItem('du_xp', state.xp);
+  render();
+  setTimeout(() => { state.gameMsg = ''; state.gameIdx++; render(); }, 900);
+}
+
+render();
+</script>
+</body>
+</html>
