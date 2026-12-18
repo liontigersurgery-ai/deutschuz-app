@@ -319,8 +319,33 @@ let state = {
   gameScore: 0,
   gameMsg: '',
   query: '',
-  quizAns: {}
+  quizAns: {},
+  onlineResult: null,
+  onlineLoading: false
 };
+
+async function searchOnline(q) {
+  if (!q || q.trim().length < 2) return;
+  state.onlineLoading = true;
+  state.onlineResult = null;
+  render();
+  try {
+    // Detect if likely German or Uzbek
+    const resDeUz = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=de|uz`);
+    const dataDeUz = await resDeUz.json();
+    const resUzDe = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=uz|de`);
+    const dataUzDe = await resUzDe.json();
+    state.onlineResult = {
+      query: q,
+      deToUz: dataDeUz?.responseData?.translatedText || "",
+      uzToDe: dataUzDe?.responseData?.translatedText || ""
+    };
+  } catch (e) {
+    state.onlineResult = { query: q, error: true };
+  }
+  state.onlineLoading = false;
+  render();
+}
 
 function toCyr(str) {
   if (state.script === 'latin') return str;
@@ -449,7 +474,21 @@ function render() {
       (!q || w.de.toLowerCase().includes(q) || w.uz.toLowerCase().includes(q))
     );
     root.innerHTML = `
-      <input class="search-input" placeholder="${toCyr('Nemischa yoki o‘zbekcha qidiring...')}" value="${state.query}" oninput="state.query=this.value;render()" />
+      <div style="display:flex;gap:8px;margin-bottom:10px">
+        <input class="search-input" style="margin-bottom:0" placeholder="${toCyr('Nemischa yoki o‘zbekcha qidiring...')}" value="${state.query}" oninput="state.query=this.value;render()" onkeydown="if(event.key==='Enter')searchOnline(this.value)" />
+        <button class="lvl-chip active" style="border-radius:14px;padding:0 14px" onclick="searchOnline(state.query)">🔍</button>
+      </div>
+      ${state.onlineLoading ? `<div class="card" style="text-align:center;color:var(--muted)">${toCyr('Online qidirilmoqda...')}</div>` : ''}
+      ${state.onlineResult && !state.onlineResult.error ? `
+        <div class="card" style="border:1.5px solid var(--primary)">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <span class="badge der">Online (Bepul)</span>
+            <button class="speak-btn" onclick="speak('${state.onlineResult.query.replace(/'/g, "")}')">🔊</button>
+          </div>
+          <div><b>DE → UZ:</b> ${toCyr(state.onlineResult.deToUz)}</div>
+          <div style="margin-top:4px"><b>UZ → DE:</b> ${state.onlineResult.uzToDe}</div>
+        </div>
+      ` : ''}
       ${renderLevelChips(state.lvlFilter, 'setDictLvl')}
       ${state.topicFilter !== 'Hammasi' ? `<div style="margin-bottom:8px"><button class="lvl-chip active" onclick="state.topicFilter='Hammasi';render()">✕ ${toCyr(state.topicFilter)}</button></div>` : ''}
       ${list.map(w => `
