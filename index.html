@@ -404,6 +404,22 @@ function answerQuiz(key, idx, ans) {
 }
 
 
+
+function getDetailedRule(g) {
+  const details = {
+    "A1_1": "Nemis alifbosida 26 ta asosiy harf va 4 ta maxsus belgi bor: <b>ä, ö, ü, ß</b>.<br><br>• <b>ei</b> → <i>ay</i> (mein = mayn)<br>• <b>ie</b> → cho‘ziq <i>i:</i> (wie = vi:)<br>• <b>eu / äu</b> → <i>oy</i> (Deutsch = doych)<br>• <b>sch</b> → <i>sh</i> (Schule = shule)<br>• <b>ch</b> → <i>x</i> yoki yumshoq <i>h</i> (ich = ix, Buch = bux)<br>• <b>sp / st</b> so‘z boshida → <i>shp / sht</i> (Sport = shport, Stadt = shtadt)",
+    "A1_2": "Nemis tilida shaxs olmoshlari:<br><br>• <b>ich</b> — men<br>• <b>du</b> — sen<br>• <b>er / sie / es</b> — u (erkak / ayol / o‘rta jins)<br>• <b>wir</b> — biz<br>• <b>ihr</b> — sizlar (ko‘plik, norasmiy)<br>• <b>sie</b> — ular<br>• <b>Sie</b> — Siz (rasmiy, har doim katta harf bilan yoziladi)",
+    "A1_3": "<b>sein</b> (bo‘lmoq) va <b>haben</b> (ega bo‘lmoq) — eng muhim ikki fe‘l:<br><br>• <b>ich</b> bin / habe<br>• <b>du</b> bist / hast<br>• <b>er/sie/es</b> ist / hat<br>• <b>wir</b> sind / haben<br>• <b>ihr</b> seid / habt<br>• <b>sie/Sie</b> sind / haben<br><br>Misol: <i>Ich bin Student. Ich habe ein Buch.</i>",
+    "A1_5": "Nemis tilida har bir otning 3 ta jinsidan biri bo‘ladi:<br><br>• <b>der</b> (mujskoy / erkak jinsi) — noaniq: <b>ein</b> (der Tisch → ein Tisch)<br>• <b>die</b> (jenskiy / ayol jinsi) — noaniq: <b>eine</b> (die Lampe → eine Lampe)<br>• <b>das</b> (sredniy / o‘rta jins) — noaniq: <b>ein</b> (das Buch → ein Buch)<br><br>Ko‘plikda barcha otlar <b>die</b> artiklini oladi, noaniq artikl esa ishlatilmaydi.",
+    "A2_1": "<b>Perfekt</b> — og‘zaki nutqda eng ko‘p ishlatiladigan o‘tgan zamon.<br><br><b>Formula:</b> <code>haben / sein (2-o‘rinda) + ... + Partizip II (gap oxirida)</code><br><br>1. <b>haben</b> bilan: ko‘pchilik fe‘llar (lernen → gelernt, machen → gemacht, schreiben → geschrieben).<br><i>Misol: Ich habe gestern Deutsch gelernt.</i><br><br>2. <b>sein</b> bilan: harakat va holat o‘zgarishi fe‘llari (gehen → gegangen, fahren → gefahren, fliegen → geflogen, sein → gewesen).<br><i>Misol: Er ist nach Berlin geflogen.</i>",
+    "A2_2": "<b>Dativ</b> (Jo‘nalish kelishigi: <i>Kimga? Qayerda?</i>):<br><br>• <b>der → dem</b> (einem)<br>• <b>die → der</b> (einer)<br>• <b>das → dem</b> (einem)<br>• <b>ko‘plik die → den</b> (+ ot oxiriga <b>-n</b> qo‘shiladi)<br><br>Dativ talab qiluvchi fe‘llar: <i>helfen, danken, gehören, gefallen, schmecken</i>.",
+    "B1_4": "<b>Passiv</b> (Majhul nisbat) — harakatni kim bajarganidan ko‘ra, <b>harakatning o‘zi</b> muhim bo‘lganda ishlatiladi.<br><br><b>Formula (Präsens):</b> <code>werden (tuslangan) + ... + Partizip II</code><br><i>Misol: Das Haus wird gebaut. (Uy qurilmoqda.)</i><br><br><b>Präteritum Passiv:</b> <code>wurde + ... + Partizip II</code><br><i>Misol: Der Vertrag wurde gestern unterschrieben.</i>"
+  };
+  const key = `${g.lvl}_${g.num}`;
+  if (details[key]) return details[key];
+  return `<b>${toCyr(g.title)}</b> (${g.lvl} daraja)<br><br><b>Asosiy qoida:</b> ${getDetailedRule(g)}<br><br><b>Eslab qoling:</b> Nemis tilida gap tuzishda tuslangan fe‘l darak gapda 2-o‘rinda, ergash gaplarda esa gap oxirida turadi. Quyidagi 20 ta misolni ovozli talaffuz bilan mashq qiling!`;
+}
+
 function getExamplesForLesson(g) {
   const base = [
     ["Ich lerne jeden Tag Deutsch.", "Men har kuni nemis tilini o‘rganaman."],
