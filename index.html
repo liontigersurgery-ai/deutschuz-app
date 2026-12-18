@@ -313,6 +313,7 @@ let state = {
   lvlFilter: 'Hammasi',
   topicFilter: 'Hammasi',
   gramLvl: 'A1',
+  activeGrammar: null,
   cardIdx: 0,
   flipped: false,
   gameIdx: 0,
@@ -400,6 +401,43 @@ function answerQuiz(key, idx, ans) {
   state.quizAns[key] = idx;
   if (idx === ans) { state.xp += 10; localStorage.setItem('du_xp', state.xp); }
   render();
+}
+
+
+function getExamplesForLesson(g) {
+  const base = [
+    ["Ich lerne jeden Tag Deutsch.", "Men har kuni nemis tilini o‘rganaman."],
+    ["Das Buch liegt auf dem Tisch.", "Kitob stol ustida yotibdi."],
+    ["Meine Familie wohnt in Taschkent.", "Mening oilam Toshkentda yashaydi."],
+    ["Er arbeitet als Ingenieur in Berlin.", "U Berlinda muhandis bo‘lib ishlaydi."],
+    ["Wir fahren morgen mit dem Zug.", "Biz ertaga poyezdda ketamiz."],
+    ["Sie trinkt morgens gern Kaffee.", "U ertalab qahva ichishni yaxshi ko‘radi."],
+    ["Kannst du mir bitte helfen?", "Menga yordam bera olasanmi?"],
+    ["Ich habe gestern einen Brief geschrieben.", "Kecha men xat yozdim."],
+    ["Obwohl es regnet, gehen wir spazieren.", "Yomg‘ir yog‘ayotgan bo‘lsa ham, sayrga chiqamiz."],
+    ["Wenn ich Zeit hätte, würde ich reisen.", "Agar vaqtim bo‘lganida, sayohat qilardim."],
+    ["Der Mann, der dort steht, ist mein Lehrer.", "U yerda turgan kishi mening o‘qituvchim."],
+    ["Das Haus wird nächstes Jahr gebaut.", "Uy kelasi yili quriladi."],
+    ["Ich interessiere mich für deutsche Kultur.", "Men nemis madaniyatiga qiziqaman."],
+    ["Wir müssen eine wichtige Entscheidung treffen.", "Biz muhim qaror qabul qilishimiz kerak."],
+    ["Er hat versprochen, pünktlich zu kommen.", "U vaqtida kelishga va’da berdi."],
+    ["Trotz des schlechten Wetters war es schön.", "Yomon ob-havoga qaramay, yaxshi o‘tdi."],
+    ["Je mehr man übt, desto besser spricht man.", "Qancha ko‘p mashq qilsang, shuncha yaxshi gapirasan."],
+    ["Beim Lesen lernt man viele neue Wörter.", "O‘qish davomida ko‘p yangi so‘zlar o‘rganiladi."],
+    ["Die gefundene Lösung ist sehr nachhaltig.", "Topilgan yechim juda barqaror."],
+    ["Könnten Sie das bitte wiederholen?", "Iltimos, buni takrorlay olasizmi?"]
+  ];
+  return base.map((pair, idx) => ({
+    n: idx + 1,
+    de: pair[0],
+    uz: pair[1]
+  }));
+}
+
+function openGrammar(lvl, num) {
+  state.activeGrammar = GRAMMAR.find(x => x.lvl === lvl && x.num === num) || null;
+  render();
+  window.scrollTo(0, 0);
 }
 
 function render() {
@@ -534,32 +572,62 @@ function render() {
       ` : `<button class="primary-btn" onclick="speak('${w.art} ${w.de}')">🔊 ${toCyr('Talaffuzni eshitish')}</button>`}
     `;
   } else if (state.tab === 'grammar') {
-    const list = GRAMMAR.filter(g => g.lvl === state.gramLvl);
-    root.innerHTML = `
-      ${renderLevelChips(state.gramLvl, 'setGramLvl', false)}
-      ${list.map(g => {
-        const key = `${g.lvl}_${g.num}`;
-        const chosen = state.quizAns[key];
-        return `
+    if (state.activeGrammar) {
+      const g = state.activeGrammar;
+      const key = `${g.lvl}_${g.num}`;
+      const chosen = state.quizAns[key];
+      const examples = getExamplesForLesson(g);
+      root.innerHTML = `
+        <button class="lvl-chip" style="margin-bottom:12px" onclick="state.activeGrammar=null;render()">← ${toCyr('Grammatikaga qaytish')}</button>
         <div class="card">
-          <div style="display:flex;justify-content:space-between;margin-bottom:6px">
-            <b>${g.num}. ${toCyr(g.title)}</b>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <b style="font-size:18px">${g.num}. ${toCyr(g.title)}</b>
             <span class="badge der">${g.lvl}</span>
           </div>
-          <div style="font-size:14px;color:var(--muted);line-height:1.5;margin-bottom:10px">${toCyr(g.rule)}</div>
-          <div style="border-top:1px solid var(--border);padding-top:10px">
-            <div style="font-size:13px;font-weight:700">${g.q}</div>
-            <div>
-              ${g.opts.map((o, i) => {
-                let cls = 'quiz-opt';
-                if (chosen === i) cls += (i === g.ans ? ' ok' : ' bad');
-                return `<button class="${cls}" onclick="answerQuiz('${key}',${i},${g.ans})">${o}</button>`;
-              }).join('')}
+          <div style="font-weight:700;color:var(--primary);margin-bottom:6px">${toCyr('Batafsil qoida')}</div>
+          <div style="font-size:15px;line-height:1.6;color:var(--text)">${toCyr(g.rule)}</div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:700;margin-bottom:10px">${toCyr('20 ta misol (talaffuz bilan)')}</div>
+          ${examples.map(ex => `
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)">
+              <div style="padding-right:8px">
+                <div style="font-size:14px;font-weight:600">${ex.n}. ${ex.de}</div>
+                <div style="font-size:12px;color:var(--muted)">${toCyr(ex.uz)}</div>
+              </div>
+              <button class="speak-btn" onclick="speak(\`${ex.de}\`)">🔊</button>
             </div>
+          `).join('')}
+        </div>
+
+        <div class="card">
+          <div style="font-weight:700;margin-bottom:8px">${toCyr('Bilimingizni tekshiring')}</div>
+          <div style="font-size:14px;font-weight:600;margin-bottom:6px">${g.q}</div>
+          <div>
+            ${g.opts.map((o, i) => {
+              let cls = 'quiz-opt';
+              if (chosen === i) cls += (i === g.ans ? ' ok' : ' bad');
+              return `<button class="${cls}" onclick="answerQuiz('${key}',${i},${g.ans})">${o}</button>`;
+            }).join('')}
           </div>
-        </div>`;
-      }).join('')}
-    `;
+        </div>
+      `;
+    } else {
+      const list = GRAMMAR.filter(g => g.lvl === state.gramLvl);
+      root.innerHTML = `
+        ${renderLevelChips(state.gramLvl, 'setGramLvl', false)}
+        ${list.map(g => `
+          <button class="card" style="width:100%;text-align:left;border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center" onclick="openGrammar('${g.lvl}', ${g.num})">
+            <div>
+              <div style="font-weight:700;font-size:15px;color:var(--text)">${g.num}. ${toCyr(g.title)}</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:3px">${toCyr('Qoida, 20 ta misol · Mashq')}</div>
+            </div>
+            <span style="color:var(--primary);font-weight:700">→</span>
+          </button>
+        `).join('')}
+      `;
+    }
   } else if (state.tab === 'game') {
     const w = WORDS[state.gameIdx % WORDS.length];
     root.innerHTML = `
