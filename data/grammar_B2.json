@@ -1,0 +1,1586 @@
+[
+  {
+    "num": 1,
+    "lvl": "B2",
+    "title": "Passiv: barcha zamonlar va holat passivi",
+    "explanation": "<b>Majhul nisbat (Passiv)</b> ikki turga bo‘linadi: <b>Vorgangspassiv</b> (jarayon — <i>werden + Partizip II</i>) va <b>Zustandspassiv</b> (holat/natija — <i>sein + Partizip II</i>).<br><br><b>Vorgangspassiv barcha zamonlarda:</b><br><table border=\"1\"><tr><th>Zamon</th><th>Formula</th><th>Misol</th></tr><tr><td>Präsens</td><td>wird + PII</td><td>Die Tür <b>wird</b> geöffnet.</td></tr><tr><td>Präteritum</td><td>wurde + PII</td><td>Die Tür <b>wurde</b> geöffnet.</td></tr><tr><td>Perfekt</td><td>ist + PII + worden</td><td>Die Tür <b>ist</b> geöffnet <b>worden</b>.</td></tr><tr><td>Plusquamperfekt</td><td>war + PII + worden</td><td>Die Tür <b>war</b> geöffnet <b>worden</b>.</td></tr><tr><td>Futur I</td><td>wird + PII + werden</td><td>Die Tür <b>wird</b> geöffnet <b>werden</b>.</td></tr></table><br><b>Diqqat:</b> Perfekt Passivda <i>geworden</i> emas, doim <b>worden</b> ishlatiladi!<br><br><b>Zustandspassiv (Holat passivi):</b> harakat tugaganidan keyingi natijani ko‘rsatadi: <i>Die Tür <b>ist</b> geöffnet</i> (Eshik ochiq turibdi). <i>Das Geschäft <b>war</b> geschlossen</i>.<br><br><b>Bajaruvchi:</b> jonli shaxs → <b>von + Dativ</b>; vosita/sabab → <b>durch + Akkusativ</b>.<br><br><b>Maslahat:</b> Agar «hozir qanday holatda?» savoliga javob bersa — <i>sein + PII</i> (Zustandspassiv), «kimdir bajaryapti» bo‘lsa — <i>werden + PII</i> ishlating.",
+    "examples": [
+      {
+        "de": "Die Brücke wird gerade repariert.",
+        "uz": "Ko‘prik hozir ta’mirlanmoqda."
+      },
+      {
+        "de": "Das Museum wurde im Jahr 1990 eröffnet.",
+        "uz": "Muzey 1990-yilda ochilgan."
+      },
+      {
+        "de": "Der Brief ist bereits abgeschickt worden.",
+        "uz": "Xat allaqachon jo‘natib yuborildi."
+      },
+      {
+        "de": "Die Rechnung war schon bezahlt worden.",
+        "uz": "Hisob allaqachon to‘lab qo‘yilgan edi."
+      },
+      {
+        "de": "Das neue Gesetz wird bald verabschiedet werden.",
+        "uz": "Yangi qonun tez orada qabul qilinadi."
+      },
+      {
+        "de": "Das Fenster ist seit einer Stunde geöffnet.",
+        "uz": "Deraza bir soatdan beri ochiq turibdi."
+      },
+      {
+        "de": "Der Laden war am Sonntag geschlossen.",
+        "uz": "Do‘kon yakshanba kuni yopiq edi."
+      },
+      {
+        "de": "Der Patient wird von einem erfahrenen Arzt untersucht.",
+        "uz": "Bemor tajribali shifokor tomonidan tekshirilmoqda."
+      },
+      {
+        "de": "Die Stadt wurde durch ein Erdbeben zerstört.",
+        "uz": "Shahar zilzila natijasida vayron bo‘ldi."
+      },
+      {
+        "de": "Alle Aufgaben sind pünktlich erledigt worden.",
+        "uz": "Barcha vazifalar o‘z vaqtida bajarildi."
+      },
+      {
+        "de": "Das Essen ist schon fertig gekocht.",
+        "uz": "Ovqat allaqachon pishirilgan (tayyor)."
+      },
+      {
+        "de": "Die Straße wird wegen Bauarbeiten gesperrt.",
+        "uz": "Yo‘l qurilish ishlari sababli yopiladi."
+      },
+      {
+        "de": "Die E-Mail wurde sofort beantwortet.",
+        "uz": "Elektron xatga darhol javob berildi."
+      },
+      {
+        "de": "Der Vertrag muss von beiden Seiten unterschrieben werden.",
+        "uz": "Shartnoma har ikki tomon tomonidan imzolanishi kerak."
+      },
+      {
+        "de": "Das Zimmer ist frisch gestrichen.",
+        "uz": "Xona yangi bo‘yalgan (holat)."
+      },
+      {
+        "de": "Viele Bäume wurden im Park gepflanzt.",
+        "uz": "Bog‘da ko‘plab daraxtlar ekildi."
+      },
+      {
+        "de": "Der Fehler ist rechtzeitig bemerkt worden.",
+        "uz": "Xato o‘z vaqtida payqaldi."
+      },
+      {
+        "de": "Die Gäste werden am Flughafen abgeholt.",
+        "uz": "Mehmonlar aeroportda kutib olinadi."
+      },
+      {
+        "de": "Das Formular war falsch ausgefüllt worden.",
+        "uz": "Anketa noto‘g‘ri to‘ldirilgan edi."
+      },
+      {
+        "de": "Am Abend sind alle Geschäfte geschlossen.",
+        "uz": "Kechqurun barcha do‘konlar yopiq bo‘ladi."
+      }
+    ]
+  },
+  {
+    "num": 2,
+    "lvl": "B2",
+    "title": "Passivning o‘rnini bosuvchi shakllar",
+    "explanation": "B2 darajada «werden + Partizip II» o‘rniga ma’no jihatdan boyroq <b>Passiversatzformen</b> (Passiv o‘rnini bosuvchi shakllar) ishlatiladi. Ular ko‘pincha <i>können, müssen, sollen</i> ma’nolarini ham o‘z ichiga oladi.<br><br><b>4 ta asosiy shakl:</b><ul><li><b>1) sein + zu + Infinitiv:</b> imkoniyat (<i>kann</i>) yoki majburiyat (<i>muss</i>) bildiradi: <i>Die Aufgabe <b>ist</b> leicht <b>zu lösen</b></i> (Vazifani oson hal qilish mumkin). <i>Die Regeln <b>sind zu beachten</b></i> (Qoidalarga rioya qilish shart).</li><li><b>2) sich lassen + Infinitiv:</b> imkoniyat bildiradi (<i>kann ... werden</i>): <i>Das Problem <b>lässt sich</b> schnell <b>beheben</b></i>.</li><li><b>3) sifat + -bar / -lich:</b> «-sa bo‘ladigan»: <i>trinkbar</i> (ichsa bo‘ladigan), <i>machbar</i> (qilsa bo‘ladigan), <i>unverständlich</i> (tushunib bo‘lmaydigan).</li><li><b>4) man + Aktiv:</b> umumiy shaxssiz gap: <i>Man kann das leicht verstehen.</i></li></ul><b>Maslahat:</b> Yozma matnda bir xil <i>kann ... werden</i> takrorlanmasligi uchun <i>lässt sich + Infinitiv</i> va <i>ist zu + Infinitiv</i> ni almashtirib turing.",
+    "examples": [
+      {
+        "de": "Diese Schrift ist kaum zu lesen.",
+        "uz": "Bu yozuvni o‘qib bo‘lmaydi (o‘qish juda qiyin)."
+      },
+      {
+        "de": "Das Problem lässt sich schnell lösen.",
+        "uz": "Bu muammoni tez hal qilish mumkin."
+      },
+      {
+        "de": "Die Regeln sind streng zu beachten.",
+        "uz": "Qoidalarga qat’iy rioya qilish shart."
+      },
+      {
+        "de": "Dieses Wasser ist leider nicht trinkbar.",
+        "uz": "Bu suv afsuski ichishga yaroqsiz."
+      },
+      {
+        "de": "Der Fehler ist leicht zu korrigieren.",
+        "uz": "Xatoni tuzatish oson."
+      },
+      {
+        "de": "Die Tür lässt sich nicht abschließen.",
+        "uz": "Eshik qulflanmayapti (qulflashning iloji yo‘q)."
+      },
+      {
+        "de": "Das Projekt ist in zwei Monaten machbar.",
+        "uz": "Loyihani ikki oyda bajarish mumkin."
+      },
+      {
+        "de": "Die Miete ist bis zum dritten Werktag zu zahlen.",
+        "uz": "Ijara haqi uchinchi ish kunigacha to‘lanishi kerak."
+      },
+      {
+        "de": "Seine Handschrift war völlig unleserlich.",
+        "uz": "Uning husnixati mutlaqo o‘qib bo‘lmas darajada edi."
+      },
+      {
+        "de": "Diese Maschine lässt sich einfach bedienen.",
+        "uz": "Bu mashinani boshqarish juda oson."
+      },
+      {
+        "de": "Man kann die Ergebnisse sofort sehen.",
+        "uz": "Natijalarni darhol ko‘rish mumkin."
+      },
+      {
+        "de": "Eine Lösung ist noch nicht zu finden.",
+        "uz": "Hali yechim topilmayapti."
+      },
+      {
+        "de": "Dieser Stoff ist bei 40 Grad waschbar.",
+        "uz": "Bu matoni 40 darajada yuvish mumkin."
+      },
+      {
+        "de": "Die Auswirkungen sind noch nicht abzusehen.",
+        "uz": "Oqibatlarini hali oldindan ko‘rib bo‘lmaydi."
+      },
+      {
+        "de": "Die Datei lässt sich nicht herunterladen.",
+        "uz": "Faylni yuklab olib bo‘lmayapti."
+      },
+      {
+        "de": "Der Termin ist unbedingt einzuhalten.",
+        "uz": "Uchrashuv vaqtiga albatta rioya qilish kerak."
+      },
+      {
+        "de": "Das Medikament ist rezeptfrei erhältlich.",
+        "uz": "Dori retseptsiz sotiladi (olish mumkin)."
+      },
+      {
+        "de": "Seine Reaktion war durchaus verständlich.",
+        "uz": "Uning munosabati to‘liq tushunarli edi."
+      },
+      {
+        "de": "Vieles lässt sich durch ein Gespräch klären.",
+        "uz": "Ko‘p narsani suhbat orqali hal qilish mumkin."
+      },
+      {
+        "de": "Die Kosten sind vom Teilnehmer zu tragen.",
+        "uz": "Xarajatlar ishtirokchi tomonidan qoplanishi kerak."
+      }
+    ]
+  },
+  {
+    "num": 3,
+    "lvl": "B2",
+    "title": "Bilvosita nutq: Konjunktiv I",
+    "explanation": "<b>Bilvosita nutq (Indirekte Rede)</b> birovning gapini o‘zlashtirib, neytral tarzda yetkazish uchun yangiliklar, maqolalar va hisobotlarda ishlatiladi. Asosiy fe’l <b>Konjunktiv I</b> da keladi.<br><br><b>Yasalishi:</b> Infinitiv o‘zagi + <b>-e, -est, -e, -en, -et, -en</b>. Eng muhim shakl — <b>3-shaxs birlik (er/sie/es)</b>: qo‘shimchasi <b>-e</b>!<br><ul><li><b>sein:</b> ich sei, du sei(e)st, <b>er/sie/es sei</b>, wir seien, ihr seiet, sie seien</li><li><b>haben:</b> ich habe, du habest, <b>er/sie/es habe</b>, wir haben...</li><li><b>werden:</b> er <b>werde</b>; <b>können:</b> er <b>könne</b>; <b>müssen:</b> er <b>müsse</b>; <b>kommen:</b> er <b>komme</b></li></ul><b>Ersatzregel (Almashtirish qoidasi):</b> Agar Konjunktiv I shakli Indikativ (oddiy Präsens) bilan bir xil bo‘lib qolsa (masalan, <i>sie haben = sie haben</i>), uning o‘rniga <b>Konjunktiv II</b> (<i>sie hätten</i>) yoki <i>würde + Infinitiv</i> ishlatiladi!<br><br><b>O‘tgan zamon:</b> <code>sei / habe + Partizip II</code> (<i>Er sagt, er sei krank gewesen</i>).<br><br><b>Maslahat:</b> 3-shaxs birlikda faqat fe’l oxirini <b>-e</b> ga almashtiring: <i>er hat → er habe, er ist → er sei, er kommt → er komme</i>.",
+    "examples": [
+      {
+        "de": "Der Minister sagte, die Wirtschaft wachse stabil.",
+        "uz": "Vazir iqtisodiyot barqaror o‘sayotganini aytdi."
+      },
+      {
+        "de": "Sie behauptet, sie habe keine Zeit.",
+        "uz": "U vaqti yo‘qligini da’vo qilyapti."
+      },
+      {
+        "de": "Er erklärte, er sei gestern krank gewesen.",
+        "uz": "U kecha kasal bo‘lganini tushuntirdi."
+      },
+      {
+        "de": "Die Zeitung berichtet, der Preis werde steigen.",
+        "uz": "Gazeta narx oshishini xabar qilmoqda."
+      },
+      {
+        "de": "Mein Kollege meinte, er könne morgen helfen.",
+        "uz": "Hamkasbim ertaga yordam bera olishini aytdi."
+      },
+      {
+        "de": "Sie sagte, sie müsse noch viel arbeiten.",
+        "uz": "U hali ko‘p ishlashi kerakligini aytdi."
+      },
+      {
+        "de": "Der Arzt betonte, der Patient brauche Ruhe.",
+        "uz": "Shifokor bemorga tinchlik kerakligini ta’kidladi."
+      },
+      {
+        "de": "Er teilte mit, das Treffen finde am Montag statt.",
+        "uz": "U uchrashuv dushanba kuni bo‘lishini ma’lum qildi."
+      },
+      {
+        "de": "Die Zeugen sagten aus, sie hätten nichts gesehen.",
+        "uz": "Guvohlar hech narsa ko‘rmaganliklarini aytishdi."
+      },
+      {
+        "de": "Sie erzählte, ihre Familie lebe in Taschkent.",
+        "uz": "U oilasi Toshkentda yashashini aytib berdi."
+      },
+      {
+        "de": "Der Chef gab bekannt, es gebe bald neue Regeln.",
+        "uz": "Boshliq tez orada yangi qoidalar bo‘lishini e’lon qildi."
+      },
+      {
+        "de": "Er sagte, er wolle ein eigenes Geschäft gründen.",
+        "uz": "U o‘z biznesini ochmoqchi ekanligini aytdi."
+      },
+      {
+        "de": "Die Polizei meldete, die Straße sei wieder frei.",
+        "uz": "Politsiya yo‘l yana ochiqligini xabar qildi."
+      },
+      {
+        "de": "Sie betonte, man dürfe keine Fehler machen.",
+        "uz": "U xato qilish mumkin emasligini ta’kidladi."
+      },
+      {
+        "de": "Der Sprecher sagte, die Gespräche seien erfolgreich verlaufen.",
+        "uz": "Notiq muzokaralar muvaffaqiyatli o‘tganini aytdi."
+      },
+      {
+        "de": "Er meinte, das Wetter werde sich bald bessern.",
+        "uz": "U ob-havo tez orada yaxshilanishini aytdi."
+      },
+      {
+        "de": "Die Studenten berichteten, die Prüfung sei schwer gewesen.",
+        "uz": "Talabalar imtihon qiyin bo‘lganini aytishdi."
+      },
+      {
+        "de": "Sie behauptete, sie wisse nichts von dem Plan.",
+        "uz": "U reja haqida hech narsa bilmasligini ta’kidladi."
+      },
+      {
+        "de": "Der Experte erklärte, man müsse sofort handeln.",
+        "uz": "Ekspert darhol harakat qilish kerakligini tushuntirdi."
+      },
+      {
+        "de": "Er sagte, er werde uns nächste Woche besuchen.",
+        "uz": "U kelasi hafta biznikiga kelishini aytdi."
+      }
+    ]
+  },
+  {
+    "num": 4,
+    "lvl": "B2",
+    "title": "Konjunktiv II: als ob, irreal qiyoslash, bog‘lovchisiz shart",
+    "explanation": "<b>Irreal qiyoslash</b> («go‘yo ...dek») uchun <b>als ob</b> (fe’l oxirida) yoki <b>als</b> (darhol fe’l!) bog‘lovchilari ishlatiladi.<br><br><ul><li><b>als ob + ... + Konjunktiv II (oxirida):</b> <i>Er tut so, <b>als ob</b> er alles <b>wüsste</b>.</i> (U go‘yo hamma narsani biladigandek tutadi.)</li><li><b>als + Konjunktiv II (darhol):</b> <i>Er tut so, <b>als wüsste</b> er alles.</i></li></ul><b>Bog‘lovchisiz shart gap (Uneingeleiteter Bedingungssatz):</b> Agar <i>wenn</i> tushirib qoldirilsa, gap <b>Konjunktiv II fe’li</b> bilan boshlanadi, ikkinchi qismda ko‘pincha <b>so / dann</b> turadi:<br><i><b>Hätte</b> ich mehr Zeit, (so) <b>würde</b> ich mehr lesen.</i> (= Wenn ich mehr Zeit hätte, ...)<br><i><b>Wäre</b> er früher gekommen, hätte er den Zug erreicht.</i><br><br><b>Maslahat:</b> Bog‘lovchisiz shart gaplar yozma nutq va B2 imtihon insholarini juda chiroyli va professional qiladi.",
+    "examples": [
+      {
+        "de": "Er tut so, als ob er der Chef wäre.",
+        "uz": "U o‘zini go‘yo boshliqdek tutadi."
+      },
+      {
+        "de": "Sie sieht aus, als hätte sie die ganze Nacht nicht geschlafen.",
+        "uz": "U go‘yo tun bo‘yi uxlamagandek ko‘rinadi."
+      },
+      {
+        "de": "Hätte ich das gewusst, wäre ich nicht gekommen.",
+        "uz": "Buni bilganimda, kelmagan bo‘lardim."
+      },
+      {
+        "de": "Wäre das Wetter besser, würden wir ans Meer fahren.",
+        "uz": "Ob-havo yaxshiroq bo‘lganida, dengizga borardik."
+      },
+      {
+        "de": "Es scheint, als ob es gleich regnen würde.",
+        "uz": "Hozir yomg‘ir yog‘adigandek ko‘rinmoqda."
+      },
+      {
+        "de": "Sprichst du mit mir, als wäre ich ein kleines Kind?",
+        "uz": "Men bilan go‘yo kichkina boladek gaplashyapsanmi?"
+      },
+      {
+        "de": "Könnte ich fliegen, würde ich die ganze Welt sehen.",
+        "uz": "Ucha olganimda, butun dunyoni ko‘rgan bo‘lardim."
+      },
+      {
+        "de": "Er gibt Geld aus, als ob er Millionär wäre.",
+        "uz": "U go‘yo millionerdek pul sarflaydi."
+      },
+      {
+        "de": "Hätten wir ein Auto, wären wir schon längst dort.",
+        "uz": "Mashinamiz bo‘lganida, allaqachon u yerda bo‘lardik."
+      },
+      {
+        "de": "Sie lächelt, als ob nichts passiert wäre.",
+        "uz": "U go‘yo hech narsa bo‘lmagandek tabassum qilyapti."
+      },
+      {
+        "de": "Wüsste ich die Antwort, würde ich sie dir sagen.",
+        "uz": "Javobni bilganimda, senga aytgan bo‘lardim."
+      },
+      {
+        "de": "Es riecht hier, als ob jemand Kuchen gebacken hätte.",
+        "uz": "Bu yerda go‘yo kimdir pirog pishirgandek hid kelyapti."
+      },
+      {
+        "de": "Müsste ich nicht arbeiten, würde ich länger schlafen.",
+        "uz": "Ishlashim shart bo‘lmaganida, uzoqroq uxlardim."
+      },
+      {
+        "de": "Er verhält sich so, als ginge ihn das nichts an.",
+        "uz": "U o‘zini go‘yo bunga hech qanday aloqasi yo‘qdek tutadi."
+      },
+      {
+        "de": "Wären Sie früher gekommen, hätten Sie ihn noch getroffen.",
+        "uz": "Ertaroq kelganingizda, uni hali uchratgan bo‘lardingiz."
+      },
+      {
+        "de": "Sie redet, als ob sie schon zehn Jahre dort leben würde.",
+        "uz": "U go‘yo o‘n yildan beri u yerda yashayotgandek gapiradi."
+      },
+      {
+        "de": "Gäbe es mehr Zeit, könnten wir alles besprechen.",
+        "uz": "Ko‘proq vaqt bo‘lganida, hammasini muhokama qila olardik."
+      },
+      {
+        "de": "Das klingt, als hättest du eine tolle Idee.",
+        "uz": "Senda ajoyib g‘oya bordek eshitilyapti."
+      },
+      {
+        "de": "Bräuchte ich Hilfe, würde ich dich sofort anrufen.",
+        "uz": "Yordam kerak bo‘lganida, senga darhol qo‘ng‘iroq qilardim."
+      },
+      {
+        "de": "Er sah mich an, als ob er mich nicht erkennen würde.",
+        "uz": "U menga go‘yo meni tanimayotgandek qaradi."
+      }
+    ]
+  },
+  {
+    "num": 5,
+    "lvl": "B2",
+    "title": "Modal fe’llarning taxmin ma’nosi",
+    "explanation": "Modal fe’llar B2 darajada nafaqat ruxsat yoki majburiyatni, balki so‘zlovchining <b>taxmin va ishonch darajasini (Subjektive Modalverben)</b> ham bildiradi!<br><br><b>Ishonch shkalasi (hozirgi zamon uchun: Modalverben + Infinitiv):</b><ul><li><b>muss (~95–100% ishonch):</b> <i>Er <b>muss</b> krank sein.</i> (U albatta kasal bo‘lsa kerak / kasalligi aniq.)</li><li><b>müsste (~80%):</b> <i>Das <b>müsste</b> stimmen.</i> (Bu to‘g‘ri bo‘lishi kerak.)</li><li><b>dürfte (~70%):</b> <i>Sie <b>dürfte</b> schon zu Hause sein.</i> (U allaqachon uyda bo‘lsa kerak.)</li><li><b>kann / könnte (~40–50%):</b> <i>Er <b>könnte</b> Recht haben.</i> (U haq bo‘lishi mumkin.)</li><li><b>mag (~40%, ko‘pincha «lekin» bilan):</b> <i>Das <b>mag</b> stimmen, aber...</i> (Bu to‘g‘ri bo‘lishi mumkin, ammo...)</li><li><b>kann nicht / dürfte nicht (inkor taxmin):</b> <i>Das <b>kann nicht</b> wahr sein!</i> (Bu rost bo‘lishi mumkin emas!)</li></ul><b>sollen va wollen (eshitilgan/da’vo qilingan gap):</b><ul><li><b>sollen:</b> «deyishlaricha...»: <i>Der Film <b>soll</b> sehr gut sein.</i></li><li><b>wollen:</b> «o‘zining aytishicha / da’vosicha...»: <i>Er <b>will</b> den Präsidenten gesehen haben.</i></li></ul><b>Maslahat:</b> <i>dürfte</i> — nemis tilidagi eng muloyim va keng tarqalgan taxmin shaklidir.",
+    "examples": [
+      {
+        "de": "Er ist nicht im Büro; er muss krank sein.",
+        "uz": "U ofisda emas; u kasal bo‘lsa kerak (deyarli aniq)."
+      },
+      {
+        "de": "Das dürfte kein großes Problem sein.",
+        "uz": "Bu katta muammo bo‘lmasa kerak."
+      },
+      {
+        "de": "Sie könnte den Bus verpasst haben.",
+        "uz": "U avtobusdan qolib ketgan bo‘lishi mumkin."
+      },
+      {
+        "de": "Das kann unmöglich die richtige Lösung sein!",
+        "uz": "Bu to‘g‘ri yechim bo‘lishi aslo mumkin emas!"
+      },
+      {
+        "de": "Dieser neue Film soll sehr spannend sein.",
+        "uz": "Eshitishimcha, bu yangi film juda qiziq ekan."
+      },
+      {
+        "de": "Er will früher ein berühmter Sportler gewesen sein.",
+        "uz": "Uning da’vosicha, u ilgari mashhur sportchi bo‘lgan ekan."
+      },
+      {
+        "de": "Der Zug müsste in fünf Minuten ankommen.",
+        "uz": "Poyezd besh daqiqada yetib kelishi kerak."
+      },
+      {
+        "de": "Das mag zwar teuer sein, aber die Qualität stimmt.",
+        "uz": "Bu qimmat bo‘lishi mumkin, lekin sifati zo‘r."
+      },
+      {
+        "de": "Sie muss unsere Verabredung vergessen haben.",
+        "uz": "U uchrashuvimizni unutgan bo‘lsa kerak."
+      },
+      {
+        "de": "Wo ist dein Schlüssel? Er dürfte auf dem Tisch liegen.",
+        "uz": "Kaliting qayerda? Stol ustida yotgan bo‘lsa kerak."
+      },
+      {
+        "de": "Er kann das nicht allein geschafft haben.",
+        "uz": "U buni yolg‘iz uddalagan bo‘lishi mumkin emas."
+      },
+      {
+        "de": "Das Wetter soll am Wochenende sonnig werden.",
+        "uz": "Aytishlaricha, dam olish kunlari havo quyoshli bo‘larkan."
+      },
+      {
+        "de": "Du müsstest das eigentlich schon wissen.",
+        "uz": "Buni aslida allaqachon bilishing kerak edi."
+      },
+      {
+        "de": "Könnte das vielleicht ein Missverständnis sein?",
+        "uz": "Bu balki tushunmovchilik bo‘lishi mumkinmi?"
+      },
+      {
+        "de": "Er will von dem Unfall nichts bemerkt haben.",
+        "uz": "U baxtsiz hodisani payqamaganini da’vo qilmoqda."
+      },
+      {
+        "de": "Die Reise dürfte etwa drei Stunden dauern.",
+        "uz": "Safar taxminan uch soat davom etsa kerak."
+      },
+      {
+        "de": "Es muss gestern Nacht stark gefroren haben.",
+        "uz": "Kecha tunda qattiq sovuq bo‘lgan ko‘rinadi."
+      },
+      {
+        "de": "Sie kann kaum älter als zwanzig sein.",
+        "uz": "U yigirmadan katta bo‘lmasa kerak."
+      },
+      {
+        "de": "Das dürfte für alle Teilnehmer interessant sein.",
+        "uz": "Bu barcha ishtirokchilar uchun qiziqarli bo‘lsa kerak."
+      },
+      {
+        "de": "Er soll bald eine neue Stelle antreten.",
+        "uz": "Aytishlaricha, u tez orada yangi ishga kirisharkan."
+      }
+    ]
+  },
+  {
+    "num": 6,
+    "lvl": "B2",
+    "title": "Futur II: tugallangan kelasi zamon va o‘tmish haqida taxmin",
+    "explanation": "<b>Futur II</b> ikki xil vazifani bajaradi: 1) kelajakda ma’lum bir vaqtgacha <b>tugab bo‘ladigan</b> ish-harakat; 2) o‘tmishda bo‘lib o‘tgan ish haqida <b>taxmin</b>.<br><br><b>Formula:</b> <code>werden (tuslangan) + ... + Partizip II + haben / sein (gap oxirida)</code><br><ul><li><b>Kelajakdagi tugallanish:</b> <i>Bis morgen Abend <b>werde</b> ich das Buch <b>gelesen haben</b>.</i> (Ertaga kechgacha kitobni o‘qib tugatgan bo‘laman.)</li><li><b>O‘tmish haqida taxmin (ko‘pincha wohl / bestimmt bilan):</b> <i>Er <b>wird</b> den Zug wohl <b>verpasst haben</b>.</i> (U poyezddan qolib ketgan bo‘lsa kerak.)</li></ul><b>Eslatma:</b> O‘timli/ko‘pchilik fe’llarda oxirida <b>haben</b>, harakat/holat fe’llarida (<i>gehen, fahren, ankommen</i>) esa <b>sein</b> keladi.<br><br><b>Maslahat:</b> Vaqt ko‘rsatkichi <b>bis + vaqt</b> (<i>bis Freitag, bis nächste Woche</i>) ko‘pincha Futur II bilan birga keladi!",
+    "examples": [
+      {
+        "de": "Bis morgen werde ich alle E-Mails beantwortet haben.",
+        "uz": "Ertagacha barcha elektron xatlarga javob berib bo‘lgan bo‘laman."
+      },
+      {
+        "de": "Er wird wohl schon nach Hause gegangen sein.",
+        "uz": "U allaqachon uyga ketib bo‘lgan bo‘lsa kerak."
+      },
+      {
+        "de": "In zwei Jahren wird sie ihr Studium abgeschlossen haben.",
+        "uz": "Ikki yildan keyin u o‘qishini tamomlagan bo‘ladi."
+      },
+      {
+        "de": "Sie werden den Weg bestimmt gefunden haben.",
+        "uz": "Ular yo‘lni albatta topgan bo‘lsalar kerak."
+      },
+      {
+        "de": "Bis Ende des Monats haben wir (werden wir) das Projekt beendet haben.",
+        "uz": "Oy oxirigacha loyihani tugatgan bo‘lamiz."
+      },
+      {
+        "de": "Mein Bruder wird seinen Schlüssel wieder verloren haben.",
+        "uz": "Akam yana kalitini yo‘qotib qo‘ygan bo‘lsa kerak."
+      },
+      {
+        "de": "Um acht Uhr wird das Flugzeug bereits gelandet sein.",
+        "uz": "Soat sakkizda samolyot allaqachon qo‘ngan bo‘ladi."
+      },
+      {
+        "de": "Er wird die Nachricht wahrscheinlich nicht gelesen haben.",
+        "uz": "U xabarni ehtimol o‘qimagan bo‘lsa kerak."
+      },
+      {
+        "de": "Bis zum Sommer werde ich die B2-Prüfung bestanden haben.",
+        "uz": "Yozgacha B2 imtihonidan o‘tib bo‘lgan bo‘laman."
+      },
+      {
+        "de": "Sie wird wohl den ganzen Tag gearbeitet haben.",
+        "uz": "U kun bo‘yi ishlagan bo‘lsa kerak."
+      },
+      {
+        "de": "Bis du zurückkommst, werde ich das Essen gekocht haben.",
+        "uz": "Sen qaytib kelguningcha ovqatni pishirib qo‘ygan bo‘laman."
+      },
+      {
+        "de": "Der Gast wird sich bestimmt verspätet haben.",
+        "uz": "Mehmon albatta kech qolgan bo‘lsa kerak."
+      },
+      {
+        "de": "Nächste Woche wird die Brücke endlich eröffnet worden sein.",
+        "uz": "Kelasi hafta ko‘prik nihoyat ochilgan bo‘ladi."
+      },
+      {
+        "de": "Er wird die Wahrheit inzwischen erfahren haben.",
+        "uz": "U bu orada haqiqatni bilib olgan bo‘lsa kerak."
+      },
+      {
+        "de": "Bis heute Abend werde ich den Bericht geschrieben haben.",
+        "uz": "Bugun kechgacha hisobotni yozib tugatgan bo‘laman."
+      },
+      {
+        "de": "Sie werden den Termin wohl vergessen haben.",
+        "uz": "Ular uchrashuvni unutgan bo‘lsalar kerak."
+      },
+      {
+        "de": "In einer Stunde wird der Schnee geschmolzen sein.",
+        "uz": "Bir soatdan keyin qor erib ketgan bo‘ladi."
+      },
+      {
+        "de": "Du wirst sicher viel über Deutschland gehört haben.",
+        "uz": "Germaniya haqida albatta ko‘p eshitgan bo‘lsang kerak."
+      },
+      {
+        "de": "Bis zum nächsten Jahr werden wir umgezogen sein.",
+        "uz": "Kelasi yilgacha ko‘chib o‘tgan bo‘lamiz."
+      },
+      {
+        "de": "Er wird die Aufgabe vermutlich falsch verstanden haben.",
+        "uz": "U vazifani taxminan noto‘g‘ri tushungan bo‘lsa kerak."
+      }
+    ]
+  },
+  {
+    "num": 7,
+    "lvl": "B2",
+    "title": "Kengaytirilgan sifatdoshlar (Partizipialattribute)",
+    "explanation": "Nemis tilining ilmiy, rasmiy va gazeta uslubida nisbiy gap (Relativsatz) o‘rniga <b>artikl va ot orasiga</b> joylashtirilgan sifatdosh birikmalari ishlatiladi.<br><br><b>Ikki xil sifatdosh:</b><ul><li><b>Partizip I (Infinitiv + -d):</b> faol va davom etayotgan harakat (<i>das <b>schlafende</b> Kind</i> — uxlayotgan bola).</li><li><b>Partizip II (ge-...-t/-en):</b> tugallangan yoki majhul harakat (<i>das <b>gekaufte</b> Buch</i> — sotib olingan kitob).</li></ul><b>Kengaytirilgan shakl (chapga kengaytirish):</b><br>Relativsatz: <i>Der Student, <b>der seit einem Jahr in Berlin lebt</b>, ...</i><br>Partizipialattribut: <i>Der <b>seit einem Jahr in Berlin lebende</b> Student ...</i><br><br><b>O‘qish texnikasi:</b> Avval artiklni (<i>der</i>), keyin oxiridagi otni (<i>Student</i>) o‘qing, shundan so‘ng o‘rtadagi izohni tarjima qiling! Qo‘shimcha esa oddiy sifat kabi qo‘yiladi (<i>-e, -en, -er, -es</i>).<br><br><b>Maslahat:</b> Yaxshi o‘zlashtirish uchun oddiy sifatdoshdan boshlang: <i>ein lachendes Kind → ein laut lachendes Kind</i>.",
+    "examples": [
+      {
+        "de": "Der laut bellende Hund gehört unserem Nachbarn.",
+        "uz": "Baland vovullayotgan it qo‘shnimizga tegishli."
+      },
+      {
+        "de": "Das gestern gekaufte Brot ist noch ganz frisch.",
+        "uz": "Kecha sotib olingan non hali ham juda yangi."
+      },
+      {
+        "de": "Die in Berlin lebenden Studenten treffen sich oft.",
+        "uz": "Berlinda yashovchi talabalar tez-tez uchrashishadi."
+      },
+      {
+        "de": "Der vom Arzt verschriebene Saft hilft sehr schnell.",
+        "uz": "Shifokor yozib bergan sirop juda tez yordam beradi."
+      },
+      {
+        "de": "Wir sprechen über das kürzlich erschienene Buch.",
+        "uz": "Yaqinda nashrdan chiqqan kitob haqida gaplashyapmiz."
+      },
+      {
+        "de": "Die auf dem Tisch liegende Zeitung ist von heute.",
+        "uz": "Stol ustida yotgan gazeta bugungi."
+      },
+      {
+        "de": "Ein gut vorbereiteter Vortrag überzeugt alle Zuhörer.",
+        "uz": "Yaxshi tayyorlangan ma’ruza barcha tinglovchilarni ishontiradi."
+      },
+      {
+        "de": "Die aus Usbekistan kommenden Gäste wurden herzlich begrüßt.",
+        "uz": "O‘zbekistondan kelgan mehmonlar samimiy kutib olindi."
+      },
+      {
+        "de": "Der schnell fahrende Zug erreichte das Ziel pünktlich.",
+        "uz": "Tez yurayotgan poyezd manzilga o‘z vaqtida yetib keldi."
+      },
+      {
+        "de": "Das von meiner Mutter gekochte Essen schmeckt wunderbar.",
+        "uz": "Onam pishirgan taom ajoyib mazali."
+      },
+      {
+        "de": "Die seit Monaten geplante Reise beginnt endlich morgen.",
+        "uz": "Oylardan beri rejalashtirilayotgan safar nihoyat ertaga boshlanadi."
+      },
+      {
+        "de": "Ein regelmäßig Deutsch lernender Schüler macht schnelle Fortschritte.",
+        "uz": "Muntazam nemis tilini o‘rganuvchi o‘quvchi tez rivojlanadi."
+      },
+      {
+        "de": "Die durch den Sturm beschädigten Dächer werden repariert.",
+        "uz": "Bo‘ron tufayli shikastlangan tomlar ta’mirlanmoqda."
+      },
+      {
+        "de": "Der am Fenster sitzende Mann liest ein Magazin.",
+        "uz": "Deraza yonida o‘tirgan kishi jurnal o‘qiyapti."
+      },
+      {
+        "de": "Das sorgfältig geprüfte Dokument wurde sofort unterschrieben.",
+        "uz": "Sinfchiklab tekshirilgan hujjat darhol imzolandi."
+      },
+      {
+        "de": "Die weltweit genutzte Technologie verändert unseren Alltag.",
+        "uz": "Butun dunyoda qo‘llanilayotgan texnologiya kundalik hayotimizni o‘zgartirmoqda."
+      },
+      {
+        "de": "Der rechtzeitig eingereichte Antrag wurde genehmigt.",
+        "uz": "O‘z vaqtida topshirilgan ariza ma’qullandi."
+      },
+      {
+        "de": "Die im Garten spielenden Kinder lachen laut.",
+        "uz": "Bog‘da o‘ynayotgan bolalar baland kulishyapti."
+      },
+      {
+        "de": "Ein gut bezahlter Job ist das Ziel vieler Absolventen.",
+        "uz": "Yaxshi haq to‘lanadigan ish ko‘plab bitiruvchilarning maqsadidir."
+      },
+      {
+        "de": "Die gestern verschickte Einladung ist schon angekommen.",
+        "uz": "Kecha yuborilgan taklifnoma allaqachon yetib keldi."
+      }
+    ]
+  },
+  {
+    "num": 8,
+    "lvl": "B2",
+    "title": "Nominal uslub: fe’l va sifatdan ot",
+    "explanation": "<b>Nominal uslub (Nominalstil)</b> — fe’l va ergash gaplar o‘rniga <b>ot va predlog</b> ishlatishdir. Bu nemis ilmiy, rasmiy va B2/C1 imtihon matnlarining yuragi!<br><br><b>Fe’ldan ot yasashning asosiy yo‘llari:</b><ul><li><b>1) Infinitivni bosh harf bilan yozish (doim das):</b> <i>lesen → das Lesen, lernen → das Lernen</i> (<i>beim Lesen, zum Lernen</i>)</li><li><b>2) -ung qo‘shimchasi (doim die):</b> <i>prüfen → die Prüfung, lösen → die Lösung, planen → die Planung</i></li><li><b>3) -heit / -keit (sifatdan, doim die):</b> <i>gesund → die Gesundheit, möglich → die Möglichkeit</i></li><li><b>4) O‘zak o‘zgarishi:</b> <i>ankommen → die Ankunft, abfahren → die Abfahrt, beginnen → der Beginn</i></li></ul><b>Verbal vs Nominal misol:</b><br>Verbal: <i><b>Während</b> wir essen, sprechen wir nicht.</i><br>Nominal: <i><b>Während des Essens</b> sprechen wir nicht.</i><br><br><b>Maslahat:</b> Rasmiy xat va hisobotlarda <i>weil/obwohl/während</i> ergash gaplarini <i>wegen/trotz/während + Genitiv + Ot</i> shakliga aylantirishni mashq qiling.",
+    "examples": [
+      {
+        "de": "Beim Lesen eines Buches vergesse ich die Zeit.",
+        "uz": "Kitob o‘qiyotganda vaqtni unutaman."
+      },
+      {
+        "de": "Nach der Ankunft am Bahnhof riefen wir ein Taxi.",
+        "uz": "Vokzalga yetib kelgandan keyin taksi chaqirdik."
+      },
+      {
+        "de": "Vor dem Schlafen trinke ich ein Glas Wasser.",
+        "uz": "Uxlashdan oldin bir stakan suv ichaman."
+      },
+      {
+        "de": "Wegen des starken Regens blieben wir zu Hause.",
+        "uz": "Kuchli yomg‘ir tufayli uyda qoldik."
+      },
+      {
+        "de": "Zur Verbesserung der Sprache muss man viel sprechen.",
+        "uz": "Tilni yaxshilash uchun ko‘p gapirish kerak."
+      },
+      {
+        "de": "Trotz der hohen Kosten kaufte er das Gerät.",
+        "uz": "Narxi balandligiga qaramay, u qurilmani sotib oldi."
+      },
+      {
+        "de": "Bei der Vorbereitung auf die Prüfung half mir mein Lehrer.",
+        "uz": "Imtihonga tayyorlanishda menga o‘qituvchim yordam berdi."
+      },
+      {
+        "de": "Während des Unterrichts darf man nicht telefonieren.",
+        "uz": "Dars davomida telefonlashish mumkin emas."
+      },
+      {
+        "de": "Die Lösung dieses Problems erfordert Geduld.",
+        "uz": "Bu muammoning yechimi sabr-toqat talab qiladi."
+      },
+      {
+        "de": "Seit der Eröffnung des Cafés kommen viele Gäste.",
+        "uz": "Kafe ochilganidan beri ko‘plab mehmonlar kelmoqda."
+      },
+      {
+        "de": "Das Lernen einer Fremdsprache öffnet neue Türen.",
+        "uz": "Chet tilini o‘rganish yangi eshiklarni ochadi."
+      },
+      {
+        "de": "Nach Abschluss des Studiums sucht sie eine Arbeit.",
+        "uz": "O‘qishni tugatgandan so‘ng u ish qidirmoqda."
+      },
+      {
+        "de": "Vor der Abfahrt des Zuges kauften wir Fahrkarten.",
+        "uz": "Poyezd jo‘nashidan oldin chipta sotib oldik."
+      },
+      {
+        "de": "Durch regelmäßiges Training wird man stärker.",
+        "uz": "Muntazam mashg‘ulotlar orqali odam kuchliroq bo‘ladi."
+      },
+      {
+        "de": "Die Entwicklung moderner Technik schreitet rasch voran.",
+        "uz": "Zamonaviy texnikaning rivojlanishi tez ilgarilamoqda."
+      },
+      {
+        "de": "Nach dem Aufstehen mache ich immer Frühsport.",
+        "uz": "Uyg‘ongandan keyin har doim ertalabki badantarbiya qilaman."
+      },
+      {
+        "de": "Bei Erhalt des Pakets prüfen Sie bitte den Inhalt.",
+        "uz": "Posilkani olganda, iltimos, ichini tekshiring."
+      },
+      {
+        "de": "Die Sicherheit im Straßenverkehr hat oberste Priorität.",
+        "uz": "Yo‘l harakati xavfsizligi eng ustuvor vazifadir."
+      },
+      {
+        "de": "Ohne Genehmigung des Chefs darf man nichts ändern.",
+        "uz": "Boshliqning ruxsatisiz hech narsani o‘zgartirish mumkin emas."
+      },
+      {
+        "de": "Die Bedeutung dieses Wortes ist mir klar.",
+        "uz": "Bu so‘zning ma’nosi menga tushunarli."
+      }
+    ]
+  },
+  {
+    "num": 9,
+    "lvl": "B2",
+    "title": "Shart va usul: falls, sofern, indem, dadurch dass",
+    "explanation": "B2 darajada «agar» va «orqali» ma’nolarini aniqroq ifodalovchi bog‘lovchilar qo‘llanadi:<br><br><b>1) Shart (Agar / basharti):</b><ul><li><b>falls</b> — «agar (mabodo)» (wenn ga qaraganda shubhaliroq/ehtimoliy shart): <i>Falls es regnet, bleiben wir da.</i></li><li><b>sofern / soweit</b> — «agar ... sharti bilan / ... darajada»: <i>Sofern alle einverstanden sind, beginnen wir.</i></li><li><b>im Falle (+Genitiv) / bei (+Dativ)</b> — nominal shakl: <i>Im Falle eines Feuers...</i></li></ul><b>2) Usul / vosita («qilish orqali / shu bilan ki»):</b><ul><li><b>indem</b> — «... qilish orqali» (fe’l gap oxirida): <i>Man lernt, <b>indem</b> man viel spricht.</i></li><li><b>dadurch, dass</b> — «shuning evaziga ki / ... orqali» (urg‘u berish uchun): <i>Er spart Geld, <b>dadurch dass</b> er selbst kocht.</i></li><li><b>durch + Ot</b> — nominal shakl: <i>durch tägliches Üben</i>.</li></ul><b>Maslahat:</b> «Qanday qilib?» savoliga javob berishda <b>indem</b> eng yaxshi vositadir: <i>Man bleibt fit, indem man Sport treibt.</i>",
+    "examples": [
+      {
+        "de": "Falls du Fragen hast, ruf mich einfach an.",
+        "uz": "Agar savollaring bo‘lsa, shunchaki menga qo‘ng‘iroq qil."
+      },
+      {
+        "de": "Man lernt eine Sprache am besten, indem man sie spricht.",
+        "uz": "Tilni eng yaxshi uni gapirish orqali o‘rganiladi."
+      },
+      {
+        "de": "Sofern das Wetter mitspielt, machen wir ein Picknick.",
+        "uz": "Agar ob-havo ruxsat bersa, piknik qilamiz."
+      },
+      {
+        "de": "Sie verbesserte ihre Aussprache dadurch, dass sie laut las.",
+        "uz": "U baland ovozda o‘qish orqali talaffuzini yaxshiladi."
+      },
+      {
+        "de": "Falls der Zug Verspätung hat, nehme ich den Bus.",
+        "uz": "Mabodo poyezd kechiksa, avtobusga chiqaman."
+      },
+      {
+        "de": "Wir sparen Strom, indem wir das Licht ausschalten.",
+        "uz": "Chiroqni o‘chirish orqali elektr energiyasini tejaymiz."
+      },
+      {
+        "de": "Sofern keine Einwände bestehen, schließen wir den Vertrag.",
+        "uz": "Agar e’tirozlar bo‘lmasa, shartnomani imzolaymiz."
+      },
+      {
+        "de": "Er hielt sich fit, indem er jeden Tag fünf Kilometer lief.",
+        "uz": "U har kuni besh kilometr yugurish orqali formasini saqladi."
+      },
+      {
+        "de": "Falls Sie Hilfe benötigen, wenden Sie sich an die Rezeption.",
+        "uz": "Agar yordamga muhtoj bo‘lsangiz, qabulxonaga murojaat qiling."
+      },
+      {
+        "de": "Die Firma steigerte den Umsatz dadurch, dass sie online warb.",
+        "uz": "Kompaniya onlayn reklama berish orqali savdoni oshirdi."
+      },
+      {
+        "de": "Man vermeidet Missverständnisse, indem man offen kommuniziert.",
+        "uz": "Ochiq muloqot qilish orqali tushunmovchiliklarning oldi olinadi."
+      },
+      {
+        "de": "Sofern ich richtig informiert bin, beginnt der Kurs morgen.",
+        "uz": "Agar menga to‘g‘ri ma’lumot berilgan bo‘lsa, kurs ertaga boshlanadi."
+      },
+      {
+        "de": "Falls es heute Abend schneit, müssen wir früh losfahren.",
+        "uz": "Agar bugun kechqurun qor yog‘sa, erta yo‘lga chiqishimiz kerak."
+      },
+      {
+        "de": "Du hilfst mir sehr, indem du ruhig bleibst.",
+        "uz": "Xotirjam qolish orqali menga katta yordam berasan."
+      },
+      {
+        "de": "Sie fand schneller eine Arbeit dadurch, dass sie ein Praktikum machte.",
+        "uz": "U amaliyot o‘tash orqali tezroq ish topdi."
+      },
+      {
+        "de": "Falls das Gerät nicht funktioniert, tauschen wir es um.",
+        "uz": "Agar qurilma ishlamasa, uni almashtirib beramiz."
+      },
+      {
+        "de": "Man schützt die Umwelt, indem man weniger Plastik benutzt.",
+        "uz": "Kamroq plastik ishlatish orqali atrof-muhitni asrash mumkin."
+      },
+      {
+        "de": "Sofern alle Unterlagen vorliegen, wird der Antrag bearbeitet.",
+        "uz": "Barcha hujjatlar mavjud bo‘lgan taqdirda, ariza ko‘rib chiqiladi."
+      },
+      {
+        "de": "Er beruhigte das Kind, indem er ihm ein Märchen erzählte.",
+        "uz": "U bolaga ertak aytib berish orqali uni tinchlantirdi."
+      },
+      {
+        "de": "Falls sich etwas ändert, gebe ich dir Bescheid.",
+        "uz": "Agar biror narsa o‘zgarsa, senga xabar beraman."
+      }
+    ]
+  },
+  {
+    "num": 10,
+    "lvl": "B2",
+    "title": "Qarama-qarshilik va to‘siq",
+    "explanation": "Ikki fikr o‘rtasidagi ziddiyat, qarama-qarshilik yoki to‘siqni ifodalash uchun B2 darajada quyidagi bog‘lovchilar va predloglar ishlatiladi:<br><br><table border=\"1\"><tr><th>So‘z</th><th>Ma’nosi</th><th>Tuzilishi</th></tr><tr><td><b>obwohl / obgleich</b></td><td>garchi ... bo‘lsa ham</td><td>Ergash gap (fe‘l oxirida)</td></tr><tr><td><b>während / wohingegen</b></td><td>holbuki, bir vaqtda</td><td>Ergash gap (fe‘l oxirida)</td></tr><tr><td><b>dennoch / trotzdem</b></td><td>shunga qaramay</td><td>Bosh gap (Inversion: fe‘l darhol!)</td></tr><tr><td><b>allerdings / jedoch</b></td><td>biroq, ammo</td><td>0/1-o‘rin yoki gap o‘rtasida</td></tr><tr><td><b>trotz / ungeachtet (+Gen)</b></td><td>... ga qaramay</td><td>Nominal (+Ot)</td></tr></table><br><b>Farqi:</b> <i>obwohl</i> to‘siqni («yomg‘irga qaramay»); <i>während / wohingegen</i> esa ikki narsani qiyoslashni («men choy ichaman, holbuki u qahva ichadi») bildiradi.<br><br><b>Maslahat:</b> Insholarda argument va qarshi argumentni bog‘lashda <i>einerseits ... andererseits</i> va <i>dennoch / wohingegen</i> juftligidan foydalaning.",
+    "examples": [
+      {
+        "de": "Obwohl es kalt war, gingen wir ohne Mantel raus.",
+        "uz": "Sovuq bo‘lishiga qaramay, paltosiz tashqariga chiqdik."
+      },
+      {
+        "de": "Er arbeitet sehr viel; dennoch hat er Zeit für Sport.",
+        "uz": "U juda ko‘p ishlaydi; shunga qaramay sport uchun vaqti bor."
+      },
+      {
+        "de": "Ich trinke gern Tee, während mein Bruder Kaffee bevorzugt.",
+        "uz": "Men choy ichishni yaxshi ko‘raman, holbuki akam qahvani afzal ko‘radi."
+      },
+      {
+        "de": "Das Hotel war teuer, allerdings lag es direkt am Meer.",
+        "uz": "Mehmonxona qimmat edi, biroq u to‘g‘ri dengiz bo‘yida joylashgan edi."
+      },
+      {
+        "de": "Trotz der großen Müdigkeit lernte sie weiter.",
+        "uz": "Katta charchoqqa qaramay, u o‘qishni davom ettirdi."
+      },
+      {
+        "de": "In Berlin regnet es oft, wohingegen in Taschkent meist die Sonne scheint.",
+        "uz": "Berlinda tez-tez yomg‘ir yog‘adi, holbuki Toshkentda ko‘pincha quyosh charaqlaydi."
+      },
+      {
+        "de": "Die Aufgabe war schwer, trotzdem gaben wir nicht auf.",
+        "uz": "Vazifa qiyin edi, shunga qaramay taslim bo‘lmadik."
+      },
+      {
+        "de": "Obgleich er wenig Erfahrung hatte, bekam er den Job.",
+        "uz": "Tajribasi kam bo‘lishiga qaramay, u ishga qabul qilindi."
+      },
+      {
+        "de": "Das Angebot klingt gut, jedoch müssen wir noch nachdenken.",
+        "uz": "Taklif yaxshi eshitilmoqda, biroq hali o‘ylab ko‘rishimiz kerak."
+      },
+      {
+        "de": "Ungeachtet der Warnungen fuhr er zu schnell.",
+        "uz": "Ogohlantirishlarga qaramay, u juda tez haydadi."
+      },
+      {
+        "de": "Während im Norden Schnee liegt, blühen im Süden schon Bäume.",
+        "uz": "Shimolda qor yotgan bir paytda, janubda daraxtlar gullab bo‘lgan."
+      },
+      {
+        "de": "Sie hatte Kopfschmerzen, dennoch besuchte sie die Vorlesung.",
+        "uz": "Uning boshi og‘riyotgan edi, shunga qaramay ma’ruzaga kirdi."
+      },
+      {
+        "de": "Das Restaurant ist klein, aber dafür sehr gemütlich.",
+        "uz": "Restoran kichkina, lekin buning evaziga juda shinam."
+      },
+      {
+        "de": "Er versprach zu helfen, tat allerdings nichts.",
+        "uz": "U yordam berishga va’da berdi, ammo hech narsa qilmadi."
+      },
+      {
+        "de": "Trotz des Staus erreichten wir den Bahnhof rechtzeitig.",
+        "uz": "Tirbandlikka qaramay, vokzalga o‘z vaqtida yetib keldik."
+      },
+      {
+        "de": "Sie spricht perfekt Deutsch, obwohl sie erst ein Jahr hier lebt.",
+        "uz": "U bu yerda endigina bir yil yashayotganiga qaramay, nemischa mukammal gapiradi."
+      },
+      {
+        "de": "Früher schrieb man Briefe, wohingegen man heute chattet.",
+        "uz": "Ilgari xat yozilardi, hozir esa chatda yozishiladi."
+      },
+      {
+        "de": "Der Plan war riskant, dennoch wagten sie den Schritt.",
+        "uz": "Reja xavfli edi, shunga qaramay ular bu qadamni tashlashdi."
+      },
+      {
+        "de": "Die Qualität ist hoch, allerdings ist der Preis auch stolz.",
+        "uz": "Sifati yuqori, biroq narxi ham baland."
+      },
+      {
+        "de": "Obwohl ich zweimal anrief, nahm niemand ab.",
+        "uz": "Ikki marta qo‘ng‘iroq qilganimga qaramay, hech kim javob bermadi."
+      }
+    ]
+  },
+  {
+    "num": 11,
+    "lvl": "B2",
+    "title": "Genitiv bilan predloglar (kengaytirilgan)",
+    "explanation": "B1 dagi <i>wegen, trotz, während, statt</i> predloglaridan tashqari, B2 darajada rasmiy va akademik uslubda ko‘plab yangi <b>Genitiv predloglari</b> qo‘llanadi:<br><br><ul><li><b>aufgrund (+Gen)</b> — ... sababli, asosida: <i>aufgrund des Wetters</i></li><li><b>anhand (+Gen)</b> — ... yordamida, asosida: <i>anhand eines Beispiels</i></li><li><b>infolge (+Gen)</b> — ... oqibatida, natijasida: <i>infolge des Unfalls</i></li><li><b>mithilfe (+Gen)</b> — ... ko‘magida: <i>mithilfe moderner Technik</i></li><li><b>innerhalb / außerhalb (+Gen)</b> — ichida / tashqarisida: <i>innerhalb einer Woche</i></li><li><b>oberhalb / unterhalb (+Gen)</b> — yuqorisida / pastida</li><li><b>diesseits / jenseits (+Gen)</b> — bu tomonida / narigi tomonida</li><li><b>anstelle / statt (+Gen)</b> — ... ning o‘rniga</li></ul><b>Eslatma:</b> Ko‘plikda yoki artiklsiz otlarda Genitiv aniq ko‘rinmasa, <i>von + Dativ</i> qo‘llanishi mumkin: <i>innerhalb von drei Tagen</i>.<br><br><b>Maslahat:</b> <i>aufgrund</i> va <i>innerhalb</i> — B2 imtihoni matnlari va xatlarida eng ko‘p uchraydigan ikki predlogdir.",
+    "examples": [
+      {
+        "de": "Aufgrund des starken Schneefalls fiel der Flug aus.",
+        "uz": "Kuchli qor yog‘ishi sababli reys bekor qilindi."
+      },
+      {
+        "de": "Anhand dieses Beispiels kann man die Regel gut verstehen.",
+        "uz": "Ushbu misol asosida qoidani yaxshi tushunish mumkin."
+      },
+      {
+        "de": "Innerhalb einer Woche erhalten Sie eine Antwort.",
+        "uz": "Bir hafta ichida sizga javob keladi."
+      },
+      {
+        "de": "Infolge der Wirtschaftskrise stiegen die Preise.",
+        "uz": "Iqtisodiy inqiroz oqibatida narxlar oshdi."
+      },
+      {
+        "de": "Mithilfe eines Wörterbuchs übersetzte er den Text.",
+        "uz": "Lug‘at yordamida u matnni tarjima qildi."
+      },
+      {
+        "de": "Außerhalb der Stadt ist die Luft viel sauberer.",
+        "uz": "Shahar tashqarisida havo ancha toza."
+      },
+      {
+        "de": "Anstelle eines Briefes schickte sie eine E-Mail.",
+        "uz": "Xat o‘rniga u elektron xat yubordi."
+      },
+      {
+        "de": "Oberhalb des Dorfes liegt ein alter Wald.",
+        "uz": "Qishloqning yuqori qismida qadimiy o‘rmon joylashgan."
+      },
+      {
+        "de": "Unterhalb der Brücke fließt ein breiter Fluss.",
+        "uz": "Ko‘prik ostidan keng daryo oqib o‘tadi."
+      },
+      {
+        "de": "Aufgrund Ihrer Bewerbung laden wir Sie zum Gespräch ein.",
+        "uz": "Arizangiz asosida sizni suhbatga taklif qilamiz."
+      },
+      {
+        "de": "Innerhalb von drei Tagen muss das Formular vorliegen.",
+        "uz": "Uch kun ichida anketa topshirilishi kerak."
+      },
+      {
+        "de": "Infolge eines technischen Fehlers war die Seite offline.",
+        "uz": "Texnik xato natijasida sayt ishlamay qoldi."
+      },
+      {
+        "de": "Mithilfe neuer Software arbeiten wir viel schneller.",
+        "uz": "Yangi dasturiy ta’minot yordamida ancha tezroq ishlaymiz."
+      },
+      {
+        "de": "Unweit des Bahnhofs befindet sich ein gutes Hotel.",
+        "uz": "Vokzaldan uncha uzoq bo‘lmagan joyda yaxshi mehmonxona bor."
+      },
+      {
+        "de": "Außerhalb der Öffnungszeiten bleibt die Tür geschlossen.",
+        "uz": "Ish vaqtidan tashqari eshik yopiq qoladi."
+      },
+      {
+        "de": "Anhand der Statistik sieht man einen klaren Trend.",
+        "uz": "Statistika asosida aniq tendensiyani ko‘rish mumkin."
+      },
+      {
+        "de": "Aufgrund seiner Krankheit musste er pausieren.",
+        "uz": "Kasalligi sababli u tanaffus qilishga majbur bo‘ldi."
+      },
+      {
+        "de": "Jenseits des Flusses beginnt ein neues Wohngebiet.",
+        "uz": "Daryoning narigi tomonida yangi turar-joy dahasi boshlanadi."
+      },
+      {
+        "de": "Statt des geplanten Treffens gab es ein Telefonat.",
+        "uz": "Rejalashtirilgan uchrashuv o‘rniga telefon suhbati bo‘ldi."
+      },
+      {
+        "de": "Innerhalb weniger Minuten war der Raum voll.",
+        "uz": "Bir necha daqiqa ichida xona to‘ldi."
+      }
+    ]
+  },
+  {
+    "num": 12,
+    "lvl": "B2",
+    "title": "Nomen-Verb-Verbindungen (Funktionsverbgefüge)",
+    "explanation": "Nemis tilida ko‘pincha bitta oddiy fe’l o‘rniga <b>Ot + Ma’nosi kuchsizlangan fe’l</b> birikmasi ishlatiladi. Bular <b>Nomen-Verb-Verbindungen</b> deyiladi.<br><br><b>Eng muhim B2 birikmalar:</b><ul><li><b>eine Entscheidung treffen</b> (= entscheiden) — qaror qabul qilmoq</li><li><b>eine Frage stellen</b> (= fragen) — savol bermoq</li><li><b>in Betracht ziehen</b> (= überlegen) — hisobga olmoq, ko‘rib chiqmoq</li><li><b>Kritik üben (an + Dat)</b> (= kritisieren) — tanqid qilmoq</li><li><b>Wert legen (auf + Akk)</b> — ahamiyat bermoq</li><li><b>Platz nehmen</b> (= sich setzen) — o‘tirmoq (rasmiy)</li><li><b>Bescheid geben / sagen</b> — xabar bermoq</li><li><b>Rücksicht nehmen (auf + Akk)</b> — e’tiborga olmoq, hurmat qilmoq</li><li><b>zur Verfügung stehen / stellen</b> — ixtiyorida bo‘lmoq / taqdim etmoq</li><li><b>in Kraft treten</b> — kuchga kirmoq (qonun)</li></ul><b>Odatiy xato:</b> «eine Entscheidung <s>machen</s>» deyish — xato! Nemis tilida qaror «qilinmaydi», balki <b>treffen</b> (qabul qilinadi).<br><br><b>Maslahat:</b> Bu birikmalarni tayyor blok sifatida yodlang — ular nutqingizni ona tilida so‘zlashuvchilar darajasiga ko‘taradi.",
+    "examples": [
+      {
+        "de": "Wir müssen heute eine wichtige Entscheidung treffen.",
+        "uz": "Bugun muhim qaror qabul qilishimiz kerak."
+      },
+      {
+        "de": "Nehmen Sie bitte Platz, der Chef kommt gleich!",
+        "uz": "Iltimos, o‘tiring, boshliq hozir keladi!"
+      },
+      {
+        "de": "Ich lege großen Wert auf Pünktlichkeit.",
+        "uz": "Men aniqlikka (o‘z vaqtida kelishga) katta ahamiyat beraman."
+      },
+      {
+        "de": "Bei Fragen stehe ich Ihnen gern zur Verfügung.",
+        "uz": "Savollar bo‘lsa, bajonidil xizmatingizdaman."
+      },
+      {
+        "de": "Das neue Gesetz tritt am ersten Januar in Kraft.",
+        "uz": "Yangi qonun birinchi yanvardan kuchga kiradi."
+      },
+      {
+        "de": "Wir sollten alle Möglichkeiten in Betracht ziehen.",
+        "uz": "Barcha imkoniyatlarni hisobga olishimiz kerak."
+      },
+      {
+        "de": "Man muss auf ältere Menschen Rücksicht nehmen.",
+        "uz": "Keksa kishilarga e’tiborli bo‘lish (hurmat qilish) kerak."
+      },
+      {
+        "de": "Der Journalist übte scharfe Kritik an dem Plan.",
+        "uz": "Jurnalist rejani qattiq tanqid qildi."
+      },
+      {
+        "de": "Bitte geben Sie mir rechtzeitig Bescheid!",
+        "uz": "Iltimos, menga o‘z vaqtida xabar bering!"
+      },
+      {
+        "de": "Darf ich Ihnen eine kurze Frage stellen?",
+        "uz": "Sizga qisqa savol bersam maylimi?"
+      },
+      {
+        "de": "Der Artikel hat großes Interesse geweckt.",
+        "uz": "Maqola katta qiziqish uyg‘otdi."
+      },
+      {
+        "de": "Wir haben gestern einen guten Kompromiss geschlossen.",
+        "uz": "Kecha biz yaxshi murosa (kelishuv) ga keldik."
+      },
+      {
+        "de": "Er hat endlich seinen Fehler in Kauf genommen.",
+        "uz": "U nihoyat xatosini (oqibatini) tan oldi / bo‘yniga oldi."
+      },
+      {
+        "de": "Dieses Projekt nimmt sehr viel Zeit in Anspruch.",
+        "uz": "Bu loyiha juda ko‘p vaqt talab qiladi."
+      },
+      {
+        "de": "Die Firma stellte den Mitarbeitern Laptops zur Verfügung.",
+        "uz": "Kompaniya xodimlarga noutbuklar taqdim etdi."
+      },
+      {
+        "de": "Wir müssen bald eine Lösung finden.",
+        "uz": "Tez orada yechim topishimiz kerak."
+      },
+      {
+        "de": "Sie hat einen großen Beitrag zum Erfolg geleistet.",
+        "uz": "U muvaffaqiyatga katta hissa qo‘shdi."
+      },
+      {
+        "de": "Der Arzt gab ihm den Rat, mehr zu schlafen.",
+        "uz": "Shifokor unga ko‘proq uxlashni maslahat berdi."
+      },
+      {
+        "de": "Das Gespräch fand in einer freundlichen Atmosphäre statt.",
+        "uz": "Suhbat do‘stona muhitda bo‘lib o‘tdi."
+      },
+      {
+        "de": "Ich bin mit diesem Vorschlag völlig einverstanden.",
+        "uz": "Men bu taklifga to‘liq qo‘shilaman."
+      }
+    ]
+  },
+  {
+    "num": 13,
+    "lvl": "B2",
+    "title": "Infinitiv: o‘tgan zamon, majhul va haben/sein + zu",
+    "explanation": "B2 darajada Infinitiv konstruksiyalari nafaqat hozirgi zamon faol shaklida (<i>zu machen</i>), balki <b>o‘tgan zamon</b> va <b>majhul (Passiv)</b> shakllarida ham keladi:<br><br><ul><li><b>1) Infinitiv Perfekt (o‘tgan zamon):</b> <code>Partizip II + zu haben / zu sein</code><br><i>Er behauptet, das Buch <b>gelesen zu haben</b>.</i> (U kitobni o‘qib bo‘lganini da’vo qilyapti.)</li><li><b>2) Infinitiv Passiv (majhul):</b> <code>Partizip II + zu werden</code><br><i>Er hofft, bald <b>eingeladen zu werden</b>.</i> (U tez orada taklif qilinishiga umid qilyapti.)</li><li><b>3) haben + zu + Infinitiv (majburiyat — Aktiv!):</b> «qilishi shart» (= <i>müssen</i>):<br><i>Ich <b>habe</b> heute noch viel <b>zu arbeiten</b>.</i> (Bugun hali ko‘p ishlashim kerak.)</li><li><b>4) sein + zu + Infinitiv (imkoniyat/majburiyat — Passiv!):</b><br><i>Das <b>ist</b> leicht <b>zu verstehen</b>.</i> (Buni tushunish oson.)</li></ul><b>Maslahat:</b> <i>haben + zu + Infinitiv</i> da ega harakatni o‘zi bajaradi; <i>sein + zu + Infinitiv</i> da esa ega ustida harakat bajariladi!",
+    "examples": [
+      {
+        "de": "Er behauptet, den Brief schon abgeschickt zu haben.",
+        "uz": "U xatni allaqachon jo‘natib yuborganini da’vo qilyapti."
+      },
+      {
+        "de": "Sie freut sich darauf, zum Fest eingeladen zu werden.",
+        "uz": "U bayramga taklif qilinishidan xursand."
+      },
+      {
+        "de": "Ich habe heute noch viele E-Mails zu beantworten.",
+        "uz": "Bugun hali ko‘p elektron xatlarga javob berishim kerak."
+      },
+      {
+        "de": "Diese Aufgabe ist ohne Hilfe kaum zu lösen.",
+        "uz": "Bu vazifani yordamsiz hal qilib bo‘lmaydi."
+      },
+      {
+        "de": "Sie erinnert sich daran, als Kind oft hier gewesen zu sein.",
+        "uz": "U bolaligida tez-tez bu yerda bo‘lganini eslaydi."
+      },
+      {
+        "de": "Der Patient hofft, bald aus dem Krankenhaus entlassen zu werden.",
+        "uz": "Bemor tez orada kasalxonadan chiqarilishiga umid qilmoqda."
+      },
+      {
+        "de": "Du hast mir überhaupt nichts zu befehlen!",
+        "uz": "Menga buyruq berishga umuman haqqing yo‘q!"
+      },
+      {
+        "de": "Die Regeln sind von allen genau zu befolgen.",
+        "uz": "Qoidalarga hamma tomonidan aniq rioya qilinishi kerak."
+      },
+      {
+        "de": "Es tut mir leid, dich so lange warten gelassen zu haben.",
+        "uz": "Seni bunchalik uzoq kuttirib qo‘yganimdan afsusdaman."
+      },
+      {
+        "de": "Er fürchtet, bei der Prüfung nicht gefragt zu werden.",
+        "uz": "U imtihonda undan so‘rashmasligidan qo‘rqadi."
+      },
+      {
+        "de": "Wir haben noch einiges für die Reise zu erledigen.",
+        "uz": "Safar uchun hali bir nechta ishlarni bitirishimiz kerak."
+      },
+      {
+        "de": "Der Text ist wegen vieler Fachwörter schwer zu verstehen.",
+        "uz": "Matn ko‘p atamalar tufayli tushunishga qiyin."
+      },
+      {
+        "de": "Ich bin froh, dich rechtzeitig getroffen zu haben.",
+        "uz": "Seni o‘z vaqtida uchratganimdan xursandman."
+      },
+      {
+        "de": "Niemand mag es, ständig kritisiert zu werden.",
+        "uz": "Hech kim doimiy tanqid qilinishni yoqtirmaydi."
+      },
+      {
+        "de": "Was gibt es heute zum Mittagessen zu essen?",
+        "uz": "Bugun tushlikka yeyishga nima bor?"
+      },
+      {
+        "de": "Die Adresse war auf dem Umschlag nicht zu erkennen.",
+        "uz": "Konvertdagi manzilni tanib bo‘lmasdi."
+      },
+      {
+        "de": "Sie gab zu, einen Fehler gemacht zu haben.",
+        "uz": "U xato qilganini tan oldi."
+      },
+      {
+        "de": "Es ist wichtig, ernst genommen zu werden.",
+        "uz": "Jiddiy qabul qilinish muhimdir."
+      },
+      {
+        "de": "Die Schüler haben bis morgen ein Gedicht zu lernen.",
+        "uz": "O‘quvchilar ertagacha bir she’r yodlashlari kerak."
+      },
+      {
+        "de": "Ein solches Verhalten ist nicht zu akzeptieren.",
+        "uz": "Bunday xatti-harakatni qabul qilib bo‘lmaydi."
+      }
+    ]
+  },
+  {
+    "num": 14,
+    "lvl": "B2",
+    "title": "Nisbiy gaplar: dessen, deren, wer, was, wo(r)-",
+    "explanation": "B2 darajada nisbiy gaplar (Relativsätze) yanada boyiydi:<br><br><b>1) Genitivda nisbiy olmoshlar (kimning / nimasining):</b><ul><li><b>dessen</b> — mujskoy va sredniy birlik: <i>Der Mann, <b>dessen</b> Auto hier steht...</i> (Mashinasi bu yerda turgan kishi...)</li><li><b>deren</b> — jenskiy birlik va BARCHA ko‘plik: <i>Die Frau, <b>deren</b> Tasche... / Die Kinder, <b>deren</b> Eltern...</i></li></ul><b>Diqqat:</b> <i>dessen / deren</i> dan keyin kelgan otning artikli tushib qoladi! (<s>dessen das Auto</s> emas, <b>dessen Auto</b>).<br><br><b>2) Umumiy / shaxssiz nisbiy olmoshlar:</b><ul><li><b>wer ... (der ...)</b> — kimki ... (o‘sha): <i><b>Wer</b> viel übt, (der) spricht bald gut.</i></li><li><b>was</b> — <i>alles, etwas, nichts, viel, das</i> va butun gapga ishora qilganda: <i>Alles, <b>was</b> er sagt, stimmt. Er kam zu spät, <b>was</b> mich ärgerte.</i></li><li><b>wo / worauf / wofür / womit</b> — joy yoki predlogli narsa uchun: <i>Die Stadt, <b>wo</b> ich lebe. Das ist etwas, <b>worüber</b> ich mich freue.</i></li></ul><b>Maslahat:</b> Butun bir gapni izohlamoqchi bo‘lsangiz, verguldan keyin <b>was</b> ishlating!",
+    "examples": [
+      {
+        "de": "Der Kollege, dessen Laptop kaputt ist, arbeitet heute von zu Hause.",
+        "uz": "Noutbuki buzilgan hamkasbim bugun uydan ishlayapti."
+      },
+      {
+        "de": "Die Frau, deren Sohn in Berlin studiert, ist meine Nachbarin.",
+        "uz": "O‘g‘li Berlinda o‘qiydigan ayol mening qo‘shnim."
+      },
+      {
+        "de": "Die Studenten, deren Ergebnisse gut sind, bekommen ein Stipendium.",
+        "uz": "Natijalari yaxshi bo‘lgan talabalar stipendiya oladilar."
+      },
+      {
+        "de": "Alles, was glänzt, ist nicht Gold.",
+        "uz": "Yaltiragan hamma narsa ham oltin emas."
+      },
+      {
+        "de": "Er hat die Prüfung bestanden, was uns alle sehr freut.",
+        "uz": "U imtihondan o‘tdi, bu esa hammamizni juda xursand qildi."
+      },
+      {
+        "de": "Wer nicht wagt, der nicht gewinnt.",
+        "uz": "Tavakkal qilmagan yutmaydi."
+      },
+      {
+        "de": "Das ist das Beste, was mir je passiert ist.",
+        "uz": "Bu hayotimda sodir bo‘lgan eng yaxshi narsa."
+      },
+      {
+        "de": "Die Stadt, wo ich aufgewachsen bin, hat sich stark verändert.",
+        "uz": "Men ulg‘aygan shahar juda o‘zgarib ketgan."
+      },
+      {
+        "de": "Es gibt nichts, worüber wir uns streiten müssten.",
+        "uz": "Tortishishimiz kerak bo‘lgan hech narsa yo‘q."
+      },
+      {
+        "de": "Das Kind, dessen Spielzeug verloren ging, weint.",
+        "uz": "O‘yinchog‘i yo‘qolgan bola yig‘layapti."
+      },
+      {
+        "de": "Das ist ein Thema, wofür sich viele junge Leute interessieren.",
+        "uz": "Bu ko‘plab yoshlar qiziqadigan mavzu."
+      },
+      {
+        "de": "Wer zuerst kommt, mahlt zuerst.",
+        "uz": "Kim birinchi kelsa, o‘sha birinchi navbat oladi."
+      },
+      {
+        "de": "Sie half mir sofort, wofür ich ihr sehr dankbar bin.",
+        "uz": "U menga darhol yordam berdi, buning uchun undan juda minnatdorman."
+      },
+      {
+        "de": "Die Firma, deren Produkte weltweit verkauft werden, wächst schnell.",
+        "uz": "Mahsulotlari butun dunyoda sotiladigan kompaniya tez o‘smoqda."
+      },
+      {
+        "de": "Nichts, was er erzählte, entsprach der Wahrheit.",
+        "uz": "U aytib bergan hech bir narsa haqiqatga to‘g‘ri kelmasdi."
+      },
+      {
+        "de": "Das Hotel, in dem (wo) wir übernachtet haben, war sehr ruhig.",
+        "uz": "Biz tunab qolgan mehmonxona juda tinch edi."
+      },
+      {
+        "de": "Das ist eine Sache, worauf man achten sollte.",
+        "uz": "Bu e’tibor berish kerak bo‘lgan narsa."
+      },
+      {
+        "de": "Der Autor, dessen neues Buch bald erscheint, gibt heute ein Interview.",
+        "uz": "Yangi kitobi tez orada chiqadigan muallif bugun intervyu bermoqda."
+      },
+      {
+        "de": "Was du heute kannst besorgen, das verschiebe nicht auf morgen.",
+        "uz": "Bugun qila oladigan ishingni ertaga qoldirma."
+      },
+      {
+        "de": "Wir besuchten das Dorf, aus dem meine Großeltern stammen.",
+        "uz": "Biz bobo-buvilarim kelib chiqqan qishloqqa bordik."
+      }
+    ]
+  },
+  {
+    "num": 15,
+    "lvl": "B2",
+    "title": "Modal yuklamalar: doch, mal, ja, eben, halt, wohl, denn",
+    "explanation": "<b>Modal yuklamalar (Modalpartikeln)</b> gapning grammatik ma’nosini o‘zgartirmaydi, lekin nutqqa <b>hissiyot, ohang va tabiiylik</b> beradi. Ular urg‘u olmaydi va gap o‘rtasida (Mittelfeld) turadi.<br><br><ul><li><b>doch:</b> 1) «axir, bilasan-ku»: <i>Das weißt du <b>doch</b>!</i> 2) muloyim taklif: <i>Komm <b>doch</b> rein!</i></li><li><b>mal:</b> iltimosni yumshatadi («bir, shunchaki»): <i>Schau <b>mal</b>! Kannst du mir <b>mal</b> helfen?</i></li><li><b>ja:</b> hayrat yoki hammaga ma’lum fakt: <i>Das ist <b>ja</b> toll! Du bist <b>ja</b> schon da!</i></li><li><b>eben / halt:</b> taqdirga tan berish, «shunaqa, boshqa iloj yo‘q»: <i>Das ist <b>eben/halt</b> so.</i></li><li><b>denn:</b> savolga samimiy qiziqish qo‘shadi: <i>Wie spät ist es <b>denn</b>? Was machst du <b>denn</b> hier?</i></li><li><b>wohl:</b> taxmin («ehtimol, bo‘lsa kerak»): <i>Er ist <b>wohl</b> krank.</i></li></ul><b>Maslahat:</b> Iltimos qilganda <b>mal</b> va <b>doch</b> qo‘shsangiz (<i>Kommen Sie doch mal vorbei!</i>), nemischa nutqingiz juda iliq va tabiiy eshitiladi.",
+    "examples": [
+      {
+        "de": "Komm doch bitte mal kurz her!",
+        "uz": "Iltimos, bir daqiqaga bu yerga kel!"
+      },
+      {
+        "de": "Das ist ja eine wunderbare Überraschung!",
+        "uz": "Bu naqadar ajoyib kutilmagan sovg‘a-ya!"
+      },
+      {
+        "de": "Was machst du denn so spät noch hier?",
+        "uz": "Buncha kech payt bu yerda nima qilyapsan-a?"
+      },
+      {
+        "de": "Das habe ich dir doch gestern schon gesagt!",
+        "uz": "Buni senga kecha aytgan edim-ku!"
+      },
+      {
+        "de": "Das Leben ist halt nicht immer einfach.",
+        "uz": "Hayot har doim ham oson emas-da."
+      },
+      {
+        "de": "Er wird den Termin wohl vergessen haben.",
+        "uz": "U uchrashuvni unutgan bo‘lsa kerak."
+      },
+      {
+        "de": "Kannst du mir mal kurz dein Handy leihen?",
+        "uz": "Menga telefoningni bir zumga berib tura olasanmi?"
+      },
+      {
+        "de": "Wo kommst du denn her?",
+        "uz": "Qayerdan kelyapsan-a?"
+      },
+      {
+        "de": "Setz dich doch, wir haben genug Zeit.",
+        "uz": "O‘tiraver, vaqtimiz yetarli."
+      },
+      {
+        "de": "Du siehst ja heute richtig glücklich aus!",
+        "uz": "Bugun chindan ham juda baxtli ko‘rinyapsan-ku!"
+      },
+      {
+        "de": "Wenn der Bus nicht fährt, müssen wir eben zu Fuß gehen.",
+        "uz": "Avtobus yurmasa, piyoda ketishimizga to‘g‘ri keladi-da."
+      },
+      {
+        "de": "Probier doch mal diesen leckeren Kuchen!",
+        "uz": "Mana bu mazali pirogni bir tatib ko‘r-chi!"
+      },
+      {
+        "de": "Wie heißt dieses Wort denn auf Deutsch?",
+        "uz": "Bu so‘z nemis tilida nima deb ataladi-a?"
+      },
+      {
+        "de": "Das kann doch nicht dein Ernst sein!",
+        "uz": "Axir jiddiy gapirmayapsan-ku!"
+      },
+      {
+        "de": "Sie ist wohl schon ins Bett gegangen.",
+        "uz": "U allaqachon yotgan bo‘lsa kerak."
+      },
+      {
+        "de": "Sag mal, hast du morgen Nachmittag Zeit?",
+        "uz": "Ayt-chi, ertaga tushdan keyin vaqting bormi?"
+      },
+      {
+        "de": "Es regnet schon wieder — das ist eben Aprilwetter.",
+        "uz": "Yana yomg‘ir yog‘yapti — aprel ob-havosi shunaqa-da."
+      },
+      {
+        "de": "Ihr kennt euch ja schon lange!",
+        "uz": "Sizlar bir-biringizni anchadan beri taniysizlar-ku!"
+      },
+      {
+        "de": "Mach doch einfach das Fenster auf, wenn es warm ist.",
+        "uz": "Issiq bo‘lsa, shunchaki derazani ochib qo‘y."
+      },
+      {
+        "de": "Warum hast du denn nichts gesagt?",
+        "uz": "Nega hech narsa demading-a?"
+      }
+    ]
+  },
+  {
+    "num": 16,
+    "lvl": "B2",
+    "title": "So‘z tartibi: Mittelfeld, TeKaMoLo, nicht ning o‘rni",
+    "explanation": "<b>Mittelfeld</b> — gapdagi ikkita fe’l bo‘lagi (masalan, <i>habe ... gekauft</i>) orasidagi maydon. Bu yerdagi tartib aniq qoidalarga tayanadi:<br><br><b>1) Olmoshlar tartibi:</b><ul><li>Olmosh (<i>es, ihn, mir</i>) har doim otdan <b>oldin</b> keladi!</li><li>Ikki olmosh kelsa: <b>Akkusativ + Dativ</b> (<i>Ich gebe <b>es ihm</b></i>).</li><li>Ikki ot kelsa: <b>Dativ + Akkusativ</b> (<i>Ich gebe <b>dem Mann das Buch</b></i>).</li></ul><b>2) TeKaMoLo:</b> Temporal (qachon) → Kausal (nega) → Modal (qanday) → Lokal (qayerga/qayerda).<br><br><b>3) nicht ning o‘rni:</b><ul><li>Fe’l oxiridagi qismdan, predlogli joydan va sifatdan <b>OLDIN</b>: <i>Er fährt heute <b>nicht</b> nach Berlin.</i></li><li>Vaqt va boshqa olmoshlardan <b>KEYIN</b>: <i>Ich sehe ihn heute <b>nicht</b>.</i></li></ul><b>Maslahat:</b> Esda tuting: qisqa so‘zlar (olmoshlar) chapga, yangi/muhim ma’lumot (otlar) esa o‘ngga — gap oxiriga yaqinroq joylashadi!",
+    "examples": [
+      {
+        "de": "Ich gebe meinem Freund morgen das Buch.",
+        "uz": "Ertaga do‘stimga kitobni beraman."
+      },
+      {
+        "de": "Ich gebe es ihm morgen.",
+        "uz": "Ertaga uni unga beraman."
+      },
+      {
+        "de": "Er fährt heute wegen der Arbeit mit dem Zug nach Hamburg.",
+        "uz": "U bugun ish sababli poyezdda Gamburgga ketyapti."
+      },
+      {
+        "de": "Sie hat mir die Geschichte gestern sehr genau erzählt.",
+        "uz": "U kecha menga hikoyani juda batafsil aytib berdi."
+      },
+      {
+        "de": "Ich habe ihn leider noch nicht angerufen.",
+        "uz": "Afsuski, unga hali qo‘ng‘iroq qilmadim."
+      },
+      {
+        "de": "Wir können das Paket heute nicht zur Post bringen.",
+        "uz": "Posilkani bugun pochtaga olib bora olmaymiz."
+      },
+      {
+        "de": "Der Lehrer erklärt den Schülern geduldig die Regel.",
+        "uz": "O‘qituvchi o‘quvchilarga qoidani sabr bilan tushuntirmoqda."
+      },
+      {
+        "de": "Er erklärt sie ihnen geduldig.",
+        "uz": "U uni ularga sabr bilan tushuntirmoqda."
+      },
+      {
+        "de": "Nicht am Montag, sondern am Dienstag findet das Treffen statt.",
+        "uz": "Uchrashuv dushanba kuni emas, balki seshanba kuni bo‘lib o‘tadi."
+      },
+      {
+        "de": "Sie hat ihren Koffer gestern aus Eile im Taxi vergessen.",
+        "uz": "U kecha shoshilganidan chamadonini taksida unutib qoldirdi."
+      },
+      {
+        "de": "Ich kaufe mir diese Woche keine neuen Schuhe.",
+        "uz": "Men bu hafta o‘zimga yangi tufli sotib olmayman."
+      },
+      {
+        "de": "Er liest abends im Bett meistens einen Krimi.",
+        "uz": "U kechqurun yotoqda ko‘pincha detektiv o‘qiydi."
+      },
+      {
+        "de": "Wir haben uns am Wochenende trotz des Regens gut erholt.",
+        "uz": "Dam olish kunlari yomg‘irga qaramay yaxshi dam oldik."
+      },
+      {
+        "de": "Kannst du es mir bitte noch einmal zeigen?",
+        "uz": "Buni menga yana bir bor ko‘rsata olasanmi?"
+      },
+      {
+        "de": "Er hat das Formular nicht richtig ausgefüllt.",
+        "uz": "U anketani to‘g‘ri to‘ldirmadi."
+      },
+      {
+        "de": "Sie schickt ihrer Mutter jeden Monat ein Päckchen.",
+        "uz": "U onasiga har oy kichik posilka yuboradi."
+      },
+      {
+        "de": "Ich bin gestern Abend nicht spät ins Bett gegangen.",
+        "uz": "Kecha kechqurun uxlashga kech yotmadim."
+      },
+      {
+        "de": "Aus diesem Grund konnten wir leider nicht teilnehmen.",
+        "uz": "Shu sababli biz afsuski ishtirok eta olmadik."
+      },
+      {
+        "de": "Das Kind hat seiner Oma stolz das Bild gezeigt.",
+        "uz": "Bola buvisiga rasmni g‘urur bilan ko‘rsatdi."
+      },
+      {
+        "de": "Ich möchte heute Abend nicht zu Hause bleiben.",
+        "uz": "Bugun kechqurun uyda qolishni xohlamayman."
+      }
+    ]
+  },
+  {
+    "num": 17,
+    "lvl": "B2",
+    "title": "Ajraladigan va ajralmaydigan old qo‘shimchalar",
+    "explanation": "Nemis fe’llaridagi old qo‘shimchalar (Präfixe) uch guruhga bo‘linadi:<br><br><b>1) Har doim ajraladigan (urg‘u prefiksda!):</b> <i>ab-, an-, auf-, aus-, bei-, ein-, mit-, nach-, vor-, weg-, zu-, zurück-</i>. Präsensda gap oxiriga o‘tadi, Perfektda <b>-ge-</b> o‘rtaga kiradi (<i>auf<b>ge</b>standen</i>).<br><br><b>2) Har doim ajralmaydigan (urg‘u o‘zakda!):</b> <b>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</b>. Ajralmaydi va Perfektda <b>ge- OLMAYDI</b> (<i>verstanden, besucht</i>).<br><br><b>3) Ikkilanuvchi prefikslar (urg‘uga qarab!):</b> <b>durch-, über-, um-, unter-, wieder-</b>.<ul><li><b>Urg‘u prefiksda → ajraladi</b> (ko‘pincha to‘g‘ridan-to‘g‘ri jismoniy ma’no): <i>Der Fährmann setzt die Leute <b>über</b>.</i> (Narigi qirg‘oqqa o‘tkazadi.)</li><li><b>Urg‘u o‘zakda → ajralmaydi</b> (ko‘pincha ko‘chma ma’no): <i>Er <b>übersetzt</b> den Text.</i> (Matnni tarjima qiladi.)</li><li><i>umfahren:</i> <b>um</b>fahren (aylanib o‘tmoq — ajralmaydi) vs <b>um</b>fahren (urib yiqitmoq — ajraladi!).</li></ul><b>Maslahat:</b> <i>be-emp-ent-er-ge-miss-ver-zer</i> sakkizligini yodlang — bular hech qachon ajralmaydi va hech qachon <i>ge-</i> olmaydi!",
+    "examples": [
+      {
+        "de": "Er übersetzt den Artikel ins Usbekische.",
+        "uz": "U maqolani o‘zbek tiliga tarjima qilyapti."
+      },
+      {
+        "de": "Der Zug fährt pünktlich um acht Uhr ab.",
+        "uz": "Poyezd roppa-rosa soat sakkizda jo‘naydi."
+      },
+      {
+        "de": "Ich habe das lange Wort endlich verstanden.",
+        "uz": "Men bu uzun so‘zni nihoyat tushundim."
+      },
+      {
+        "de": "Bitte wiederholen Sie den letzten Satz!",
+        "uz": "Iltimos, oxirgi gapni takrorlang!"
+      },
+      {
+        "de": "Er holt seinen Schlüssel aus der Tasche wieder.",
+        "uz": "U kalitini sumkasidan qaytarib olyapti."
+      },
+      {
+        "de": "Wir umfahren den Stau über eine Nebenstraße.",
+        "uz": "Biz tirbandlikni yondosh ko‘cha orqali aylanib o‘tyapmiz."
+      },
+      {
+        "de": "Pass auf, sonst fährst du das Schild um!",
+        "uz": "Ehtiyot bo‘l, aks holda belgini urib yiqitasan!"
+      },
+      {
+        "de": "Sie hat ihre Freunde am Wochenende besucht.",
+        "uz": "U dam olish kunlari do‘stlarini ko‘rgani bordi."
+      },
+      {
+        "de": "Ich stehe jeden Werktag um halb sieben auf.",
+        "uz": "Men har ish kuni soat olti yarimda turaman."
+      },
+      {
+        "de": "Die Firma hat ein neues Produkt entwickelt.",
+        "uz": "Kompaniya yangi mahsulot ishlab chiqardi."
+      },
+      {
+        "de": "Der Lehrer unterbricht den Schüler nicht gern.",
+        "uz": "O‘qituvchi o‘quvchining gapini bo‘lishni yoqtirmaydi."
+      },
+      {
+        "de": "Das Boot setzt uns auf die andere Insel über.",
+        "uz": "Qayiq bizni narigi orolga o‘tkazib qo‘yadi."
+      },
+      {
+        "de": "Ich habe meinen Regenschirm im Büro vergessen.",
+        "uz": "Soyabonimni ofisda unutib qoldirdim."
+      },
+      {
+        "de": "Sie bereitet sich gründlich auf das Examen vor.",
+        "uz": "U imtihonga puxta tayyorgarlik ko‘rmoqda."
+      },
+      {
+        "de": "Das Glas fiel herunter und zerbrach in tausend Stücke.",
+        "uz": "Stakan tushib ketdi va ming bo‘lakka bo‘linib sindi."
+      },
+      {
+        "de": "Er unterschreibt den Arbeitsvertrag sofort.",
+        "uz": "U mehnat shartnomasini darhol imzolaydi."
+      },
+      {
+        "de": "Wir müssen dieses Problem genau durchdenken.",
+        "uz": "Biz bu muammoni yaxshilab o‘ylab ko‘rishimiz kerak."
+      },
+      {
+        "de": "Die Sonne geht im Osten auf und im Westen unter.",
+        "uz": "Quyosh sharqdan chiqadi va g‘arbda botadi."
+      },
+      {
+        "de": "Ich empfehle dir diesen Film wirklich sehr.",
+        "uz": "Men senga bu filmni chindan ham tavsiya qilaman."
+      },
+      {
+        "de": "Nach dem Urlaub kehren wir nach Taschkent zurück.",
+        "uz": "Ta‘tildan keyin Toshkentga qaytib kelamiz."
+      }
+    ]
+  },
+  {
+    "num": 18,
+    "lvl": "B2",
+    "title": "Otlashgan sifat va sifatdoshlar",
+    "explanation": "Nemis tilida sifat (<i>neu, gut, deutsch</i>) va sifatdoshlarni (<i>angestellt, reisend</i>) <b>katta harf</b> bilan yozib, otga aylantirish mumkin. Lekin ular <b>sifat kabi turlanishda davom etadi!</b><br><br><b>1) Odamlar (der/die):</b><ul><li><i>der Deutsche / ein Deutscher</i> (nemis kishi), <i>die Deutsche / eine Deutsche</i> (nemis ayol)</li><li><i>der Angestellte / ein Angestellter</i> (xodim), <i>der Reisende</i> (sayohatchi), <i>der Bekannte</i> (tanish), <i>der Verwandte</i> (qarindosh), <i>der Erwachsene</i> (katta yoshli)</li></ul><b>2) Mavhum tushunchalar (das):</b><ul><li><i>etwas Neues, nichts Gutes, viel Schönes, alles Gute</i></li><li><i>das Wichtigste</i> (eng muhimi), <i>das Beste</i> (eng yaxshisi)</li></ul><b>Eslatma:</b> <i>etwas, nichts, viel, wenig</i> dan keyin sifat <b>-es</b> (Nom/Akk) va Dativda <b>-em</b> oladi: <i>mit etwas Gutem</i>.<br><br><b>Maslahat:</b> «<i>Ich wünsche dir alles Gut<b>e</b>!</i>» (lekin «<i>etwas Gut<b>es</b>!</i>») — artikl bor-yo‘qligiga qarab qo‘shimcha qo‘yiladi!",
+    "examples": [
+      {
+        "de": "Ich wünsche Ihnen zum Geburtstag alles Gute!",
+        "uz": "Sizga tug‘ilgan kuningiz bilan barcha ezguliklarni tilayman!"
+      },
+      {
+        "de": "Gibt es heute etwas Neues in der Zeitung?",
+        "uz": "Bugun gazetada biror yangi gap bormi?"
+      },
+      {
+        "de": "Das Wichtigste im Leben ist die Gesundheit.",
+        "uz": "Hayotda eng muhimi — bu salomatlik."
+      },
+      {
+        "de": "Ein Bekannter von mir arbeitet bei Siemens.",
+        "uz": "Mening bir tanishim Siemensda ishlaydi."
+      },
+      {
+        "de": "Alle Reisenden müssen ihre Pässe zeigen.",
+        "uz": "Barcha sayohatchilar pasportlarini ko‘rsatishlari kerak."
+      },
+      {
+        "de": "Die Deutschen trinken sehr gern Kaffee.",
+        "uz": "Nemislar qahva ichishni juda yaxshi ko‘rishadi."
+      },
+      {
+        "de": "Ein Deutscher hat mir den Weg zum Museum erklärt.",
+        "uz": "Bir nemis menga muzeyga boradigan yo‘lni tushuntirdi."
+      },
+      {
+        "de": "Ich habe gestern nichts Interessantes im Fernsehen gesehen.",
+        "uz": "Kecha televizorda qiziq hech narsa ko‘rmadim."
+      },
+      {
+        "de": "Das Beste kommt bekanntlich zum Schluss.",
+        "uz": "Ma’lumki, eng yaxshisi oxirida keladi."
+      },
+      {
+        "de": "Viele Erwachsene lernen heute eine neue Sprache.",
+        "uz": "Bugun ko‘plab kattalar yangi til o‘rganishmoqda."
+      },
+      {
+        "de": "Er ist ein neuer Angestellter in unserer Abteilung.",
+        "uz": "U bizning bo‘limimizdagi yangi xodim."
+      },
+      {
+        "de": "Wir haben im Urlaub viel Schönes erlebt.",
+        "uz": "Ta‘tilda ko‘plab go‘zal voqealarni boshdan kechirdik."
+      },
+      {
+        "de": "Sie unterhielt sich mit einer Fremden im Zug.",
+        "uz": "U poyezdda bir notanish ayol bilan suhbatlashdi."
+      },
+      {
+        "de": "Das Alte muss manchmal dem Neuen Platz machen.",
+        "uz": "Eski ba’zan yangisiga joy bo‘shatib berishi kerak."
+      },
+      {
+        "de": "Auf das Schlimmste vorbereitet zu sein, schadet nie.",
+        "uz": "Eng yomoniga tayyor bo‘lish hech qachon zarar qilmaydi."
+      },
+      {
+        "de": "Die Verletzten wurden sofort ins Krankenhaus gebracht.",
+        "uz": "Jarohatlanganlar darhol kasalxonaga olib ketildi."
+      },
+      {
+        "de": "Er hat mir etwas sehr Wichtiges anvertraut.",
+        "uz": "U menga juda muhim bir sirni ishondi."
+      },
+      {
+        "de": "Viele Arbeitslose suchen nach neuen Chancen.",
+        "uz": "Ko‘plab ishsizlar yangi imkoniyatlar qidirishmoqda."
+      },
+      {
+        "de": "Ich spreche gerade mit meinem Verwandten aus Buchara.",
+        "uz": "Hozir buxorolik qarindoshim bilan gaplashyapman."
+      },
+      {
+        "de": "Das Schöne an dieser Stadt sind die vielen Parks.",
+        "uz": "Bu shaharning go‘zal jihati — ko‘plab bog‘laridir."
+      }
+    ]
+  }
+]

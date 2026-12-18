@@ -1,0 +1,479 @@
+### 1|O‘tgan zamon: Perfekt
+<b>Perfekt</b> — og‘zaki nutqda eng ko‘p ishlatiladigan o‘tgan zamon shakli. Yozma hikoyalarda Präteritum ko‘proq bo‘lsa, kundalik suhbatda deyarli hamma narsa Perfektda aytiladi.<br><br><b>Formula:</b> <code>haben / sein (2-o‘rinda tuslanadi) + ... + Partizip II (gapning eng oxirida)</code><br><br><b>1) haben bilan:</b> ko‘pchilik fe’llar (o‘timli va holat o‘zgarishini bildirmaydigan fe’llar): <i>lernen → gelernt, machen → gemacht, kaufen → gekauft, schreiben → geschrieben</i>.<br><b>2) sein bilan:</b> harakat (A nuqtadan B nuqtaga borish) va holat o‘zgarishi fe’llari hamda <i>sein, bleiben, werden</i>: <i>gehen → gegangen, fahren → gefahren, fliegen → geflogen, kommen → gekommen, aufstehen → aufgestanden</i>.<br><br><b>Partizip II yasalishi:</b><ul><li><b>To‘g‘ri fe’llar:</b> <code>ge- + o‘zak + -t</code> (machen → gemacht)</li><li><b>Noto‘g‘ri fe’llar:</b> <code>ge- + (o‘zgargan o‘zak) + -en</code> (trinken → getrunken)</li><li><b>Ajraladigan prefiks:</b> <code>prefiks + ge- + ...</code> (einkaufen → eingekauft)</li><li><b>Ajralmaydigan prefiks (be-, ver-, er-, ent-) va -ieren:</b> <b>ge-</b> qo‘yilmaydi! (besuchen → besucht, studieren → studiert)</li></ul><b>Odatiy xato:</b> <i>Ich bin ein Buch gekauft</i> deyish (xato, to‘g‘risi: <b>habe</b>) yoki <i>gestudiert</i> deyish (to‘g‘risi: <b>studiert</b>).<br><br><b>Maslahat:</b> Yangi fe’l o‘rganganda uning 3 shaklini va <i>haben/sein</i> yordamchi fe’lini birga yodlang.
+---
+Ich habe gestern Deutsch gelernt.|Kecha men nemis tilini o‘rgandim.
+Wir haben zusammen zu Mittag gegessen.|Biz birga tushlik qildik.
+Er hat einen langen Brief geschrieben.|U uzun xat yozdi.
+Sie hat ein neues Kleid gekauft.|U yangi ko‘ylak sotib oldi.
+Hast du meine Nachricht gelesen?|Xabarimni o‘qidingmi?
+Ich bin um sieben Uhr aufgestanden.|Men soat yettida turdim.
+Wir sind mit dem Zug nach Samarkand gefahren.|Biz poyezdda Samarqandga bordik.
+Er ist nach Berlin geflogen.|U Berlinga uchib ketdi.
+Wann bist du nach Hause gekommen?|Uyga qachon kelding?
+Ich habe meine Freunde im Park besucht.|Men bog‘da do‘stlarimni ko‘rgani bordim.
+Sie hat drei Jahre in Taschkent studiert.|U uch yil Toshkentda o‘qidi.
+Habt ihr den Film schon gesehen?|Sizlar filmni ko‘rdingizmi?
+Es hat die ganze Nacht geschneit.|Tun bo‘yi qor yog‘di.
+Ich bin am Wochenende zu Hause geblieben.|Dam olish kunlari uyda qoldim.
+Mein Vater hat das Auto repariert.|Otam mashinani tuzatdi.
+Wir haben viel über das Projekt gesprochen.|Biz loyiha haqida ko‘p gaplashdik.
+Sie ist gestern sehr früh eingeschlafen.|U kecha juda erta uxlab qoldi.
+Ich habe meinen Schlüssel leider verloren.|Afsuski, kalitimni yo‘qotib qo‘ydim.
+Was hast du am Sonntag gemacht?|Yakshanba kuni nima qilding?
+Alle Gäste sind pünktlich angekommen.|Barcha mehmonlar o‘z vaqtida yetib keldi.
+
+### 2|Dativ (jo‘nalish kelishigi)
+<b>Dativ</b> — nemis tilidagi uchinchi kelishik bo‘lib, «<b>Wem?</b>» (Kimga?) va «<b>Wo?</b>» (Qayerda?) savollariga javob beradi.<br><br><b>Artikllarning o‘zgarishi:</b><br><table border="1"><tr><th>Jins</th><th>Nominativ</th><th>Dativ (aniq)</th><th>Dativ (noaniq)</th></tr><tr><td>Mujskoy</td><td>der</td><td><b>dem</b></td><td><b>einem</b></td></tr><tr><td>Jenskiy</td><td>die</td><td><b>der</b></td><td><b>einer</b></td></tr><tr><td>Sredniy</td><td>das</td><td><b>dem</b></td><td><b>einem</b></td></tr><tr><td>Ko‘plik</td><td>die</td><td><b>den (+n)</b></td><td><b>meinen (+n)</b></td></tr></table><br><b>Muhim qoida:</b> Ko‘plikdagi Dativda otning oxiriga (agar -n yoki -s bilan tugamagan bo‘lsa) <b>-n</b> qo‘shiladi: <i>mit den Kindern, bei den Freunden</i>.<br><br><b>Kishilik olmoshlari Dativda:</b> <i>mir (menga), dir (senga), ihm (unga - er/es), ihr (unga - sie), uns (bizga), euch (sizlarga), ihnen (ularga), Ihnen (Sizga)</i>.<br><br><b>Dativ talab qiluvchi asosiy fe’llar:</b> <i>helfen (yordam bermoq), danken (rahmat aytmoq), gefallen (yoqmoq), gehören (tegishli bo‘lmoq), schmecken (mazali tuyulmoq), antworten (javob bermoq), gratulieren (tabriklamoq)</i>.<br><br><b>Maslahat:</b> «<i>Wie geht es <b>dir</b>? — Danke, es geht <b>mir</b> gut!</i>» iborasini eslang — bu aynan Dativ!
+---
+Ich helfe meinem Freund bei den Hausaufgaben.|Men do‘stimga uy vazifasida yordam beryapman.
+Kannst du mir bitte das Salz geben?|Menga tuzni uzatib yubora olasanmi?
+Das Buch gehört der Lehrerin.|Bu kitob o‘qituvchi ayolga tegishli.
+Der Kaffee schmeckt mir sehr gut.|Qahva menga juda yoqdi (mazali).
+Wir danken Ihnen herzlich für die Hilfe.|Yordamingiz uchun Sizga chin dildan rahmat aytamiz.
+Die neue Wohnung gefällt uns sehr.|Yangi kvartira bizga juda yoqdi.
+Er kauft seiner Mutter schöne Blumen.|U onasiga chiroyli gullar sotib olyapti.
+Ich gratuliere dir zum Geburtstag!|Seni tug‘ilgan kuning bilan tabriklayman!
+Der Arzt hilft den kranken Kindern.|Shifokor kasal bolalarga yordam beryapti.
+Antworten Sie mir bitte bis morgen!|Iltimos, menga ertagacha javob bering!
+Dieses Auto gehört meinem Bruder.|Bu mashina akamga tegishli.
+Wie geht es deiner Familie?|Oilangning ahvoli qanday?
+Ich zeige dem Gast unsere Stadt.|Men mehmonga shahrimizni ko‘rsatyapman.
+Die Jacke passt ihm perfekt.|Kurtka unga juda mos tushdi.
+Was schenkst du deinem Vater?|Otangga nima sovg‘a qilasan?
+Es tut mir leid, ich habe keine Zeit.|Afsusdaman, vaqtim yo‘q.
+Der Film hat allen Zuschauern gefallen.|Film barcha tomoshabinlarga yoqdi.
+Sie schreibt ihrer Freundin eine E-Mail.|U dugonasiga elektron xat yozyapti.
+Glaubst du mir wirklich nicht?|Menga chindan ham ishonmaysanmi?
+Das Essen hat den Gästen gut geschmeckt.|Taom mehmonlarga juda ma’qul keldi.
+
+### 3|Dativ va Akkusativ predloglari
+Nemis tilida har bir predlog o‘zidan keyin aniq bir kelishikni talab qiladi.<br><br><b>1) Faqat Dativ talab qiluvchi predloglar:</b> <b>aus, bei, mit, nach, seit, von, zu</b> (eslab qolish uchun: <i>aus-bei-mit-nach-seit-von-zu</i>) hamda <i>gegenüber</i>.<br><ul><li><b>aus:</b> dan (kelib chiqish, ichidan): <i>Ich komme aus Usbekistan.</i></li><li><b>mit:</b> bilan: <i>Ich fahre mit dem Bus.</i></li><li><b>nach:</b> ga (shahar/davlatga), dan keyin: <i>nach Berlin, nach dem Unterricht</i>.</li><li><b>zu:</b> ga (odamga, joyga): <i>Ich gehe zum Arzt (zu + dem = zum).</i></li><li><b>bei:</b> da (yonida, ishxonasida): <i>Ich wohne bei meinen Eltern.</i></li><li><b>seit:</b> dan beri (vaqt): <i>seit einem Jahr</i>.</li></ul><b>2) Faqat Akkusativ talab qiluvchi predloglar:</b> <b>durch, für, gegen, ohne, um</b> (eslab qolish: <i>do-f-g-o-u</i>).<br><ul><li><b>für:</b> uchun: <i>Das Geschenk ist für dich.</i></li><li><b>ohne:</b> siz: <i>ohne meinen Freund</i>.</li><li><b>gegen:</b> qarshi, taxminan: <i>gegen 18 Uhr</i>.</li><li><b>durch:</b> orqali: <i>durch den Park</i>.</li><li><b>um:</b> atrofida, soatda: <i>um 9 Uhr</i>.</li></ul><b>Qisqartmalar:</b> <i>zu + dem = zum, zu + der = zur, bei + dem = beim, von + dem = vom</i>.
+---
+Ich fahre jeden Morgen mit der U-Bahn.|Har kuni ertalab metroda boraman.
+Mein Freund kommt aus Deutschland.|Do‘stim Germaniyadan kelgan.
+Nach dem Unterricht gehen wir ins Café.|Darsdan keyin kafega boramiz.
+Ich muss heute zum Zahnarzt gehen.|Bugun tish shifokoriga borishim kerak.
+Sie wohnt noch bei ihren Eltern.|U hali ham ota-onasinikida yashaydi.
+Ich lerne seit sechs Monaten Deutsch.|Olti oydan beri nemis tilini o‘rganyapman.
+Dieses Geschenk ist für meine Schwester.|Bu sovg‘a singlim uchun.
+Ich trinke Kaffee immer ohne Zucker.|Qahvani har doim shakarsiz ichaman.
+Wir gehen durch den großen Park spazieren.|Biz katta bog‘ orqali sayr qilyapmiz.
+Der Zug kommt gegen zehn Uhr an.|Poyezd soat o‘nlar atrofida yetib keladi.
+Die Familie sitzt um den runden Tisch.|Oila dumaloq stol atrofida o‘tiribdi.
+Ich habe das Buch von meinem Lehrer bekommen.|Kitobni o‘qituvchimdan oldim.
+Wir fliegen nächste Woche nach München.|Kelasi hafta Myunxenga uchamiz.
+Ohne deine Hilfe schaffe ich es nicht.|Sening yordamingizsiz buni uddalay olmayman.
+Er arbeitet bei einer großen Firma.|U katta firmada ishlaydi.
+Ich gehe jetzt zur Bank.|Hozir bankka ketyapman.
+Was hast du gegen meinen Plan?|Mening rejamga qarshi nimang bor?
+Vom Bahnhof bis zum Hotel ist es nicht weit.|Vokzaldan mehmonxonagacha uzoq emas.
+Ich kaufe Blumen für meine Mutter.|Onam uchun gullar sotib olyapman.
+Seit dem Sommer treibe ich regelmäßig Sport.|Yozdan beri muntazam sport bilan shug‘ullanaman.
+
+### 4|Ikki kelishikli predloglar (Wechselpräpositionen)
+Nemis tilida 9 ta predlog vaziyatga qarab <b>ham Akkusativ, ham Dativ</b> oladi: <b>in, an, auf, unter, über, vor, hinter, neben, zwischen</b>.<br><br><b>Oltin qoida:</b><ul><li><b>Wohin?</b> (Qayerga? — harakat/yo‘nalish) → <b>Akkusativ</b> (der → den)</li><li><b>Wo?</b> (Qayerda? — tinch holat/joylashuv) → <b>Dativ</b> (der/das → dem, die → der)</li></ul><b>Juft fe’llarga e’tibor bering:</b><br><table border="1"><tr><th>Wohin? (Akkusativ)</th><th>Wo? (Dativ)</th></tr><tr><td>stellen (tik qo‘ymoq)</td><td>stehen (tik turmoq)</td></tr><tr><td>legen (yotqizmoq)</td><td>liegen (yotmoq)</td></tr><tr><td>setzen (o‘tqazmoq)</td><td>sitzen (o‘tirmoq)</td></tr><tr><td>hängen (ilmoq)</td><td>hängen (osilib turmoq)</td></tr></table><br><b>Qisqartmalar:</b> <i>in + das = ins, in + dem = im, an + das = ans, an + dem = am, auf + das = aufs</i>.<br><br><b>Maslahat:</b> Gapda harakat bormi (qayerga?) yoki joyda turibdimi (qayerda?) — shuni aniqlang, kelishik o‘z-o‘zidan chiqadi.
+---
+Ich lege das Buch auf den Tisch.|Men kitobni stol ustiga qo‘yyapman.
+Das Buch liegt auf dem Tisch.|Kitob stol ustida yotibdi.
+Wir gehen heute Abend ins Kino.|Bugun kechqurun kinoga boramiz.
+Wir sind gerade im Kino.|Biz hozir kinodamiz.
+Er hängt das Bild an die Wand.|U rasmni devorga ilyapti.
+Das Bild hängt an der Wand.|Rasm devorda osilib turibdi.
+Stell bitte die Flasche in den Kühlschrank!|Iltimos, shishani muzlatgichga qo‘y!
+Die Milch steht im Kühlschrank.|Sut muzlatgichda turibdi.
+Die Katze springt unter das Sofa.|Mushuk divan tagiga sakrayapti.
+Die Katze schläft unter dem Sofa.|Mushuk divan tagida uxlayapti.
+Ich setze mich neben meinen Bruder.|Men ukamning yoniga o‘tiraman.
+Ich sitze neben meinem Bruder.|Men ukamning yonida o‘tiribman.
+Die Lampe hängt über dem Esstisch.|Chiroq ovqatlanish stoli ustida osilib turibdi.
+Das Flugzeug fliegt über die Wolken.|Samolyot bulutlar ustidan uchyapti.
+Das Auto parkt vor dem Haus.|Mashina uyning oldida turibdi.
+Fahr bitte das Auto hinter das Haus!|Mashinani uyning orqasiga hayda!
+Der Stuhl steht zwischen dem Bett und dem Schrank.|Stul karavot va shkaf orasida turibdi.
+Am Wochenende fahren wir ans Meer.|Dam olish kunlari dengizga boramiz.
+Die Kinder spielen gern am Strand.|Bolalar plyajda o‘ynashni yaxshi ko‘rishadi.
+Steck den Brief in die Tasche!|Xatni sumkaga sol!
+
+### 5|Qaytma fe’llar (sich)
+<b>Qaytma fe’llar (Reflexive Verben)</b> harakat subyektning o‘ziga qaytishini bildiradi va <b>sich</b> olmoshi bilan ishlatiladi.<br><br><b>sich olmoshining turlanishi:</b><br><table border="1"><tr><th>Shaxs</th><th>Akkusativ</th><th>Dativ</th></tr><tr><td>ich</td><td><b>mich</b></td><td><b>mir</b></td></tr><tr><td>du</td><td><b>dich</b></td><td><b>dir</b></td></tr><tr><td>er / sie / es</td><td><b>sich</b></td><td><b>sich</b></td></tr><tr><td>wir</td><td><b>uns</b></td><td><b>uns</b></td></tr><tr><td>ihr</td><td><b>euch</b></td><td><b>euch</b></td></tr><tr><td>sie / Sie</td><td><b>sich</b></td><td><b>sich</b></td></tr></table><br><b>Qachon Dativ (mir / dir)?</b> Agar gapda boshqa <b>to‘g‘ri to‘ldiruvchi (Akkusativ)</b> bo‘lsa, <i>sich</i> Dativga o‘tadi: <i>Ich wasche <b>mich</b></i> (o‘zimni), lekin <i>Ich wasche <b>mir</b> die Hände</i> (qo‘llarimni).<br><br><b>Eng muhim A2 qaytma fe’llar:</b> <i>sich freuen (auf/über), sich interessieren für, sich ärgern über, sich erinnern an, sich beeilen, sich treffen, sich fühlen, sich setzen, sich anziehen, sich duschen</i>.<br><br><b>Maslahat:</b> <i>sich</i> doim tuslangan fe’ldan keyin (yoki egadan keyin) turadi.
+---
+Ich freue mich sehr auf den Urlaub.|Ta‘tilni juda intizorlik bilan kutyapman.
+Wir interessieren uns für deutsche Musik.|Biz nemis musiqasiga qiziqamiz.
+Beeil dich, der Zug fährt gleich ab!|Shoshil, poyezd hozir jo‘naydi!
+Ich wasche mir morgens das Gesicht.|Ertalab yuzimni yuvaman.
+Wie fühlst du dich heute?|Bugun o‘zingni qanday his qilyapsan?
+Setzen Sie sich bitte!|Iltimos, o‘tiring!
+Er ärgert sich über das schlechte Wetter.|U yomon ob-havodan jahli chiqyapti.
+Kannst du dich an unseren Urlaub erinnern?|Ta‘tilimizni eslay olasanmi?
+Wir treffen uns um fünf Uhr vor dem Café.|Soat beshda kafe oldida uchrashamiz.
+Ich ziehe mir eine warme Jacke an.|Issiq kurtka kiyib olyapman.
+Sie schminkt sich vor dem Spiegel.|U ko‘zgu oldida bo‘yanyapti.
+Habt ihr euch gut erholt?|Yaxshi dam oldingizlarmi?
+Ich muss mich für die Verspätung entschuldigen.|Kechikkanim uchun uzr so‘rashim kerak.
+Der Junge kämmt sich die Haare.|Bola sochini tarayapti.
+Warum regst du dich so auf?|Nega bunchalik asabiylashyapsan?
+Ich putze mir zweimal täglich die Zähne.|Kuniga ikki marta tishimni yuvaman.
+Die Kinder freuen sich über die Geschenke.|Bolalar sovg‘alardan xursand bo‘lishmoqda.
+Er setzt sich auf das bequeme Sofa.|U qulay divanga o‘tiryapti.
+Wir unterhalten uns oft auf Deutsch.|Biz tez-tez nemis tilida suhbatlashamiz.
+Ich wünsche mir ein neues Fahrrad.|O‘zimga yangi velosiped orzu qilaman.
+
+### 6|Sifat qo‘shimchalari (asoslari)
+Nemis tilida sifat otdan oldin kelganda otning jinsi, soni, kelishigi va oldidagi artikl turiga qarab <b>-e, -en, -er, -es</b> qo‘shimchalarini oladi.<br><br><b>1) Aniq artikldan keyin (der, die, das):</b><ul><li><b>Nominativ:</b> der alt<b>e</b> Mann, die jung<b>e</b> Frau, das neu<b>e</b> Buch, die neu<b>en</b> Bücher</li><li><b>Akkusativ:</b> faqat mujskoy (den) o‘zgaradi: den alt<b>en</b> Mann, die jung<b>e</b> Frau, das neu<b>e</b> Buch</li><li><b>Dativ:</b> HAMMASI <b>-en</b> oladi! dem alt<b>en</b> Mann, der jung<b>en</b> Frau, dem neu<b>en</b> Buch, den neu<b>en</b> Büchern</li></ul><b>2) Noaniq artikldan keyin (ein, eine, kein, mein):</b><ul><li><b>Nominativ:</b> ein alt<b>er</b> Mann, eine jung<b>e</b> Frau, ein neu<b>es</b> Buch</li><li><b>Akkusativ:</b> einen alt<b>en</b> Mann, eine jung<b>e</b> Frau, ein neu<b>es</b> Buch</li><li><b>Dativ:</b> HAMMASI <b>-en</b> oladi! einem alt<b>en</b> Mann, einer jung<b>en</b> Frau</li></ul><b>Odatiy xato:</b> Otdan keyin kelganda sifatga qo‘shimcha qo‘yish (xato: <i>Das Buch ist neues</i> → to‘g‘risi: <b>Das Buch ist neu</b>).<br><br><b>Maslahat:</b> Dativda har doim <b>-en</b> qo‘ying — hech qachon adashmaysiz!
+---
+Der neue Student kommt aus Buchara.|Yangi talaba Buxorodan kelgan.
+Das ist ein interessantes Buch.|Bu qiziqarli kitob.
+Ich trinke morgens einen heißen Kaffee.|Ertalab issiq qahva ichaman.
+Sie trägt heute ein schönes Kleid.|U bugun chiroyli ko‘ylak kiygan.
+Wir wohnen in einer großen Stadt.|Biz katta shaharda yashaymiz.
+Ich helfe dem alten Mann über die Straße.|Keksa kishiga ko‘chadan o‘tishga yordam beryapman.
+Die kleinen Kinder spielen im Garten.|Kichkina bolalar bog‘da o‘ynashyapti.
+Er hat sich ein schnelles Auto gekauft.|U o‘ziga tez mashina sotib oldi.
+Wir haben eine nette Nachbarin.|Bizning yoqimli qo‘shnimiz bor.
+Ich spreche mit meiner deutschen Freundin.|Nemis dugonam bilan gaplashyapman.
+Das alte Haus wurde renoviert.|Eski uy ta’mirlandi.
+Hast du den neuen Film schon gesehen?|Yangi filmni ko‘rdingmi?
+Sie kauft frische Äpfel auf dem Markt.|U bozordan yangi olmalar sotib olyapti.
+Ein kalter Winter steht vor der Tür.|Sovuq qish kirib kelmoqda.
+Er arbeitet in einem modernen Büro.|U zamonaviy ofisda ishlaydi.
+Ich suche eine günstige Wohnung.|Arzonroq kvartira qidiryapman.
+Die jungen Leute lernen schnell.|Yoshlar tez o‘rganishadi.
+Mit einem guten Wörterbuch ist es leichter.|Yaxshi lug‘at bilan bu osonroq.
+Wir wünschen euch einen schönen Tag!|Sizlarga xayrli kun tilaymiz!
+Die teuren Schuhe gefallen mir nicht.|Qimmat tuflilar menga yoqmaydi.
+
+### 7|Qiyoslash: Komparativ va Superlativ
+Sifat va ravishlarni qiyoslash uchun 3 daraja mavjud: <b>Positiv</b> (oddiy), <b>Komparativ</b> (qiyosiy) va <b>Superlativ</b> (orttirma).<br><br><b>Yasalishi:</b><ul><li><b>Komparativ:</b> sifat + <b>-er</b> (<i>klein → kleiner, schnell → schneller</i>). Qiyoslash uchun <b>als</b> (qaraganda) ishlatiladi. Tenglik uchun <b>so ... wie</b> (kabi) ishlatiladi.</li><li><b>Superlativ:</b> <b>am + sifat + -sten</b> (<i>am kleinsten</i>) yoki otdan oldin <i>der/die/das ...-ste</i>.</li></ul><b>Umlaut oladigan qisqa sifatlar:</b> <i>alt → älter → am ältesten, groß → größer → am größten, jung → jünger, warm → wärmer, kalt → kälter, kurz → kürzer, lang → länger</i>.<br><br><b>Noto‘g‘ri shakllar (yodlash shart!):</b><ul><li><b>gut → besser → am besten</b></li><li><b>viel → mehr → am meisten</b></li><li><b>gern → lieber → am liebsten</b></li><li><b>hoch → höher → am höchsten</b></li><li><b>nah → näher → am nächsten</b></li></ul><b>Maslahat:</b> Tenglikda <b>wie</b> (<i>so groß wie</i>), farqda esa har doim <b>als</b> (<i>größer als</i>) ishlating!
+---
+Berlin ist größer als Taschkent.|Berlin Toshkentdan kattaroq.
+Mein Bruder ist so alt wie mein Freund.|Akam do‘stim bilan tengdosh.
+Dieses Buch ist interessanter als der Film.|Bu kitob filmdan qiziqarliroq.
+Deutsch ist nicht so schwer, wie man denkt.|Nemis tili o‘ylaganchalik qiyin emas.
+Der Gepard ist das schnellste Tier.|Gepard eng tez hayvondir.
+Mein Kaffee ist besser als dein Tee.|Mening qahvam sening choyingdan yaxshiroq.
+Im Sommer trinke ich am liebsten Wasser.|Yozda hammadan ko‘p suv ichishni yaxshi ko‘raman.
+Heute ist es wärmer als gestern.|Bugun kechagidan iliqroq.
+Welcher Berg ist am höchsten?|Qaysi tog‘ eng baland?
+Er arbeitet mehr als seine Kollegen.|U hamkasblaridan ko‘proq ishlaydi.
+Mit dem Flugzeug geht es viel schneller.|Samolyotda ancha tezroq boriladi.
+Diese Wohnung ist teurer, aber schöner.|Bu kvartira qimmatroq, lekin chiroyliroq.
+Sie spricht besser Deutsch als ich.|U mendan yaxshiroq nemischa gapiradi.
+Der kürzeste Weg führt durch den Park.|Eng qisqa yo‘l bog‘ orqali o‘tadi.
+Im Januar ist es am kältesten.|Yanvarda eng sovuq bo‘ladi.
+Dieses Hotel liegt näher am Zentrum.|Bu mehmonxona markazga yaqinroq joylashgan.
+Wer hat am meisten Punkte bekommen?|Kim eng ko‘p ball oldi?
+Mein neuer Laptop ist leichter als der alte.|Yangi noutbukim eskisidan yengilroq.
+Ich fahre lieber mit dem Zug als mit dem Bus.|Avtobusdan ko‘ra poyezdda borishni afzal ko‘raman.
+Das war der schönste Tag meines Lebens.|Bu hayotimdagi eng go‘zal kun edi.
+
+### 8|Ergash gaplar: weil, dass, wenn
+<b>Ergash gap (Nebensatz)</b> bosh gapga tobe bo‘lgan gapdir. Nemis tilida ergash gapning eng asosiy qoidasi: <b>tuslangan fe’l gapning ENG OXIRIGA o‘tadi!</b><br><br><b>Asosiy A2 bog‘lovchilari:</b><ul><li><b>weil</b> (chunki — sabab): <i>Ich bleibe zu Hause, weil ich krank <b>bin</b>.</i></li><li><b>dass</b> (-ki, ekanligini — xabar/fikr): <i>Ich weiß, dass du gut Deutsch <b>sprichst</b>.</i></li><li><b>wenn</b> (agar / qachonki — shart va takroriy vaqt): <i>Wenn es regnet, <b>bleibe</b> ich drinnen.</i></li></ul><b>Vergul va so‘z tartibi:</b><ul><li>Bosh gap + <b>,</b> + bog‘lovchi + ega + ... + <b>tuslangan fe’l</b>.</li><li>Agar ergash gap <b>birinchi</b> kelsa, bosh gap fe’l bilan boshlanadi (<b>Fe’l + Fe’l</b> qoidasi): <i>Weil ich müde <b>bin, gehe</b> ich schlafen.</i></li><li>Ajraladigan fe’l ergash gapda qo‘shilib yoziladi: <i>... dass er um 7 Uhr <b>aufsteht</b>.</i></li></ul><b>Maslahat:</b> Verguldan oldin va keyin fe’l turishini («Fe’l, fe’l») mashq qiling — bu A2 imtihonida eng muhim ko‘nikma.
+---
+Ich lerne Deutsch, weil ich in Berlin studieren möchte.|Men nemis tilini o‘rganyapman, chunki Berlinda o‘qimoqchiman.
+Er kommt heute nicht, weil er viel Arbeit hat.|U bugun kelmaydi, chunki ishi ko‘p.
+Ich weiß, dass du morgen eine Prüfung hast.|Ertaga imtihoning borligini bilaman.
+Sie sagt, dass das Essen sehr lecker ist.|U taom juda mazali ekanligini aytyapti.
+Wenn das Wetter schön ist, gehen wir spazieren.|Ob-havo yaxshi bo‘lsa, sayrga chiqamiz.
+Weil ich kein Geld habe, bleibe ich zu Hause.|Pulim yo‘qligi uchun uyda qolaman.
+Wenn ich Zeit habe, lese ich gern Bücher.|Vaqtim bo‘lganda kitob o‘qishni yaxshi ko‘raman.
+Es freut mich sehr, dass du gekommen bist.|Kelganingdan juda xursandman.
+Wir nehmen ein Taxi, weil der Bus zu spät kommt.|Avtobus kechikayotgani uchun taksi olamiz.
+Ich hoffe, dass alles gut klappt.|Hammasi yaxshi bo‘lishiga umid qilaman.
+Wenn du mich anrufst, helfe ich dir sofort.|Menga qo‘ng‘iroq qilsang, darhol yordam beraman.
+Er ist glücklich, weil er die Prüfung bestanden hat.|U imtihondan o‘tgani uchun baxtli.
+Ich glaube, dass er die Wahrheit sagt.|U haqiqatni aytyapti deb o‘ylayman.
+Wenn wir früh aufstehen, schaffen wir alles.|Erta tursak, hamma narsaga ulguramiz.
+Sie trinkt Tee, weil sie keinen Kaffee mag.|U qahvani yoqtirmagani uchun choy ichadi.
+Hast du gehört, dass das Museum heute geschlossen ist?|Muzey bugun yopiqligini eshitdingmi?
+Wenn es im Winter schneit, fahren wir Ski.|Qishda qor yog‘ganda chang‘i uchamiz.
+Ich bin sicher, dass du das schaffst.|Buni uddalashingga ishonchim komil.
+Weil er gestern krank war, konnte er nicht kommen.|Kecha kasal bo‘lgani uchun kela olmadi.
+Sag mir bitte, wenn du fertig bist!|Tayyor bo‘lganingda menga ayt, iltimos!
+
+### 9|Präteritum: sein, haben va modal fe’llar
+Og‘zaki nutqda boshqa fe’llar Perfektda aytilsa ham, <b>sein, haben</b> va <b>modal fe’llar (können, müssen, wollen, dürfen, sollen)</b> deyarli har doim qisqa va qulay bo‘lgan <b>Präteritum</b>da ishlatiladi.<br><br><table border="1"><tr><th>Shaxs</th><th>sein</th><th>haben</th><th>können</th><th>müssen</th><th>wollen</th></tr><tr><td>ich / er</td><td><b>war</b></td><td><b>hatte</b></td><td><b>konnte</b></td><td><b>musste</b></td><td><b>wollte</b></td></tr><tr><td>du</td><td>warst</td><td>hattest</td><td>konntest</td><td>musstest</td><td>wolltest</td></tr><tr><td>wir / sie</td><td>waren</td><td>hatten</td><td>konnten</td><td>mussten</td><td>wollten</td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td><td>konntet</td><td>musstet</td><td>wolltet</td></tr></table><br><b>Diqqat:</b> Modal fe’llarda Präteritumda <b>umlaut yo‘qoladi!</b> (<i>können → konnte, müssen → musste, dürfen → durfte</i>). Faqat <i>sollen → sollte, wollen → wollte</i> umlautsiz qoladi.<br><br><b>Maslahat:</b> «<i>Ich habe gehabt / ich bin gewesen</i>» o‘rniga doim qisqacha <b>ich hatte / ich war</b> deb gapiring.
+---
+Gestern war ich den ganzen Tag zu Hause.|Kecha kun bo‘yi uyda edim.
+Wir hatten letzte Woche viel Arbeit.|O‘tgan hafta ishimiz juda ko‘p edi.
+Ich konnte leider nicht ans Telefon gehen.|Afsuski, telefonga javob bera olmadim.
+Er musste bis acht Uhr im Büro bleiben.|U soat sakkizgacha ofisda qolishi kerak edi.
+Als Kind wollte ich Pilot werden.|Bolaligimda uchuvchi bo‘lishni xohlardim.
+Wart ihr am Wochenende im Gebirge?|Dam olish kunlari tog‘da bo‘ldingizmi?
+Sie hatte früher lange blonde Haare.|Uning ilgari uzun sarg‘ish sochlari bor edi.
+Wir durften im Museum keine Fotos machen.|Muzeyda suratga olishimiz mumkin emas edi.
+Ich sollte gestern meine Oma anrufen.|Kecha buvimga qo‘ng‘iroq qilishim kerak edi.
+Das Wetter im Urlaub war einfach traumhaft.|Ta‘tildagi ob-havo shunchaki ajoyib edi.
+Hattest du gestern keine Zeit für uns?|Kecha biz uchun vaqting yo‘q edimi?
+Sie konnte schon mit fünf Jahren lesen.|U besh yoshida o‘qiy olar edi.
+Mein Bruder musste früh zur Arbeit fahren.|Akam ishga erta borishi kerak edi.
+Wir wollten eigentlich nach Samarkand reisen.|Biz aslida Samarqandga sayohat qilmoqchi edik.
+Der Film war spannend, aber zu lang.|Film qiziq edi, lekin juda uzun edi.
+Warum konntest du die Tür nicht öffnen?|Nega eshikni ocha olmading?
+Ich hatte gestern Abend starke Kopfschmerzen.|Kecha kechqurun boshim qattiq og‘rigan edi.
+Ihr musstet lange auf den Bus warten.|Sizlar avtobusni uzoq kutishingizga to‘g‘ri keldi.
+Früher gab es hier keinen Supermarkt.|Ilgari bu yerda supermarket yo‘q edi.
+Die Prüfung war leichter, als ich dachte.|Imtihon men o‘ylagandan osonroq bo‘ldi.
+
+### 10|zu + Infinitiv (asoslari)
+Ikki fe’l ketma-ket kelganda (masalan, «o‘qishni boshlayman», «borishga vaqtim yo‘q»), ikkinchi fe’l gap oxiriga o‘tib, oldidan <b>zu</b> oladi.<br><br><b>Formula:</b> <code>1-fe’l (2-o‘rinda) + ... + zu + Infinitiv (gap oxirida)</code><br><br><b>Qachon ishlatiladi?</b><ul><li><b>Xohish/reja fe’llaridan keyin:</b> <i>versuchen, vergessen, beginnen, anfangen, hoffen, planen, versprechen, vorhaben</i>.</li><li><b>«es ist + sifat» iboralaridan keyin:</b> <i>Es ist wichtig / leicht / schwer / gesund, ... zu + Infinitiv</i>.</li><li><b>Ot + haben iboralarida:</b> <i>Ich habe Zeit / Lust / Angst, ... zu + Infinitiv</i>.</li></ul><b>Qachon «zu» ISHLATILMAYDI?</b><ul><li>Modal fe’llardan keyin (<i>Ich kann schwimmen</i>)</li><li><i>gehen, fahren, sehen, hören, lassen</i> fe’llaridan keyin (<i>Ich gehe einkaufen</i>)</li></ul><b>Ajraladigan fe’llarda:</b> <b>zu</b> prefiks va o‘zak o‘rtasiga kiradi: <i>auf<b>zu</b>stehen, ein<b>zu</b>kaufen</i>.<br><br><b>Maslahat:</b> Infinitiv guruhi gapning alohida qismi bo‘lgani uchun oldidan ko‘pincha vergul qo‘yiladi.
+---
+Ich habe heute keine Zeit, fernzusehen.|Bugun televizor ko‘rishga vaqtim yo‘q.
+Es ist sehr wichtig, jeden Tag Deutsch zu üben.|Har kuni nemis tilini mashq qilish juda muhim.
+Vergiss nicht, deine Mutter anzurufen!|Onangga qo‘ng‘iroq qilishni unutma!
+Ich versuche, pünktlich zum Treffen zu kommen.|Uchrashuvga o‘z vaqtida kelishga harakat qilaman.
+Wir haben Lust, am Samstag ins Kino zu gehen.|Shanba kuni kinoga borishga xohishimiz bor.
+Es ist gesund, viel Gemüse zu essen.|Ko‘p sabzavot yeyish sog‘liq uchun foydali.
+Er hat versprochen, mir beim Umzug zu helfen.|U menga ko‘chishda yordam berishga va’da berdi.
+Sie fängt an, ein neues Buch zu lesen.|U yangi kitob o‘qishni boshlayapti.
+Es macht Spaß, neue Sprachen zu lernen.|Yangi tillarni o‘rganish zavqli.
+Ich habe vergessen, Brot einzukaufen.|Non sotib olishni unutibman.
+Es ist nicht leicht, eine Wohnung zu finden.|Kvartira topish oson emas.
+Wir planen, im August nach Berlin zu fliegen.|Avgustda Berlinga uchishni rejalashtiryapmiz.
+Ich empfehle dir, dieses Museum zu besuchen.|Senga bu muzeyga borishni tavsiya qilaman.
+Er hat Angst, vor vielen Menschen zu sprechen.|U ko‘p odamlar oldida gapirishdan qo‘rqadi.
+Es ist verboten, hier zu parken.|Bu yerda mashina qo‘yish taqiqlangan.
+Ich hoffe, dich bald wiederzusehen.|Seni tez orada yana ko‘rishga umid qilaman.
+Sie hat beschlossen, eine Ausbildung zu machen.|U kasbiy ta’lim olishga qaror qildi.
+Es fällt mir schwer, früh aufzustehen.|Menga erta turish qiyin kechadi.
+Wir bitten Sie, das Formular auszufüllen.|Sizdan anketani to‘ldirishingizni so‘raymiz.
+Hast du vor, heute Abend zu Hause zu bleiben?|Bugun kechqurun uyda qolmoqchimisan?
+
+### 11|Teng bog‘lovchilar: und, aber, oder, denn, sondern; deshalb, trotzdem
+Nemis tilida ikkita mustaqil gapni (Hauptsatz) bog‘laydigan bog‘lovchilar so‘z tartibiga ta’siriga ko‘ra ikkiga bo‘linadi:<br><br><b>1) 0-o‘rin (so‘z tartibini O‘ZGARTIRMAYDI): ADUSO</b><ul><li><b>aber</b> (lekin, ammo)</li><li><b>denn</b> (chunki)</li><li><b>und</b> (va)</li><li><b>sondern</b> (balki — oldingi inkordan keyin!)</li><li><b>oder</b> (yoki)</li></ul>Misol: <i>Ich bleibe zu Hause, <b>denn</b> ich <b>bin</b> müde.</i><br><br><b>2) 1-o‘rin (Inversion — darhol ortidan FE’L keladi!):</b><ul><li><b>deshalb / darum / deswegen</b> (shuning uchun)</li><li><b>trotzdem</b> (shunga qaramay)</li><li><b>dann / danach</b> (keyin, shundan so‘ng)</li></ul>Misol: <i>Ich bin müde, <b>deshalb bleibe ich</b> zu Hause.</i><br><br><b>aber vs sondern:</b> <i>sondern</i> faqat birinchi qismda inkor (<i>nicht / kein</i>) bo‘lganda ishlatiladi.<br><br><b>Maslahat:</b> <b>ADUSO</b> so‘zini yodlab oling — bu 5 ta bog‘lovchidan keyin doim oddiy tartib (Ega + Fe’l) keladi!
+---
+Ich trinke Tee und meine Schwester trinkt Kaffee.|Men choy ichyapman va singlim qahva ichyapti.
+Das Handy ist schön, aber es ist sehr teuer.|Telefon chiroyli, lekin u juda qimmat.
+Fahren wir mit dem Bus oder gehen wir zu Fuß?|Avtobusda boramizmi yoki piyoda ketamizmi?
+Er kommt nicht, denn er muss arbeiten.|U kelmaydi, chunki u ishlashi kerak.
+Ich wohne nicht in Berlin, sondern in München.|Men Berlinda emas, balki Myunxenda yashayman.
+Es regnet stark, deshalb nehme ich einen Schirm.|Qattiq yomg‘ir yog‘yapti, shuning uchun soyabon olyapman.
+Das Wetter ist kalt, trotzdem gehen wir spazieren.|Ob-havo sovuq, shunga qaramay sayrga chiqamiz.
+Zuerst esse ich, dann mache ich Hausaufgaben.|Avval ovqatlanaman, keyin uy vazifasini bajaraman.
+Wir wollten ins Kino, aber wir hatten keine Zeit.|Kinoga bormoqchi edik, ammo vaqtimiz yo‘q edi.
+Sie spricht nicht nur Deutsch, sondern auch Englisch.|U nafaqat nemischa, balki inglizcha ham gapiradi.
+Ich bin krank, darum bleibe ich heute im Bett.|Kasalmан, shuning uchun bugun yotoqda qolaman.
+Der Test war schwer, trotzdem habe ich ihn bestanden.|Test qiyin edi, shunga qaramay undan o‘tdim.
+Möchtest du Pizza oder bestellst du Salat?|Pitsa xohlaysanmi yoki salat buyurtma qilasanmi?
+Er lernt fleißig, denn er will Arzt werden.|U qunt bilan o‘qiydi, chunki shifokor bo‘lmoqchi.
+Das ist kein Hund, sondern eine Katze.|Bu it emas, balki mushuk.
+Ich habe meinen Zug verpasst, deshalb komme ich später.|Poyezdimdan qolib ketdim, shuning uchun kechroq kelaman.
+Sie hat viel zu tun, aber sie hilft mir gern.|Uning ishi ko‘p, lekin menga bajonidil yordam beradi.
+Wir gehen einkaufen und kochen danach zusammen.|Do‘konga boramiz va shundan keyin birga ovqat pishiramiz.
+Er hat Fieber, trotzdem geht er zur Arbeit.|Uning isitmasi bor, shunga qaramay ishga ketyapti.
+Ich kaufe keine Jacke, sondern einen Mantel.|Men kurtka emas, balki palto sotib olyapman.
+
+### 12|Xushmuomala iltimos va maslahat: würde, könnte, hätte gern, sollte
+Do‘kon, restoran, ofis yoki notanish odamlar bilan gaplashganda buyruq berish o‘rniga <b>muloyim shakllar (Konjunktiv II)</b> ishlatiladi.<br><br><ul><li><b>Könnten Sie ...? / Könntest du ...?</b> — ... qila olasizmi? (iltimos)</li><li><b>Würden Sie ...?</b> — ... qilarmidingiz?</li><li><b>Ich hätte gern ...</b> — Men ... xohlardim (buyurtma/istak).</li><li><b>Ich wäre gern ...</b> — Men ... bo‘lardim.</li><li><b>Du solltest / Sie sollten ...</b> — Siz ... qilishingiz kerak edi (maslahat).</li></ul><b>Tuslanishi:</b> ich/er/es <b>könnte, würde, hätte, wäre, sollte</b>; du <b>könntest, würdest...</b>; wir/Sie <b>könnten, würden...</b>.<br><br><b>Oddiy vs Muloyim:</b><ul><li><i>Geben Sie mir Wasser!</i> (Buyruq — qo‘pol)</li><li><i><b>Könnten</b> Sie mir bitte ein Glas Wasser geben?</i> (Juda muloyim)</li><li><i>Ich will einen Kaffee.</i> → <i>Ich <b>hätte gern</b> einen Kaffee.</i></li></ul><b>Maslahat:</b> Kafeda buyurtma berganda har doim «<i>Ich hätte gern...</i>» deng — bu haqiqiy nemis madaniyati!
+---
+Ich hätte gern eine Tasse Kaffee, bitte.|Iltimos, bir finjon qahva xohlardim.
+Könnten Sie mir bitte den Weg zum Bahnhof zeigen?|Iltimos, menga vokzalga boradigan yo‘lni ko‘rsata olasizmi?
+Würden Sie bitte das Fenster schließen?|Iltimos, derazani yopib qo‘ya olasizmi?
+Du solltest mehr Wasser trinken.|Sen ko‘proq suv ichishing kerak.
+Könntest du mir dein Wörterbuch leihen?|Menga lug‘atingni berib tura olasanmi?
+Wir hätten gern die Speisekarte.|Biz menyuni ko‘rmoqchi edik.
+Sie sollten regelmäßig Sport treiben.|Siz muntazam sport bilan shug‘ullanishingiz kerak.
+Würdest du mir beim Tragen helfen?|Ko‘tarishga yordam berarmiding?
+Ich würde gern eine Woche in den Bergen verbringen.|Tog‘da bir hafta o‘tkazishni xohlardim.
+Könnten Sie das bitte etwas langsamer sagen?|Buni biroz sekinroq ayta olasizmi?
+Er sollte früher ins Bett gehen.|U ertaroq uxlashga yotishi kerak edi.
+Hätten Sie morgen um zehn Uhr Zeit?|Ertaga soat o‘nda vaqtingiz bo‘ladimi?
+Ich wäre jetzt gern am Strand.|Hozir plyajda bo‘lishni xohlardim.
+Könntest du bitte etwas leiser sprechen?|Iltimos, biroz pastroq gapira olasanmi?
+Würden Sie mir bitte Ihren Namen buchstabieren?|Ismingizni harflab aytib bera olasizmi?
+Ihr solltet für die Prüfung mehr lernen.|Imtihon uchun ko‘proq o‘qishingiz kerak.
+Ich hätte gern zwei Brötchen und ein Croissant.|Ikkita bulochka va bitta kruassan xohlardim.
+Könnten wir das Treffen auf Freitag verschieben?|Uchrashuvni jumaga ko‘chira olamizmi?
+Würde es Ihnen etwas ausmachen, kurz zu warten?|Biroz kutib tursangiz qarshi emasmisiz?
+Du solltest sofort zum Arzt gehen.|Darhol shifokorga borishing kerak.
+
+### 13|dieser, jeder, welcher, alle va was für ein
+Bu so‘zlar ot oldida kelib, aniq artikl (<b>der, die, das</b>) kabi turlanadi!<br><br><ul><li><b>dieser / diese / dieses</b> — bu, ushbu (yaqindagi narsani ko‘rsatish)</li><li><b>jeder / jede / jedes</b> — har bir (faqat birlikda! ko‘plikda <b>alle</b>)</li><li><b>welcher / welche / welches</b> — qaysi? (aniq tanlov)</li><li><b>alle</b> — barcha, hamma (ko‘plik: <i>alle Studenten</i>)</li><li><b>was für ein(e) ...?</b> — qanday? (sifatini so‘rash; javobi: <i>ein...</i>)</li></ul><br><table border="1"><tr><th>Kelishik</th><th>Mujskoy</th><th>Jenskiy</th><th>Sredniy</th><th>Ko‘plik</th></tr><tr><td>Nom</td><td>dies<b>er</b></td><td>dies<b>e</b></td><td>dies<b>es</b></td><td>all<b>e</b></td></tr><tr><td>Akk</td><td>dies<b>en</b></td><td>dies<b>e</b></td><td>dies<b>es</b></td><td>all<b>e</b></td></tr><tr><td>Dat</td><td>dies<b>em</b></td><td>dies<b>er</b></td><td>dies<b>em</b></td><td>all<b>en</b></td></tr></table><br><b>Farqi:</b> <i>Welches Buch?</i> (Qaysi kitob — aniq birini tanlash), <i>Was für ein Buch?</i> (Qanday kitob — janri/xususiyati).<br><br><b>Maslahat:</b> <i>jeder</i> dan keyin fe’l har doim birlikda keladi: <i>Jeder Mensch <b>braucht</b> Liebe.</i>
+---
+Dieser Tisch ist aus Holz.|Bu stol yog‘ochdan yasalgan.
+Ich kaufe diese schöne Lampe.|Men bu chiroyli lampani sotib olyapman.
+Jeder Student muss viel lesen.|Har bir talaba ko‘p o‘qishi kerak.
+Welches Kleid gefällt dir besser?|Qaysi ko‘ylak senga ko‘proq yoqadi?
+Alle Kinder spielen gern im Hof.|Barcha bolalar hovlida o‘ynashni yaxshi ko‘radi.
+Was für ein Auto möchtest du kaufen?|Qanday mashina sotib olmoqchisan?
+In diesem Jahr reisen wir nach Deutschland.|Bu yil Germaniyaga sayohat qilamiz.
+Jede Stadt hat ihre eigene Geschichte.|Har bir shaharning o‘z tarixi bor.
+Mit welchem Bus fährst du zur Uni?|Universitetga qaysi avtobusda borasan?
+Ich kenne alle Mitarbeiter in diesem Büro.|Bu ofisdagi barcha xodimlarni taniyman.
+Dieses Buch habe ich schon zweimal gelesen.|Bu kitobni allaqachon ikki marta o‘qidim.
+Was für eine Musik hörst du am liebsten?|Qanday musiqani hammadan ko‘p tinglaysan?
+Ich gehe jeden Morgen um sechs Uhr joggen.|Har kuni ertalab soat oltida yugurishga chiqaman.
+Welche Sprache spricht man in der Schweiz?|Shveysariyada qaysi tilda gaplashishadi?
+Allen Gästen hat das Konzert gefallen.|Konsert barcha mehmonlarga yoqdi.
+In jedem Zimmer gibt es ein großes Fenster.|Har bir xonada katta deraza bor.
+Was für ein Wetter haben wir heute!|Bugun qanday ob-havo bor-a!
+Welchen Film schauen wir heute Abend an?|Bugun kechqurun qaysi filmni ko‘ramiz?
+Dieser Kaffee schmeckt mir ausgezeichnet.|Bu qahva menga juda yoqdi.
+Nach jeder Lektion machen wir eine Pause.|Har bir darsdan keyin tanaffus qilamiz.
+
+### 14|Vaqt predloglari: vor, nach, seit, ab, bis, in, für, über
+Vaqtni aniq ifodalash uchun A2 darajada quyidagi predloglar eng ko‘p ishlatiladi:<br><br><ul><li><b>vor (+Dativ)</b> — ... oldin (o‘tgan zamon!): <i>vor einem Jahr</i> (bir yil oldin)</li><li><b>seit (+Dativ)</b> — ... dan beri (o‘tmishdan hozirgacha davom etmoqda!): <i>seit zwei Monaten</i></li><li><b>in (+Dativ)</b> — ... dan keyin (kelajak!): <i>in drei Tagen</i> (uch kundan keyin)</li><li><b>nach (+Dativ)</b> — ... dan keyin (voqeadan so‘ng): <i>nach dem Essen</i></li><li><b>ab (+Dativ)</b> — ... dan boshlab (hozir/kelajak): <i>ab morgen, ab nächster Woche</i></li><li><b>bis (+Akkusativ)</b> — ... gacha: <i>bis Freitag, bis 18 Uhr</i></li><li><b>für (+Akkusativ)</b> — ... muddatga: <i>für zwei Wochen</i></li><li><b>über (+Akkusativ)</b> — ... davomida / dan ortiq: <i>über das Wochenende</i></li></ul><b>Muhim farq:</b> «3 yildan beri yashayman» → <b>seit</b> (+ hozirgi zamon Präsens!). «3 yil oldin keldim» → <b>vor</b> (+ o‘tgan zamon!).<br><br><b>Maslahat:</b> <i>seit</i> bilan hech qachon o‘tgan zamon ishlatmang, nemislar hozirgi zamon (Präsens) ishlatishadi: <i>Ich lerne <b>seit</b> einem Jahr Deutsch.</i>
+---
+Vor zwei Jahren war ich in Berlin.|Ikki yil oldin Berlinda edim.
+Ich lerne seit acht Monaten Deutsch.|Sakkiz oydan beri nemis tilini o‘rganyapman.
+Der Zug fährt in zehn Minuten ab.|Poyezd o‘n daqiqadan keyin jo‘naydi.
+Nach dem Kurs gehen wir etwas essen.|Kursdan keyin biror narsa yegani boramiz.
+Ab morgen beginne ich mit dem Sport.|Ertadan boshlab sport bilan shug‘ullanishni boshlayman.
+Das Geschäft ist bis zwanzig Uhr geöffnet.|Do‘kon soat yigirmagacha ochiq.
+Wir fahren für zwei Wochen in den Urlaub.|Biz ikki haftaga ta‘tilga ketyapmiz.
+Über das Wochenende besuchen wir unsere Großeltern.|Dam olish kunlari buvi-buvamizni ko‘rgani boramiz.
+Vor dem Schlafen lese ich immer ein paar Seiten.|Uxlashdan oldin har doim bir necha sahifa o‘qiyman.
+Seit wann wohnen Sie in Taschkent?|Qachondan beri Toshkentda yashaysiz?
+In einem Monat habe ich meine Prüfung.|Bir oydan keyin imtihonim bor.
+Ab nächstem Montag arbeitet er im neuen Büro.|Kelasi dushanbadan boshlab u yangi ofisda ishlaydi.
+Ich bleibe bis nächste Woche hier.|Kelasi haftagacha shu yerda qolaman.
+Für wie lange mieten Sie die Wohnung?|Kvartirani qancha muddatga ijaraga olasiz?
+Nach der Arbeit bin ich meistens sehr müde.|Ishdan keyin odatda juda charchagan bo‘laman.
+Das Paket ist vor drei Tagen angekommen.|Posilka uch kun oldin yetib kelgan.
+Seit dem Unfall fährt er sehr vorsichtig.|Baxtsiz hodisadan beri u juda ehtiyotkor haydaydi.
+In wenigen Sekunden startet das Flugzeug.|Bir necha soniyadan keyin samolyot uchadi.
+Wir haben über zwei Stunden auf ihn gewartet.|Uni ikki soatdan ortiq kutdik.
+Ab sofort gelten neue Regeln im Büro.|Hozirdan boshlab ofisda yangi qoidalar amal qiladi.
+
+### 15|Tartib sonlar, sana va yillar
+<b>Tartib sonlar (Ordinalzahlen)</b> tartibni («birinchi, ikkinchi...») va sanani aytish uchun kerak.<br><br><b>Yasalishi:</b><ul><li><b>1–19 gacha:</b> son + <b>-te</b> (istisnolar: <b>1. erste, 3. dritte, 7. siebte, 8. achte</b>)</li><li><b>20 dan boshlab:</b> son + <b>-ste</b> (20. zwanzigste, 21. einundzwanzigste)</li></ul><b>Sana aytishning 2 xil usuli:</b><ul><li><b>«Bugun qaysi sana?» (Nominativ):</b> <i>Heute ist <b>der</b> erst<b>e</b> Mai.</i> (der + -e)</li><li><b>«Qachon?» (am + Dativ!):</b> <i><b>am</b> erst<b>en</b> Mai, <b>am</b> dritt<b>en</b> Oktober</i> (am + -en!)</li></ul><b>Yillar:</b><ul><li>1999-yilgacha: juftlab o‘qiladi → 1995 = <i>neunzehnhundertfünfundneunzig</i></li><li>2000 dan: oddiy o‘qiladi → 2026 = <i>zweitausendsechsundzwanzig</i></li></ul>Yil oldidan predlog QO‘YILMAYDI yoki <b>im Jahr(e)</b> ishlatiladi: <i>Ich bin 1998 geboren.</i><br><br><b>Maslahat:</b> Sana yozganda raqamdan keyin nuqta qo‘yishni unutmang: <i>am 5. Mai</i> = «am fünften Mai».
+---
+Heute ist der erste Januar.|Bugun birinchi yanvar.
+Mein Geburtstag ist am zehnten Mai.|Mening tug‘ilgan kunim o‘ninchi mayda.
+Wir wohnen im dritten Stock.|Biz uchinchi qavatda yashaymiz.
+Der Kurs beginnt am fünfzehnten September.|Kurs o‘n beshinchi sentabrda boshlanadi.
+Er kam als Erster ins Ziel.|U marraga birinchi bo‘lib yetib keldi.
+Am zwanzigsten März feiern wir Navruz.|Yigirmanchi martda Navro‘zni nishonlaymiz.
+Welcher Tag ist heute? — Der achte April.|Bugun nechanchi sana? — Sakkizinchi aprel.
+Ich bin im Jahr zweitausend geboren.|Men ikki minginchi yilda tug‘ilganman.
+Der siebte Dezember ist ein Feiertag.|Yettinchi dekabr — bayram kuni.
+Am einunddreißigsten August reisen wir ab.|O‘ttiz birinchi avgustda jo‘nab ketamiz.
+Das ist mein zweiter Besuch in München.|Bu mening Myunxenga ikkinchi tashrifim.
+Mein Bruder hat am vierten Juli geheiratet.|Akam to‘rtinchi iyulda uylangan.
+Der Vertrag gilt vom ersten bis zum dreißigsten Juni.|Shartnoma birinchidan o‘ttizinchi iyungacha amal qiladi.
+Im neunzehnten Jahrhundert gab es keine Autos.|O‘n to‘qqizinchi asrda mashinalar yo‘q edi.
+Sie belegte den dritten Platz im Wettbewerb.|U musobaqada uchinchi o‘rinni egalladi.
+Wann hast du Urlaub? — Vom zehnten bis zwanzigsten August.|Qachon ta‘tiling bor? — O‘ninchidan yigirmanchi avgustgacha.
+Heute haben wir den zwölften Februar.|Bugun o‘n ikkinchi fevral.
+Das zwanzigste Kapitel ist sehr spannend.|Yigirmanchi bob juda qiziqarli.
+Der erste Eindruck ist oft sehr wichtig.|Birinchi taassurot ko‘pincha juda muhim.
+Am neunten November findet die Konferenz statt.|To‘qqizinchi noyabrda konferensiya bo‘lib o‘tadi.
+
+### 16|werden: bo‘lmoq, o‘zgarish
+<b>werden</b> — nemis tilidagi eng ko‘p vazifali fe’l! A2 darajada u mustaqil fe’l sifatida <b>«bo‘lmoq, aylanmoq, o‘zgarmoq»</b> ma’nosini beradi (keyinroq Futur I va Passiv yasaydi).<br><br><b>Tuslanishi (Präsens — noto‘g‘ri!):</b><br><table border="1"><tr><th>Shaxs</th><th>Präsens</th><th>Präteritum</th></tr><tr><td>ich</td><td><b>werde</b></td><td>wurde</td></tr><tr><td>du</td><td><b>wirst</b></td><td>wurdest</td></tr><tr><td>er/sie/es</td><td><b>wird</b></td><td>wurde</td></tr><tr><td>wir / sie / Sie</td><td><b>werden</b></td><td>wurden</td></tr><tr><td>ihr</td><td><b>werdet</b></td><td>wurdet</td></tr></table><br><b>Partizip II:</b> <b>geworden</b> (<i>sein</i> bilan: <i>Er ist Arzt geworden</i>).<br><br><b>Qachon ishlatiladi?</b><ul><li><b>Kasb/maqom olish:</b> <i>Ich werde Ingenieur.</i> (Muhandis bo‘laman.)</li><li><b>Sifat bilan holat o‘zgarishi:</b> <i>Es wird dunkel / kalt / besser.</i> (Qorong‘i / sovuq / yaxshiroq bo‘lyapti.)</li><li><b>Yoshga kirish:</b> <i>Morgen werde ich 20 Jahre alt.</i></li></ul><b>Maslahat:</b> <i>du wirst</i> va <i>er wird</i> shakllarida «e» harfi «i» ga o‘zgarishini yodda tuting!
+---
+Mein Bruder möchte Programmierer werden.|Ukam dasturchi bo‘lmoqchi.
+Im Herbst werden die Tage kürzer.|Kuzda kunlar qisqaradi (qisqaroq bo‘ladi).
+Es wird langsam dunkel draußen.|Tashqarida sekin-asta qorong‘i tushmoqda.
+Nächste Woche werde ich fünfundzwanzig Jahre alt.|Kelasi hafta yigirma besh yoshga to‘laman.
+Sie ist eine sehr gute Ärztin geworden.|U juda yaxshi shifokor bo‘lib yetishdi.
+Sei geduldig, alles wird gut!|Sabrli bo‘l, hammasi yaxshi bo‘ladi!
+Warum wirst du denn so rot?|Nega bunchalik qizarib ketyapsan?
+Der Kaffee wird kalt, trink ihn schnell!|Qahva sovib qolyapti, tez ich!
+Er wurde plötzlich sehr müde.|U to‘satdan juda charchab qoldi.
+Wann wirst du endlich mit der Arbeit fertig?|Ishni qachon nihoyat tugatasan?
+Nach dem Regen wird die Luft frisch.|Yomg‘irdan keyin havo toza bo‘ladi.
+Meine Eltern werden bald sechzig.|Ota-onam yaqinda oltmishga kiradilar.
+Das Wetter wird morgen bestimmt besser.|Ertaga ob-havo albatta yaxshilanadi.
+Ich hoffe, mein Deutsch wird immer flüssiger.|Nemis tilim borgan sari ravonlashishiga umid qilaman.
+Die Kinder werden schon groß.|Bolalar allaqachon katta bo‘lib qolishyapti.
+Mit viel Übung wirst du ein Meister.|Ko‘p mashq bilan usta bo‘lasan.
+Es wurde still im ganzen Raum.|Butun xonada jimjitlik cho‘kdi.
+Der Junge will später Pilot werden.|Bola keyinchalik uchuvchi bo‘lishni xohlaydi.
+Die Straße wird wegen Bauarbeiten gesperrt.|Yo‘l qurilish ishlari sababli yopiladi.
+Du wirst sehen, das ist ganz einfach.|Ko‘rasan, bu juda oson.
+
+### 17|Egalik: Annas Buch, von + Dativ, meiner/meins
+Kimningdir narsasini aytish uchun A2 darajada 3 ta usul bor:<br><br><b>1) Ism + -s (Sächsischer Genitiv):</b> Ism oxiriga <b>-s</b> qo‘shiladi (apostrofsiz!): <i>Annas Buch</i> (Annaning kitobi), <i>Aziz’ Handy</i> (agar ism -s, -z, -x bilan tugasa apostrof qo‘yiladi).<br><br><b>2) von + Dativ (eng ko‘p ishlatiladi):</b> Oddiy otlar bilan: <i>das Auto <b>von meinem Vater</b></i> (otamning mashinasi), <i>die Tasche <b>von der Lehrerin</b></i>.<br><br><b>3) Egalik olmoshlari mustaqil holda (ot tushib qolganda):</b><ul><li><i>Ist das dein Stift? — Ja, das ist <b>meiner</b></i> (der Stift → mein<b>er</b>).</li><li><i>Ist das deine Tasche? — Ja, das ist <b>meine</b></i> (die Tasche → mein<b>e</b>).</li><li><i>Ist das dein Buch? — Ja, das ist <b>meins</b></i> (das Buch → mein<b>s</b>).</li></ul><b>Maslahat:</b> Og‘zaki nutqda <i>von + Dativ</i> eng oson va xatosiz usuldir!
+---
+Das ist Annas neues Fahrrad.|Bu Annaning yangi velosipedi.
+Der Laptop von meinem Bruder ist kaputt.|Akamning noutbuki buzilgan.
+Ist das dein Handy? — Ja, das ist meins.|Bu sening telefoningmi? — Ha, buniki meniki.
+Wo liegt die Brille von meiner Oma?|Buvimning ko‘zoynagi qayerda yotibdi?
+Peters Wohnung liegt direkt im Zentrum.|Piterning kvartirasi to‘g‘ri markazda joylashgan.
+Ich habe den Schlüssel von meinem Freund gefunden.|Do‘stimning kalitini topdim.
+Wem gehört diese Jacke? — Das ist meine.|Bu kurtka kimniki? — Bu meniki.
+Der Hund von unserem Nachbarn bellt laut.|Qo‘shnimizning iti baland vovullaydi.
+Lukas’ Vater arbeitet in einer Bank.|Lukasning otasi bankda ishlaydi.
+Ist das euer Auto? — Nein, unseres steht dort.|Bu sizlarning mashinangizmi? — Yo‘q, bizniki u yerda turibdi.
+Die Farbe von diesem Kleid gefällt mir sehr.|Bu ko‘ylakning rangi menga juda yoqadi.
+Hast du Tims neue Telefonnummer?|Timning yangi telefon raqami senda bormi?
+Mein Stift schreibt nicht, gib mir bitte deinen!|Mening ruchkam yozmayapti, iltimos o‘zingnikini ber!
+Das Büro von unserer Chefin ist im fünften Stock.|Boshlig‘imizning ofisi beshinchi qavatda.
+Marias Mutter kocht fantastischen Plov.|Mariyaning onasi ajoyib palov pishiradi.
+Welcher Koffer ist deiner? — Der schwarze.|Qaysi chamadon seniki? — Qorasi.
+Die Tür von dem Zimmer ist verschlossen.|Xonaning eshigi qulflangan.
+Ich treffe mich mit Freunden von meiner Schwester.|Singlimning do‘stlari bilan uchrashyapman.
+Ist das sein Buch? — Nein, seins liegt auf dem Sofa.|Bu uning kitobimi? — Yo‘q, uniki divanda yotibdi.
+Der Name von diesem Fluss ist mir entfallen.|Bu daryoning nomi esimdan chiqib qoldi.
+
+### 18|Ravishlar: qanchalik tez-tez, qachon, qayerda
+<b>Ravishlar (Adverbien)</b> harakatning qachon, qayerda va qanchalik tez-tez bajarilishini bildiradi. Ular <b>turlanmaydi</b> (qo‘shimcha olmaydi)!<br><br><b>1) Chastota (Wie oft?):</b> <i>immer (doim: 100%) → meistens (ko‘pincha) → oft (tez-tez) → manchmal (ba’zan) → selten (kamdan-kam) → fast nie (deyarli hech qachon) → nie (hech qachon: 0%)</i>.<br><b>2) Vaqt (Wann?):</b> <i>heute, morgen, übermorgen, gestern, vorgestern, jetzt, gleich, sofort, bald, später, früher, damals</i>.<br><b>3) Joy (Wo? / Wohin?):</b> <i>hier (bu yerda), dort / da (u yerda), oben (tepada), unten (pastda), links (chapda), rechts (o‘ngda), draußen (tashqarida), drinnen (ichkarida), überall (hamma joyda)</i>.<br><br><b>So‘z tartibi:</b> Ravish gap boshida kelsa, darhol ortidan <b>fe’l</b> keladi: <i><b>Manchmal</b> trinke ich Tee.</i><br><br><b>Maslahat:</b> «<i>hierhin / dorthin</i>» (bu yerga / u yerga) yo‘nalishni, «<i>hier / dort</i>» esa joyni bildiradi.
+---
+Ich trinke morgens immer einen grünen Tee.|Ertalab har doim ko‘k choy ichaman.
+Manchmal gehe ich am Sonntag ins Theater.|Ba’zan yakshanba kuni teatrga boraman.
+Er kommt fast nie zu spät zum Unterricht.|U darsga deyarli hech qachon kech qolmaydi.
+Vorgestern hatten wir viel Besuch.|O‘tgan kuni bizda ko‘p mehmonlar bor edi.
+Übermorgen fliegen wir nach Frankfurt.|Indinga Frankfurtga uchamiz.
+Hier darf man fotografieren, aber dort nicht.|Bu yerda rasmga olish mumkin, lekin u yerda yo‘q.
+Die Küche ist unten und das Schlafzimmer oben.|Oshxona pastda, yotoqxona esa tepada.
+Draußen ist es kalt, komm bitte rein!|Tashqarida sovuq, iltimos ichkariga kir!
+Ich komme gleich wieder zurück.|Men hoziroq qaytib kelaman.
+Überall in der Stadt gibt es schöne Parks.|Shaharning hamma joyida chiroyli bog‘lar bor.
+Meistens fahre ich mit dem Fahrrad zur Arbeit.|Ko‘pincha ishga velosipedda boraman.
+Früher gab es hier nur kleine Häuser.|Ilgari bu yerda faqat kichik uylar bor edi.
+Gehen Sie zuerst geradeaus und dann links!|Avval to‘g‘riga yuring, keyin chapga!
+Selten haben wir so gutes Wetter im April.|Aprelda kamdan-kam hollarda bunday yaxshi ob-havo bo‘ladi.
+Damals war ich noch ein kleines Kind.|O‘sha paytda men hali kichkina bola edim.
+Drinnen ist es warm und sehr gemütlich.|Ichkarida issiq va juda shinam.
+Bald beginnen die Sommerferien.|Yaqinda yozgi ta‘til boshlanadi.
+Er schaut oft deutsche Nachrichten im Internet.|U tez-tez internetda nemischa yangiliklar ko‘radi.
+Unten im Keller stehen alte Fahrräder.|Pastda yerto‘lada eski velosipedlar turibdi.
+Später können wir darüber noch sprechen.|Keyinroq bu haqda yana gaplashishimiz mumkin.
+
+### 19|Gap bo‘laklari tartibi: vaqt, sabab, usul, joy; nicht o‘rni
+Nemis tilida ikkinchi darajali bo‘laklar tartibi qat’iy qoidaga bo‘ysunadi: <b>Te – Ka – Mo – Lo</b>.<br><br><ul><li><b>Te (Temporal — Qachon?):</b> <i>heute, um 8 Uhr</i></li><li><b>Ka (Kausal — Nima sababdan?):</b> <i>wegen der Arbeit</i></li><li><b>Mo (Modal — Qanday? Kim bilan?):</b> <i>mit dem Zug, schnell</i></li><li><b>Lo (Lokal — Qayerda? Qayerga?):</b> <i>nach Berlin, im Büro</i></li></ul>Misol: <i>Ich fahre <b>heute (Te) wegen der Arbeit (Ka) mit dem Zug (Mo) nach Berlin (Lo)</b>.</i><br><br><b>nicht ning o‘rni:</b><ul><li>Butun gapni inkor qilsa — <b>iloji boricha oxirida</b> (lekin Infinitiv, Partizip II, ajraladigan prefiks va joy predlogidan <b>OLDIN</b>!): <i>Ich habe das Buch <b>nicht</b> gelesen. Er geht heute <b>nicht</b> ins Kino.</i></li><li>Aniq bir so‘zni inkor qilsa — o‘sha so‘zdan <b>darhol oldin</b>: <i>Ich fahre <b>nicht heute</b>, sondern morgen.</i></li></ul><b>Maslahat:</b> Esda tuting: «<i>nicht</i>» joy ko‘rsatuvchi bo‘laklardan (<i>ins Kino, nach Hause</i>) oldin turadi!
+---
+Ich fahre morgen mit dem Bus zur Uni.|Men ertaga avtobusda universitetga boraman.
+Er arbeitet heute wegen des Projekts länger im Büro.|U bugun loyiha sababli ofisda ko‘proq ishlaydi.
+Wir fliegen im Juli mit Freunden nach Antalya.|Biz iyulda do‘stlar bilan Antaliyaga uchamiz.
+Sie geht heute Abend leider nicht ins Konzert.|U bugun kechqurun afsuski konsertga bormaydi.
+Ich habe diesen Film noch nicht gesehen.|Men bu filmni hali ko‘rmaganman.
+Er kauft das teure Handy nicht.|U qimmat telefonni sotib olmayapti.
+Nicht ich habe das gesagt, sondern mein Bruder.|Buni men emas, akam aytdi.
+Wir treffen uns am Freitag um fünf Uhr im Café.|Biz juma kuni soat beshda kafeda uchrashamiz.
+Sie lernt jeden Tag fleißig zu Hause Deutsch.|U har kuni uyda qunt bilan nemis tilini o‘rganadi.
+Das Kind schläft heute nicht gut.|Bola bugun yaxshi uxlamayapti.
+Er ist gestern wegen des Regens zu Hause geblieben.|U kecha yomg‘ir sababli uyda qoldi.
+Ich rufe dich heute Abend nicht an.|Bugun kechqurun senga qo‘ng‘iroq qilmayman.
+Wir reisen im Sommer gern mit dem Auto ans Meer.|Biz yozda mashinada dengizga sayohat qilishni yaxshi ko‘ramiz.
+Das Buch liegt nicht auf dem Tisch.|Kitob stol ustida yotgani yo‘q.
+Sie hat ihre Aufgabe gestern sehr schnell erledigt.|U kecha vazifasini juda tez bajardi.
+Ich verstehe dieses lange Wort leider nicht.|Bu uzun so‘zni afsuski tushunmayapman.
+Er kommt heute wegen des Staus zu spät zur Arbeit.|U bugun tirbandlik sababli ishga kech kelyapti.
+Wir gehen am Samstag mit den Kindern in den Zoo.|Shanba kuni bolalar bilan hayvonot bog‘iga boramiz.
+Sie möchte nächstes Jahr in Deutschland studieren.|U kelasi yili Germaniyada o‘qimoqchi.
+Ich kann heute leider nicht mitkommen.|Men bugun afsuski birga bora olmayman.
+
+### 20|Noaniq olmoshlar: man, jemand, niemand, etwas, nichts, alles, alle
+<b>Noaniq olmoshlar (Indefinitpronomen)</b> aniq shaxs yoki narsani aytmasdan umumiy gapirish uchun xizmat qiladi.<br><br><ul><li><b>man</b> — «odam, hamma» (har doim 3-shaxs birlik: <i>man sagt, man darf</i>).</li><li><b>jemand</b> — kimdir; <b>niemand</b> — hech kim. (Ikki holatda ham 3-shaxs birlik fe’l oladi!)</li><li><b>etwas</b> — nimadir, biror narsa; <b>nichts</b> — hech narsa.</li><li><b>alles</b> — hamma narsa (birlik: <i>Alles ist gut</i>); <b>alle</b> — barcha odamlar/narsalar (ko‘plik: <i>Alle sind da</i>).</li></ul><b>Eslatma:</b> <i>etwas</i> va <i>nichts</i> dan keyin keladigan sifat <b>katta harf</b> va <b>-es</b> qo‘shimchasi bilan yoziladi: <i>etwas Schönes, nichts Neues</i>.<br><br><b>Odatiy xato:</b> <i>Niemand sind da</i> deyish — noto‘g‘ri! To‘g‘risi: <i>Niemand <b>ist</b> da</i>.<br><br><b>Maslahat:</b> Gapda ega «odamlar / hamma» ma’nosida kelsa, doim <b>man</b> ishlating: <i>In Deutschland spricht <b>man</b> Deutsch.</i>
+---
+In Usbekistan trinkt man gern grünen Tee.|O‘zbekistonda ko‘k choy ichishni yaxshi ko‘rishadi.
+Darf man hier ein Foto machen?|Bu yerda suratga tushish mumkinmi?
+Jemand wartet draußen auf dich.|Tashqarida kimdir seni kutyapti.
+Niemand hat diese Frage richtig beantwortet.|Hech kim bu savolga to‘g‘ri javob bermadi.
+Möchten Sie etwas essen oder trinken?|Biror narsa yeyishni yoki ichishni xohlaysizmi?
+Ich habe heute nichts Besonderes vor.|Bugun hech qanday maxsus rejam yo‘q.
+Alles ist für das Fest vorbereitet.|Bayram uchun hamma narsa tayyor.
+Alle Studenten haben die Prüfung bestanden.|Barcha talabalar imtihondan o‘tishdi.
+Hat jemand meinen Regenschirm gesehen?|Kimdir mening soyabonimni ko‘rdimi?
+Niemand ist perfekt.|Hech kim mukammal emas.
+Ich möchte dir etwas Wichtiges sagen.|Senga muhim bir narsa aytmoqchiman.
+Er weiß fast alles über Computer.|U kompyuterlar haqida deyarli hamma narsani biladi.
+Man soll im Bus älteren Menschen Platz machen.|Avtobusda keksa kishilarga joy berish kerak.
+Es gibt heute nichts Neues in den Nachrichten.|Bugun yangiliklarda hech qanday yangi gap yo‘q.
+Sind alle schon angekommen?|Hamma yetib keldimi?
+Kann mir jemand beim Umzug helfen?|Kimdir menga ko‘chishda yordam bera oladimi?
+Ohne Fleiß erreicht man nichts.|Mehnat qilmasdan hech narsaga erishib bo‘lmaydi.
+Alles wird mit der Zeit besser.|Vaqt o‘tishi bilan hammasi yaxshi bo‘ladi.
+Hier kennt mich leider niemand.|Bu yerda meni afsuski hech kim tanimaydi.
+Man lernt eine Sprache am besten durch Sprechen.|Tilni eng yaxshi gapirish orqali o‘rganiladi.

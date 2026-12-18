@@ -1,0 +1,1234 @@
+[
+ {
+  "num": 1,
+  "lvl": "A1",
+  "title": "Alifbo va talaffuz",
+  "explanation": "<b>Nemis alifbosi</b> lotin harflariga asoslangan: 26 ta harf + <b>ä, ö, ü</b> (umlaut) va <b>ß</b> (o‘tkir s). Nemis tilida so‘zlar asosan yozilganidek o‘qiladi, bu o‘zbek tiliga o‘xshaydi.<br><br>\n<b>Unlilar:</b> a, e, i, o, u. Umlautlar: <b>ä</b> (e ga yaqin, \"Käse\"), <b>ö</b> (o‘zbekcha \"o‘\" kabi lablar yumaloq, \"Öl\"), <b>ü</b> (lablar \"u\" dek, til \"i\" dek, \"Übung\").<br><br>\n<b>Muhim harf birikmalari:</b>\n<table border=\"1\" cellpadding=\"4\"><tr><th>Yozilishi</th><th>O‘qilishi</th><th>Misol</th></tr>\n<tr><td>ei</td><td>ay</td><td>Zeit</td></tr><tr><td>eu, äu</td><td>oy</td><td>Freund</td></tr><tr><td>ie</td><td>uzun \"i\"</td><td>Liebe</td></tr>\n<tr><td>sch</td><td>sh</td><td>Schule</td></tr><tr><td>ch</td><td>x (yumshoq/qattiq)</td><td>ich, ach</td></tr><tr><td>sp, st (so‘z boshida)</td><td>shp, sht</td><td>sprechen, Straße</td></tr>\n<tr><td>z, tz</td><td>ts</td><td>Zeit</td></tr><tr><td>w</td><td>v</td><td>Wasser</td></tr><tr><td>v</td><td>f</td><td>Vater</td></tr><tr><td>j</td><td>y</td><td>ja</td></tr><tr><td>s (unli oldida)</td><td>z</td><td>Sonne</td></tr><tr><td>ß</td><td>uzun s</td><td>Straße</td></tr></table><br>\n<b>Qoidalar:</b><ul><li>Barcha otlar bosh harf bilan yoziladi.</li><li>Urg‘u odatda birinchi bo‘g‘inda.</li><li>Unli + bitta undosh – qisqa; unli + h yoki qo‘sh unli – cho‘ziq.</li><li>So‘z oxiridagi b, d, g – p, t, k kabi o‘qiladi (Tag → \"tak\").</li></ul>\n<b>Keng uchraydigan xato:</b> w ni \"w\" deb, v ni \"v\" deb o‘qish; to‘g‘risi w=v, v=f.<br>\n<b>Maslahatlar:</b> 1) Har kuni harf birikmalarini baland ovozda o‘qing. 2) Nemis audiolarini tinglab takrorlang. 3) ü va ö ni ko‘zguda lablaringizga qarab mashq qiling.",
+  "examples": [
+   {
+    "de": "Hallo!",
+    "uz": "Salom!"
+   },
+   {
+    "de": "Danke",
+    "uz": "Rahmat"
+   },
+   {
+    "de": "Bitte",
+    "uz": "Marhamat / Iltimos"
+   },
+   {
+    "de": "Ja",
+    "uz": "Ha"
+   },
+   {
+    "de": "Nein",
+    "uz": "Yo‘q"
+   },
+   {
+    "de": "Mutter",
+    "uz": "Ona"
+   },
+   {
+    "de": "Vater",
+    "uz": "Ota"
+   },
+   {
+    "de": "Wasser",
+    "uz": "Suv"
+   },
+   {
+    "de": "Schule",
+    "uz": "Maktab"
+   },
+   {
+    "de": "Straße",
+    "uz": "Ko‘cha"
+   },
+   {
+    "de": "Tschüss!",
+    "uz": "Xayr!"
+   },
+   {
+    "de": "Käse",
+    "uz": "Pishloq"
+   },
+   {
+    "de": "Öl",
+    "uz": "Yog‘"
+   },
+   {
+    "de": "Übung",
+    "uz": "Mashq"
+   },
+   {
+    "de": "Bücher",
+    "uz": "Kitoblar"
+   },
+   {
+    "de": "Zeit",
+    "uz": "Vaqt"
+   },
+   {
+    "de": "Freund",
+    "uz": "Do‘st"
+   },
+   {
+    "de": "Ich bin müde.",
+    "uz": "Men charchadim."
+   },
+   {
+    "de": "Sprechen Sie Deutsch?",
+    "uz": "Nemischa gapirasizmi?"
+   },
+   {
+    "de": "Guten Morgen!",
+    "uz": "Xayrli tong!"
+   }
+  ]
+ },
+ {
+  "num": 2,
+  "lvl": "A1",
+  "title": "Shaxs olmoshlari",
+  "explanation": "<b>Shaxs olmoshlari</b> (Personalpronomen) gapda ot o‘rnida keladi va fe’l shaklini belgilaydi.\n<table border=\"1\" cellpadding=\"4\"><tr><th>Shaxs</th><th>Birlik</th><th>Ko‘plik</th></tr>\n<tr><td>1-shaxs</td><td>ich (men)</td><td>wir (biz)</td></tr><tr><td>2-shaxs</td><td>du (sen)</td><td>ihr (sizlar)</td></tr>\n<tr><td>3-shaxs</td><td>er (u, erkak), sie (u, ayol), es (u, narsa)</td><td>sie (ular)</td></tr><tr><td>Hurmat</td><td colspan=\"2\">Sie (Siz)</td></tr></table><br>\n<b>Qoidalar:</b><ul><li><b>du</b> – do‘st, oila, bolalar bilan; <b>Sie</b> – notanish va rasmiy muloqotda (har doim bosh harf bilan, fe’l ko‘plikdagidek).</li>\n<li><b>er/sie/es</b> – shaxsga emas, otning grammatik jinsiga qarab ishlatiladi: der Tisch → er, die Lampe → sie, das Buch → es.</li>\n<li><b>sie</b> (u, ayol) va <b>sie</b> (ular) bir xil yoziladi; fe’l shakli farqlaydi: sie kommt – u keladi; sie kommen – ular keladi.</li>\n<li><b>ich</b> gap o‘rtasida kichik harf bilan yoziladi.</li></ul>\n<b>Keng uchraydigan xatolar:</b> Sie ni kichik harf bilan yozish; ihr (sizlar) ni Sie (Siz) bilan aralashtirish.<br>\n<b>Maslahatlar:</b> 1) Olmoshlarni fe’l bilan birga yodlang: ich komme, du kommst... 2) Katta yoshli notanishga doim Sie deng. 3) Olmosh gapda odatda tushirilmaydi, o‘zbekchadan farqli.",
+  "examples": [
+   {
+    "de": "Ich bin Anna.",
+    "uz": "Men Annaman."
+   },
+   {
+    "de": "Du bist nett.",
+    "uz": "Sen yaxshi odamsan."
+   },
+   {
+    "de": "Er ist Lehrer.",
+    "uz": "U (erkak) o‘qituvchi."
+   },
+   {
+    "de": "Sie ist Ärztin.",
+    "uz": "U (ayol) shifokor."
+   },
+   {
+    "de": "Es ist kalt.",
+    "uz": "Havo sovuq."
+   },
+   {
+    "de": "Wir sind Freunde.",
+    "uz": "Biz do‘stmiz."
+   },
+   {
+    "de": "Ihr seid spät.",
+    "uz": "Sizlar kech qoldingizlar."
+   },
+   {
+    "de": "Sie sind Studenten.",
+    "uz": "Ular talabalar."
+   },
+   {
+    "de": "Sind Sie Herr Müller?",
+    "uz": "Siz janob Myullermisiz?"
+   },
+   {
+    "de": "Ich wohne in Taschkent.",
+    "uz": "Men Toshkentda yashayman."
+   },
+   {
+    "de": "Du kommst aus Usbekistan.",
+    "uz": "Sen O‘zbekistondan kelgansan."
+   },
+   {
+    "de": "Er heißt Ali.",
+    "uz": "Uning ismi Ali."
+   },
+   {
+    "de": "Sie heißt Laura.",
+    "uz": "Uning ismi Laura."
+   },
+   {
+    "de": "Wir lernen Deutsch.",
+    "uz": "Biz nemis tilini o‘rganamiz."
+   },
+   {
+    "de": "Ihr spielt Fußball.",
+    "uz": "Sizlar futbol o‘ynaysizlar."
+   },
+   {
+    "de": "Sie arbeiten heute.",
+    "uz": "Ular bugun ishlaydilar."
+   },
+   {
+    "de": "Wo leben Sie?",
+    "uz": "Siz qayerda istiqomat qilasiz?"
+   },
+   {
+    "de": "Der Tisch ist neu. Er ist groß.",
+    "uz": "Stol yangi. U katta."
+   },
+   {
+    "de": "Die Lampe ist alt. Sie ist kaputt.",
+    "uz": "Chiroq eski. U buzuq."
+   },
+   {
+    "de": "Das Buch ist gut. Es ist interessant.",
+    "uz": "Kitob yaxshi. U qiziqarli."
+   }
+  ]
+ },
+ {
+  "num": 3,
+  "lvl": "A1",
+  "title": "sein va haben fe’llari",
+  "explanation": "<b>sein</b> (bo‘lmoq) va <b>haben</b> (ega bo‘lmoq) – eng muhim va <b>noto‘g‘ri</b> fe’llar. Ularni yoddan bilish kerak.\n<table border=\"1\" cellpadding=\"4\"><tr><th></th><th>sein</th><th>haben</th></tr>\n<tr><td>ich</td><td>bin</td><td>habe</td></tr><tr><td>du</td><td>bist</td><td>hast</td></tr><tr><td>er/sie/es</td><td>ist</td><td>hat</td></tr>\n<tr><td>wir</td><td>sind</td><td>haben</td></tr><tr><td>ihr</td><td>seid</td><td>habt</td></tr><tr><td>sie/Sie</td><td>sind</td><td>haben</td></tr></table><br>\n<b>Qoidalar:</b><ul><li><b>sein</b>: ism, kasb, millat, yosh, holat, joy: Ich bin Student. Ich bin 20.</li>\n<li><b>haben</b>: egalik, his-tuyg‘u: Ich habe ein Auto. Ich habe Hunger/Durst/Angst.</li>\n<li>Nemis tilida \"men talabaman\" da ham fe’l shart: Ich <b>bin</b> Student.</li>\n<li>Kasbda artikl ishlatilmaydi: Er ist Arzt (ein Arzt emas).</li>\n<li>Yosh: \"Ich bin 20 Jahre alt\" – haben emas!</li></ul>\n<b>Keng uchraydigan xatolar:</b> \"Ich habe 20 Jahre\" (noto‘g‘ri) – to‘g‘risi \"Ich bin 20 Jahre alt\"; \"du hast\" o‘rniga \"du habst\" deyish.<br>\n<b>Qo‘shimcha:</b> Eslatma: nemis tilida fe’l shakli har doim shaxsga bog‘liq, shuning uchun yangi fe’lni o‘rganganda uning barcha shakllarini ham yozib boring va kundalik gaplarda ishlating.<br><b>Maslahatlar:</b> 1) Jadvalni har kuni baland ovozda ayting. 2) Ikkala fe’l ham keyingi darslarda (o‘tgan zamon, modal gaplar) kerak bo‘ladi. 3) Savolda fe’l birinchi o‘ringa chiqadi: Bist du müde?",
+  "examples": [
+   {
+    "de": "Ich bin Student.",
+    "uz": "Men talabaman."
+   },
+   {
+    "de": "Du bist hier.",
+    "uz": "Sen shu yerdasan."
+   },
+   {
+    "de": "Er ist müde.",
+    "uz": "U charchagan."
+   },
+   {
+    "de": "Wir sind zu Hause.",
+    "uz": "Biz uydamiz."
+   },
+   {
+    "de": "Ich habe ein Buch.",
+    "uz": "Menda kitob bor."
+   },
+   {
+    "de": "Du hast eine Schwester.",
+    "uz": "Sening bir opang/singling bor."
+   },
+   {
+    "de": "Sie hat zwei Kinder.",
+    "uz": "Uning ikkita farzandi bor."
+   },
+   {
+    "de": "Wir haben Zeit.",
+    "uz": "Bizda vaqt bor."
+   },
+   {
+    "de": "Ihr seid nett.",
+    "uz": "Sizlar yaxshi odamlarsizlar."
+   },
+   {
+    "de": "Sie sind aus Deutschland.",
+    "uz": "Ular Germaniyadan."
+   },
+   {
+    "de": "Ich bin 25 Jahre alt.",
+    "uz": "Men 25 yoshdaman."
+   },
+   {
+    "de": "Ich habe Hunger.",
+    "uz": "Men ochman."
+   },
+   {
+    "de": "Hast du Durst?",
+    "uz": "Sen chanqadingmi?"
+   },
+   {
+    "de": "Habt ihr ein Auto?",
+    "uz": "Sizlarda mashina bormi?"
+   },
+   {
+    "de": "Das Wetter ist schön.",
+    "uz": "Ob-havo yaxshi."
+   },
+   {
+    "de": "Meine Mutter ist Lehrerin.",
+    "uz": "Onam o‘qituvchi."
+   },
+   {
+    "de": "Er hat keine Zeit heute.",
+    "uz": "Uning bugun vaqti yo‘q."
+   },
+   {
+    "de": "Haben Sie Fragen?",
+    "uz": "Savollaringiz bormi?"
+   },
+   {
+    "de": "Wir sind nicht müde, aber wir haben Hunger.",
+    "uz": "Biz charchamadik, lekin och qoldik."
+   },
+   {
+    "de": "Wo ist der Bahnhof? Er ist dort.",
+    "uz": "Vokzal qayerda? U o‘sha yerda."
+   }
+  ]
+ },
+ {
+  "num": 4,
+  "lvl": "A1",
+  "title": "Hozirgi zamon (Präsens)",
+  "explanation": "<b>Präsens</b> – hozirgi zamon: hozir bo‘layotgan, odatiy yoki yaqin kelajakdagi ish. Qoidali fe’llarda <b>infinitiv</b> (-en) oxiri olib tashlanib, <b>o‘zak</b>ga qo‘shimcha qo‘shiladi.\n<table border=\"1\" cellpadding=\"4\"><tr><th>Shaxs</th><th>Qo‘shimcha</th><th>machen</th></tr>\n<tr><td>ich</td><td>-e</td><td>mache</td></tr><tr><td>du</td><td>-st</td><td>machst</td></tr><tr><td>er/sie/es</td><td>-t</td><td>macht</td></tr>\n<tr><td>wir</td><td>-en</td><td>machen</td></tr><tr><td>ihr</td><td>-t</td><td>macht</td></tr><tr><td>sie/Sie</td><td>-en</td><td>machen</td></tr></table><br>\n<b>Istisnolar:</b><ul><li>O‘zak -d, -t bilan tugasa: <b>e</b> qo‘shiladi: arbeiten → du arbeitest, er arbeitet.</li>\n<li>O‘zak -s, -ß, -z bilan tugasa: du <b>-t</b>: heißen → du heißt.</li>\n<li><b>e → i / ie</b> o‘zgarishi (du va er/sie/es): sprechen → du sprichst; lesen → du liest.</li>\n<li><b>a → ä</b>: fahren → du fährst; schlafen → er schläft.</li>\n<li>wir va sie/Sie shakli – infinitiv bilan bir xil.</li></ul>\n<b>Keng uchraydigan xatolar:</b> \"ich machen\"; \"er sprecht\" (to‘g‘risi: er spricht).<br>\n<b>Maslahatlar:</b> 1) Oxirgi shaxs qo‘shimchalarini qofiya kabi yodlang: -e, -st, -t, -en, -t, -en. 2) Noqoidali fe’llarni (sprechen, lesen, fahren) alohida ro‘yxatga yozing. 3) Nemis tilida \"men o‘qiyapman\" va \"men o‘qiyman\" bir xil: ich lese.",
+  "examples": [
+   {
+    "de": "Ich lerne Deutsch.",
+    "uz": "Men nemis tilini o‘rganaman."
+   },
+   {
+    "de": "Du machst Hausaufgaben.",
+    "uz": "Sen uy vazifasini qilyapsan."
+   },
+   {
+    "de": "Er kommt aus Samarkand.",
+    "uz": "U Samarqanddan."
+   },
+   {
+    "de": "Wir wohnen in Berlin.",
+    "uz": "Biz Berlinda yashaymiz."
+   },
+   {
+    "de": "Ihr trinkt Tee.",
+    "uz": "Sizlar choy ichasizlar."
+   },
+   {
+    "de": "Sie spielen Gitarre.",
+    "uz": "Ular gitara chalishadi."
+   },
+   {
+    "de": "Ich höre Musik.",
+    "uz": "Men musiqa tinglayman."
+   },
+   {
+    "de": "Du kochst gern.",
+    "uz": "Sen pishirishni yoqtirasan."
+   },
+   {
+    "de": "Meine Schwester tanzt gut.",
+    "uz": "Opam yaxshi raqsga tushadi."
+   },
+   {
+    "de": "Du arbeitest viel.",
+    "uz": "Sen ko‘p ishlaysan."
+   },
+   {
+    "de": "Er arbeitet bei einer Bank.",
+    "uz": "U bankda ishlaydi."
+   },
+   {
+    "de": "Du heißt Peter.",
+    "uz": "Ismingiz Peter."
+   },
+   {
+    "de": "Ich spreche ein bisschen Deutsch.",
+    "uz": "Men ozgina nemischa gapiraman."
+   },
+   {
+    "de": "Du sprichst sehr schnell.",
+    "uz": "Sen juda tez gapirasan."
+   },
+   {
+    "de": "Er liest ein Buch.",
+    "uz": "U kitob o‘qiyapti."
+   },
+   {
+    "de": "Ich sehe einen Film.",
+    "uz": "Men film ko‘ryapman."
+   },
+   {
+    "de": "Der Zug fährt um acht Uhr.",
+    "uz": "Poyezd soat sakkizda jo‘naydi."
+   },
+   {
+    "de": "Das Baby schläft schon.",
+    "uz": "Chaqaloq allaqachon uxlayapti."
+   },
+   {
+    "de": "Was isst du zum Frühstück?",
+    "uz": "Nonushtaga nima yeysan?"
+   },
+   {
+    "de": "Nächste Woche fahren wir nach Wien.",
+    "uz": "Keyingi hafta biz Vena shahriga boramiz."
+   }
+  ]
+ },
+ {
+  "num": 5,
+  "lvl": "A1",
+  "title": "Artikl: der, die, das va ein, eine",
+  "explanation": "<b>Artikl</b> (Artikel) otdan oldin keladi va uning <b>jinsini</b> ko‘rsatadi. O‘zbek tilida artikl yo‘q, shuning uchun har bir otni artikli bilan yodlash shart!\n<table border=\"1\" cellpadding=\"4\"><tr><th>Jins</th><th>Aniq artikl</th><th>Noaniq artikl</th><th>Misol</th></tr>\n<tr><td>Erkak (maskulin)</td><td>der</td><td>ein</td><td>der Mann – ein Mann</td></tr><tr><td>Ayol (feminin)</td><td>die</td><td>eine</td><td>die Frau – eine Frau</td></tr>\n<tr><td>O‘rta (neutral)</td><td>das</td><td>ein</td><td>das Kind – ein Kind</td></tr><tr><td>Ko‘plik</td><td>die</td><td>– (yo‘q)</td><td>die Kinder – Kinder</td></tr></table><br>\n<b>Qoidalar:</b><ul><li><b>Aniq artikl</b> (der/die/das) – ma’lum, tanish narsa: Das Auto ist rot.</li>\n<li><b>Noaniq artikl</b> (ein/eine) – birinchi marta tilga olingan narsa: Ich habe ein Auto.</li>\n<li>Ko‘plikda hamma jinsda <b>die</b>; noaniq artikl yo‘q.</li>\n<li>Qo‘shimchalar yordam beradi: -ung, -heit, -keit, -schaft, -tion → die; -chen, -lein → das; -er (kasb), -ismus → der.</li>\n<li>Haftaning kunlari, oylar, fasllar – der; ko‘pchilik yoshlar/bolalar – das.</li></ul>\n<b>Keng uchraydigan xato:</b> artiklni jinsiga qarab emas, ma’nosiga qarab taxmin qilish (das Mädchen – o‘rta jins!).<br>\n<b>Maslahatlar:</b> 1) Otni doim artikl bilan yozing: \"der Tisch\". 2) Jinslarni ranglar bilan belgilang (ko‘k, qizil, yashil). 3) Qo‘shimchalar qoidasidan foydalaning.",
+  "examples": [
+   {
+    "de": "der Mann",
+    "uz": "erkak"
+   },
+   {
+    "de": "die Frau",
+    "uz": "ayol"
+   },
+   {
+    "de": "das Kind",
+    "uz": "bola"
+   },
+   {
+    "de": "Das ist ein Tisch.",
+    "uz": "Bu stol."
+   },
+   {
+    "de": "Das ist eine Lampe.",
+    "uz": "Bu chiroq."
+   },
+   {
+    "de": "Das ist ein Heft.",
+    "uz": "Bu daftar."
+   },
+   {
+    "de": "Der Hund ist groß.",
+    "uz": "It katta."
+   },
+   {
+    "de": "Die Katze ist klein.",
+    "uz": "Mushuk kichkina."
+   },
+   {
+    "de": "Das Haus ist alt.",
+    "uz": "Uy eski."
+   },
+   {
+    "de": "Ich sehe die Kinder.",
+    "uz": "Men bolalarni ko‘ryapman."
+   },
+   {
+    "de": "Hier ist eine Tasche. Die Tasche ist neu.",
+    "uz": "Mana bir sumka. Sumka yangi."
+   },
+   {
+    "de": "Ich brauche einen Stift.",
+    "uz": "Menga bir qalam kerak."
+   },
+   {
+    "de": "Der Lehrer ist freundlich.",
+    "uz": "O‘qituvchi xushmuomala."
+   },
+   {
+    "de": "Die Lehrerin kommt aus Bonn.",
+    "uz": "O‘qituvchi (ayol) Bonndan."
+   },
+   {
+    "de": "Das Mädchen heißt Lena.",
+    "uz": "Qizning ismi Lena."
+   },
+   {
+    "de": "Ein Apfel und eine Banane liegen auf dem Tisch.",
+    "uz": "Stolda bir olma va bir banan yotibdi."
+   },
+   {
+    "de": "Die Bücher sind teuer.",
+    "uz": "Kitoblar qimmat."
+   },
+   {
+    "de": "Die Schule hat einen Garten.",
+    "uz": "Maktabning bog‘i bor."
+   },
+   {
+    "de": "Die Wohnung ist hell, aber das Zimmer ist klein.",
+    "uz": "Kvartira yorug‘, lekin xona kichik."
+   },
+   {
+    "de": "Der Montag ist der erste Tag der Woche.",
+    "uz": "Dushanba – haftaning birinchi kuni."
+   }
+  ]
+ },
+ {
+  "num": 6,
+  "lvl": "A1",
+  "title": "Nominativ va Akkusativ",
+  "explanation": "<b>Kasus</b> (kelishik) – otning gapdagi vazifasi. A1 da ikkita kelishik o‘rganiladi.<br>\n<b>Nominativ</b> – <i>kim? nima?</i> – gap egasi (subyekt) va sein bilan ot kesim.<br>\n<b>Akkusativ</b> – <i>kimni? nimani?</i> – to‘g‘ridan-to‘g‘ri to‘ldiruvchi (haben, sehen, kaufen, brauchen, essen, trinken kabi fe’llardan keyin).\n<table border=\"1\" cellpadding=\"4\"><tr><th></th><th>Maskulin</th><th>Feminin</th><th>Neutral</th><th>Ko‘plik</th></tr>\n<tr><td>Nominativ</td><td>der / ein</td><td>die / eine</td><td>das / ein</td><td>die</td></tr>\n<tr><td>Akkusativ</td><td><b>den / einen</b></td><td>die / eine</td><td>das / ein</td><td>die</td></tr></table><br>\n<b>Qoidalar:</b><ul><li>Faqat <b>erkak jins</b> o‘zgaradi: der → den, ein → einen, kein → keinen.</li>\n<li>Feminin, neutral va ko‘plik Akkusativda o‘zgarmaydi.</li>\n<li>Olmoshlar: er → ihn; sie → sie; es → es; ich → mich; du → dich; wir → uns; ihr → euch.</li>\n<li>sein/werden/heißen bilan Akkusativ emas, Nominativ: Das ist ein Tisch.</li></ul>\n<b>Keng uchraydigan xato:</b> \"Ich habe ein Hund\" – to‘g‘risi \"Ich habe <b>einen</b> Hund\".<br>\n<b>Maslahatlar:</b> 1) Fe’ldan so‘rang: \"Kimni/Nimani?\" – javob Akkusativ. 2) \"der → den\" ni alohida yodlang. 3) Gapda faqat erkak jinsga e’tibor bering.",
+  "examples": [
+   {
+    "de": "Der Mann ist Arzt.",
+    "uz": "Erkak shifokor."
+   },
+   {
+    "de": "Ich kaufe einen Tisch.",
+    "uz": "Men stol sotib olaman."
+   },
+   {
+    "de": "Wir haben einen Garten.",
+    "uz": "Bizning bog‘imiz bor."
+   },
+   {
+    "de": "Er liest den Brief.",
+    "uz": "U xatni o‘qiyapti."
+   },
+   {
+    "de": "Ich sehe den Lehrer.",
+    "uz": "Men o‘qituvchini ko‘ryapman."
+   },
+   {
+    "de": "Sie kauft eine Jacke.",
+    "uz": "U kurtka sotib oladi."
+   },
+   {
+    "de": "Ich esse einen Apfel.",
+    "uz": "Men olma yeyman."
+   },
+   {
+    "de": "Du trinkst einen Kaffee.",
+    "uz": "Sen kofe ichasan."
+   },
+   {
+    "de": "Ich brauche einen Computer.",
+    "uz": "Menga kompyuter kerak."
+   },
+   {
+    "de": "Hast du den Schlüssel?",
+    "uz": "Kalit sendami?"
+   },
+   {
+    "de": "Der Hund beißt den Briefträger.",
+    "uz": "It xat tashuvchini tishlaydi."
+   },
+   {
+    "de": "Ich kenne den Mann nicht gut.",
+    "uz": "Men bu erkakni yaxshi tanimayman."
+   },
+   {
+    "de": "Ich liebe dich.",
+    "uz": "Men seni sevaman."
+   },
+   {
+    "de": "Er besucht uns am Sonntag.",
+    "uz": "U yakshanba kuni bizni ko‘radi (mehmon bo‘ladi)."
+   },
+   {
+    "de": "Kennst du ihn?",
+    "uz": "Sen uni tanisanmi?"
+   },
+   {
+    "de": "Siehst du sie? Sie ist dort.",
+    "uz": "Uni ko‘ryapsanmi? U o‘sha yerda."
+   },
+   {
+    "de": "Wir suchen einen Parkplatz.",
+    "uz": "Biz to‘xtash joyi qidiryapmiz."
+   },
+   {
+    "de": "Der Student schreibt einen Test.",
+    "uz": "Talaba test yozyapti."
+   },
+   {
+    "de": "Das ist der Mann, den ich suche.",
+    "uz": "Bu men izlayotgan erkak."
+   },
+   {
+    "de": "Die Frau trägt einen roten Mantel und ein neues Kleid.",
+    "uz": "Ayol qizil palto va yangi ko‘ylak kiygan."
+   }
+  ]
+ },
+ {
+  "num": 7,
+  "lvl": "A1",
+  "title": "Inkor: nicht va kein",
+  "explanation": "<b>Inkor</b> uchun nemis tilida ikkita so‘z bor: <b>nicht</b> va <b>kein</b>.<br><br>\n<b>kein</b> – <b>noaniq artiklli</b> yoki artiklsiz otni inkor qiladi (\"hech qanday ... yo‘q\"). U ein kabi o‘zgaradi:\n<table border=\"1\" cellpadding=\"4\"><tr><th></th><th>Maskulin</th><th>Feminin</th><th>Neutral</th><th>Ko‘plik</th></tr>\n<tr><td>Nominativ</td><td>kein</td><td>keine</td><td>kein</td><td>keine</td></tr><tr><td>Akkusativ</td><td>keinen</td><td>keine</td><td>kein</td><td>keine</td></tr></table><br>\n<b>nicht</b> – boshqa hamma holatda: fe’l, sifat, ravish, aniq artiklli ot, egalik olmoshli ot, atoqli otlarni inkor qiladi.<br>\n<b>nicht o‘rni:</b><ul><li>Butun gapni inkor qilsa – <b>oxirida</b>: Ich komme heute nicht.</li>\n<li>Sifat/ravishdan oldin: Das ist nicht gut.</li><li>Ajraladigan prefiks yoki joy ko‘rsatkichi oldidan: Ich wohne nicht in Berlin.</li></ul>\n<b>Qoidalar:</b><ul><li>\"Ich habe ein Auto\" → \"Ich habe <b>kein</b> Auto\".</li><li>\"Ich habe das Auto\" → \"Ich habe das Auto <b>nicht</b>\".</li>\n<li>Savolga javob: Ja / Nein / <b>Doch</b> (inkor savolga \"ha, aksincha\"): Hast du keine Zeit? – Doch!</li></ul>\n<b>Keng uchraydigan xato:</b> \"Ich habe nicht Auto\" yoki \"Ich bin kein müde\".<br>\n<b>Maslahatlar:</b> 1) ein bo‘lsa – kein; boshqa hollarda – nicht. 2) kein ni ein kabi tuslang. 3) Inkor savolga \"Doch\" deb javob bering.",
+  "examples": [
+   {
+    "de": "Ich bin nicht müde.",
+    "uz": "Men charchagan emasman."
+   },
+   {
+    "de": "Das ist nicht teuer.",
+    "uz": "Bu qimmat emas."
+   },
+   {
+    "de": "Er kommt nicht.",
+    "uz": "U kelmaydi."
+   },
+   {
+    "de": "Ich habe kein Auto.",
+    "uz": "Menda mashina yo‘q."
+   },
+   {
+    "de": "Wir haben keine Kinder.",
+    "uz": "Bizning bolalarimiz yo‘q."
+   },
+   {
+    "de": "Sie hat kein Geld.",
+    "uz": "Uning puli yo‘q."
+   },
+   {
+    "de": "Ich trinke keinen Kaffee.",
+    "uz": "Men kofe ichmayman."
+   },
+   {
+    "de": "Du hast keine Zeit.",
+    "uz": "Sening vaqting yo‘q."
+   },
+   {
+    "de": "Das ist kein Hund, das ist eine Katze.",
+    "uz": "Bu it emas, bu mushuk."
+   },
+   {
+    "de": "Ich spreche nicht gut Deutsch.",
+    "uz": "Men nemischani yaxshi gapirmayman."
+   },
+   {
+    "de": "Er wohnt nicht in Wien.",
+    "uz": "U Venada yashamaydi."
+   },
+   {
+    "de": "Wir spielen heute nicht.",
+    "uz": "Biz bugun o‘ynamaymiz."
+   },
+   {
+    "de": "Ich kenne den Mann nicht.",
+    "uz": "Men bu erkakni tanimayman."
+   },
+   {
+    "de": "Das Essen schmeckt nicht.",
+    "uz": "Taom mazali emas."
+   },
+   {
+    "de": "Ich habe keinen Bruder.",
+    "uz": "Mening akam/ukam yo‘q."
+   },
+   {
+    "de": "Es gibt keine Milch im Kühlschrank.",
+    "uz": "Muzlatgichda sut yo‘q."
+   },
+   {
+    "de": "Er ist kein Student, er ist Lehrer.",
+    "uz": "U talaba emas, u o‘qituvchi."
+   },
+   {
+    "de": "Ich verstehe das nicht.",
+    "uz": "Men buni tushunmayapman."
+   },
+   {
+    "de": "Hast du keinen Hunger? – Doch, ich habe Hunger!",
+    "uz": "Och emasmisan? – Aksincha, ochman!"
+   },
+   {
+    "de": "Ich habe heute keine Lust und gehe nicht ins Kino.",
+    "uz": "Bugun kayfiyatim yo‘q va kinoga bormayman."
+   }
+  ]
+ },
+ {
+  "num": 8,
+  "lvl": "A1",
+  "title": "So‘roq gaplar",
+  "explanation": "<b>Nemis tilida ikki xil so‘roq gap</b> bor.<br><br>\n<b>1) Ha/yo‘q savollari (Ja/Nein-Fragen)</b> – <b>fe’l birinchi</b> o‘rinda: <i>Kommst du aus Taschkent?</i> Javob: Ja, ... / Nein, ...<br>\n<b>2) So‘roq so‘zli savollar (W-Fragen)</b> – so‘roq so‘z birinchi, fe’l <b>ikkinchi</b> o‘rinda: <i>Woher kommst du?</i>\n<table border=\"1\" cellpadding=\"4\"><tr><th>So‘z</th><th>Ma’nosi</th></tr><tr><td>wer</td><td>kim</td></tr><tr><td>was</td><td>nima</td></tr><tr><td>wo</td><td>qayerda</td></tr><tr><td>woher</td><td>qayerdan</td></tr>\n<tr><td>wohin</td><td>qayerga</td></tr><tr><td>wann</td><td>qachon</td></tr><tr><td>wie</td><td>qanday / qanaqa</td></tr><tr><td>warum</td><td>nega</td></tr><tr><td>wie viel / wie viele</td><td>qancha</td></tr><tr><td>welch-</td><td>qaysi</td></tr></table><br>\n<b>Qoidalar:</b><ul><li>Fe’l shaxsga qarab tuslanadi: Wer ist das? Wer kommt?</li><li>Savol belgisi (?) shart, ovoz oxirida ko‘tariladi.</li>\n<li>Rasmiy savol: Sprechen <b>Sie</b> Deutsch?</li><li>Inkor savolga javob: Doch (ha, aksincha) / Nein.</li></ul>\n<b>Keng uchraydigan xato:</b> \"Du kommst aus Taschkent?\" – og‘zaki mumkin, lekin to‘g‘risi fe’lni oldinga chiqarish; \"Wo du wohnst?\" – noto‘g‘ri.<br>\n<b>Qo‘shimcha:</b> Eslatma: nemis tilida fe’l shakli har doim shaxsga bog‘liq, shuning uchun yangi fe’lni o‘rganganda uning barcha shakllarini ham yozib boring va kundalik gaplarda ishlating.<br><b>Maslahatlar:</b> 1) wo/woher/wohin ni farqlang. 2) Har kuni 5 ta savol tuzing. 3) W-so‘zlarni yodlab oling.",
+  "examples": [
+   {
+    "de": "Bist du müde?",
+    "uz": "Charchadingmi?"
+   },
+   {
+    "de": "Hast du Geschwister?",
+    "uz": "Aka-uka yoki opa-singillaring bormi?"
+   },
+   {
+    "de": "Sprichst du Deutsch?",
+    "uz": "Nemischa gapirasanmi?"
+   },
+   {
+    "de": "Wer ist das?",
+    "uz": "Bu kim?"
+   },
+   {
+    "de": "Was ist das?",
+    "uz": "Bu nima?"
+   },
+   {
+    "de": "Wie heißt du?",
+    "uz": "Isming nima?"
+   },
+   {
+    "de": "Woher kommst du?",
+    "uz": "Qayerdansan?"
+   },
+   {
+    "de": "Wo wohnen Sie?",
+    "uz": "Qayerda yashaysiz?"
+   },
+   {
+    "de": "Wohin gehst du?",
+    "uz": "Qayerga ketyapsan?"
+   },
+   {
+    "de": "Wann beginnt der Kurs?",
+    "uz": "Kurs qachon boshlanadi?"
+   },
+   {
+    "de": "Wie alt bist du?",
+    "uz": "Necha yoshdasan?"
+   },
+   {
+    "de": "Warum lernst du Deutsch?",
+    "uz": "Nega nemis tilini o‘rganasan?"
+   },
+   {
+    "de": "Wie viel kostet das Brot?",
+    "uz": "Non qancha turadi?"
+   },
+   {
+    "de": "Wie viele Kinder haben Sie?",
+    "uz": "Necha farzandingiz bor?"
+   },
+   {
+    "de": "Welche Farbe hat dein Auto?",
+    "uz": "Mashinangning rangi qanday?"
+   },
+   {
+    "de": "Arbeitet dein Vater in einem Büro?",
+    "uz": "Otang idorada ishlaydimi?"
+   },
+   {
+    "de": "Kann ich Ihnen helfen?",
+    "uz": "Sizga yordam bera olamanmi?"
+   },
+   {
+    "de": "Was machst du am Wochenende?",
+    "uz": "Dam olish kunlari nima qilasan?"
+   },
+   {
+    "de": "Wer kommt heute zur Party?",
+    "uz": "Bugun kim ziyofatga keladi?"
+   },
+   {
+    "de": "Hast du keinen Bruder? – Doch, ich habe einen.",
+    "uz": "Akang yo‘qmi? – Aksincha, bor."
+   }
+  ]
+ },
+ {
+  "num": 9,
+  "lvl": "A1",
+  "title": "So‘z tartibi",
+  "explanation": "<b>Nemis gapida so‘z tartibi qat’iy</b> (o‘zbek tilidagi kabi fe’l oxirda emas!).<br><br>\n<b>1) Darak gap</b> – fe’l doim <b>2-o‘rinda</b>: <i>Ich lerne heute Deutsch.</i> Birinchi o‘rinda faqat bitta gap bo‘lagi turadi (ega, payt, joy...). Agar boshqa bo‘lak birinchi kelsa, ega fe’ldan keyin: <i>Heute lerne ich Deutsch.</i> (inversiya)<br>\n<b>2) Ha/yo‘q savol</b> – fe’l 1-o‘rinda.<br><b>3) W-savol</b> – so‘roq so‘z 1-o‘rinda, fe’l 2-o‘rinda.<br>\n<b>4) Buyruq</b> – fe’l 1-o‘rinda.\n<table border=\"1\" cellpadding=\"4\"><tr><th>1-o‘rin</th><th>2-o‘rin (fe’l)</th><th>Ega/boshqalar</th><th>Oxirida</th></tr>\n<tr><td>Ich</td><td>gehe</td><td>morgen</td><td>ins Kino.</td></tr><tr><td>Morgen</td><td>gehe</td><td>ich</td><td>ins Kino.</td></tr></table><br>\n<b>Bog‘lovchilar:</b> <b>und, aber, oder, denn</b> – gap tartibini o‘zgartirmaydi (0-o‘rin): Ich bleibe zu Hause, <b>denn</b> ich bin krank.<br>\n<b>Ikki qismli fe’l</b> (modal, ajraladigan): tuslangan qism 2-o‘rinda, ikkinchi qism (infinitiv/prefiks) <b>gap oxirida</b>.<br>\n<b>Payt – Usul – Joy</b> (TeKaMoLo): Ich fahre <u>morgen</u> <u>mit dem Bus</u> <u>nach Berlin</u>.<br>\n<b>Xatolar:</b> \"Heute ich gehe...\" (noto‘g‘ri) – fe’l 2-o‘rinda bo‘lishi shart.<br>\n<b>Maslahatlar:</b> 1) \"Fe’l – 2-o‘rin\" qoidasini unutmang. 2) Gapni payt bilan boshlashni mashq qiling. 3) Qisqa gaplardan boshlang.",
+  "examples": [
+   {
+    "de": "Ich wohne in Berlin.",
+    "uz": "Men Berlinda yashayman."
+   },
+   {
+    "de": "Wir essen Brot.",
+    "uz": "Biz non yeymiz."
+   },
+   {
+    "de": "Heute ist es kalt.",
+    "uz": "Bugun sovuq."
+   },
+   {
+    "de": "Heute gehe ich zur Arbeit.",
+    "uz": "Bugun men ishga boraman."
+   },
+   {
+    "de": "Morgen besuchen wir Oma.",
+    "uz": "Ertaga biz buvimnikiga boramiz."
+   },
+   {
+    "de": "Am Abend lese ich ein Buch.",
+    "uz": "Kechqurun kitob o‘qiyman."
+   },
+   {
+    "de": "In Taschkent ist es heiß.",
+    "uz": "Toshkentda issiq."
+   },
+   {
+    "de": "Kommst du morgen?",
+    "uz": "Ertaga kelasanmi?"
+   },
+   {
+    "de": "Wann kommst du?",
+    "uz": "Qachon kelasan?"
+   },
+   {
+    "de": "Ich bin müde und ich gehe schlafen.",
+    "uz": "Men charchadim va uxlashga ketaman."
+   },
+   {
+    "de": "Er spricht gut, aber er schreibt schlecht.",
+    "uz": "U yaxshi gapiradi, lekin yomon yozadi."
+   },
+   {
+    "de": "Möchtest du Tee oder Kaffee?",
+    "uz": "Choy yoki kofe xohlaysanmi?"
+   },
+   {
+    "de": "Ich bleibe zu Hause, denn ich bin krank.",
+    "uz": "Men uyda qolaman, chunki kasalman."
+   },
+   {
+    "de": "Ich kann heute nicht kommen.",
+    "uz": "Bugun kela olmayman."
+   },
+   {
+    "de": "Er steht um sieben Uhr auf.",
+    "uz": "U soat yettida turadi."
+   },
+   {
+    "de": "Ich fahre morgen mit dem Bus nach Berlin.",
+    "uz": "Men ertaga avtobusda Berlinga boraman."
+   },
+   {
+    "de": "Am Samstag spielen wir im Park Fußball.",
+    "uz": "Shanba kuni biz bog‘da futbol o‘ynaymiz."
+   },
+   {
+    "de": "Meine Eltern wohnen seit Jahren in einem kleinen Dorf.",
+    "uz": "Ota-onam bir necha yildan beri kichik qishloqda yashaydi."
+   },
+   {
+    "de": "Jeden Tag lerne ich eine Stunde lang neue Wörter.",
+    "uz": "Har kuni bir soat yangi so‘zlar o‘rganaman."
+   },
+   {
+    "de": "Weil ich Hunger habe, koche ich jetzt Suppe.",
+    "uz": "Ochligim sababli, hozir sho‘rva pishiryapman."
+   }
+  ]
+ },
+ {
+  "num": 10,
+  "lvl": "A1",
+  "title": "Modal fe’llar",
+  "explanation": "<b>Modal fe’llar</b> (Modalverben) harakatga munosabatni bildiradi: xohlash, qila olish, majburiyat, ruxsat.\n<table border=\"1\" cellpadding=\"4\"><tr><th></th><th>können</th><th>müssen</th><th>wollen</th><th>dürfen</th><th>sollen</th><th>möchten</th></tr>\n<tr><td>ich</td><td>kann</td><td>muss</td><td>will</td><td>darf</td><td>soll</td><td>möchte</td></tr><tr><td>du</td><td>kannst</td><td>musst</td><td>willst</td><td>darfst</td><td>sollst</td><td>möchtest</td></tr>\n<tr><td>er/sie/es</td><td>kann</td><td>muss</td><td>will</td><td>darf</td><td>soll</td><td>möchte</td></tr><tr><td>wir</td><td>können</td><td>müssen</td><td>wollen</td><td>dürfen</td><td>sollen</td><td>möchten</td></tr>\n<tr><td>ihr</td><td>könnt</td><td>müsst</td><td>wollt</td><td>dürft</td><td>sollt</td><td>möchtet</td></tr><tr><td>sie/Sie</td><td>können</td><td>müssen</td><td>wollen</td><td>dürfen</td><td>sollen</td><td>möchten</td></tr></table><br>\n<b>Ma’nolari:</b> können – qila olmoq; müssen – kerak/majbur; wollen – xohlamoq; dürfen – ruxsat; sollen – lozim (kimdir buyurgan); möchten – (xohlardim).<br>\n<b>Qoidalar:</b><ul><li>Modal fe’l tuslanadi va <b>2-o‘rinda</b> turadi, asosiy fe’l <b>infinitivda gap oxirida</b>: Ich kann gut schwimmen.</li>\n<li>ich va er/sie/es shaxslarida qo‘shimcha yo‘q (ich kann, er kann).</li><li>Inkor: Du darfst hier nicht rauchen. müssen + nicht = \"shart emas\".</li></ul>\n<b>Xatolar:</b> \"Ich kann schwimmen<b>e</b>n\" yoki \"Ich muss gehst\" – asosiy fe’l faqat infinitiv.<br>\n<b>Maslahatlar:</b> 1) \"möchte\" – muloyim so‘rov uchun (restoranda). 2) Jadvaldagi ich/er shakllarini yodlang. 3) Gapning oxiriga infinitivni qo‘yishni mashq qiling.",
+  "examples": [
+   {
+    "de": "Ich kann schwimmen.",
+    "uz": "Men suza olaman."
+   },
+   {
+    "de": "Kannst du mir helfen?",
+    "uz": "Menga yordam bera olasanmi?"
+   },
+   {
+    "de": "Er kann nicht kommen.",
+    "uz": "U kela olmaydi."
+   },
+   {
+    "de": "Wir müssen jetzt gehen.",
+    "uz": "Biz hozir ketishimiz kerak."
+   },
+   {
+    "de": "Ich muss arbeiten.",
+    "uz": "Men ishlashim kerak."
+   },
+   {
+    "de": "Du musst viel lernen.",
+    "uz": "Sen ko‘p o‘qishing kerak."
+   },
+   {
+    "de": "Ich will Arzt werden.",
+    "uz": "Men shifokor bo‘lmoqchiman."
+   },
+   {
+    "de": "Sie will nach Deutschland reisen.",
+    "uz": "U Germaniyaga sayohat qilmoqchi."
+   },
+   {
+    "de": "Darf ich hier sitzen?",
+    "uz": "Bu yerda o‘tirsam bo‘ladimi?"
+   },
+   {
+    "de": "Hier darf man nicht parken.",
+    "uz": "Bu yerda mashina qo‘yish mumkin emas."
+   },
+   {
+    "de": "Du sollst zum Arzt gehen.",
+    "uz": "Sen shifokorga borishing kerak (senga aytishdi)."
+   },
+   {
+    "de": "Ich möchte einen Tee, bitte.",
+    "uz": "Menga bir choy bering, iltimos."
+   },
+   {
+    "de": "Möchten Sie etwas trinken?",
+    "uz": "Biror narsa ichmoqchimisiz?"
+   },
+   {
+    "de": "Wir möchten ein Zimmer reservieren.",
+    "uz": "Biz xona band qilmoqchimiz."
+   },
+   {
+    "de": "Könnt ihr Deutsch sprechen?",
+    "uz": "Sizlar nemischa gapira olasizlarmi?"
+   },
+   {
+    "de": "Er muss morgen früh aufstehen.",
+    "uz": "U ertaga erta turishi kerak."
+   },
+   {
+    "de": "Am Sonntag müssen wir nicht arbeiten.",
+    "uz": "Yakshanba kuni biz ishlashimiz shart emas."
+   },
+   {
+    "de": "Meine Kinder dürfen abends nicht lange fernsehen.",
+    "uz": "Bolalarim kechqurun uzoq televizor ko‘rishi mumkin emas."
+   },
+   {
+    "de": "Ich kann dich leider nicht verstehen, du sprichst zu schnell.",
+    "uz": "Afsuski seni tushuna olmayapman, juda tez gapiryapsan."
+   },
+   {
+    "de": "Wenn du Deutsch lernen willst, musst du jeden Tag üben.",
+    "uz": "Nemis tilini o‘rganmoqchi bo‘lsang, har kuni mashq qilishing kerak."
+   }
+  ]
+ },
+ {
+  "num": 11,
+  "lvl": "A1",
+  "title": "Ajraladigan fe’llar",
+  "explanation": "<b>Ajraladigan fe’llar</b> (trennbare Verben) – <b>old qo‘shimcha (prefiks)</b> + asosiy fe’ldan iborat. Gapda prefiks ajralib, <b>gap oxiriga</b> o‘tadi.<br>\n<b>Misol:</b> aufstehen (turmoq): Ich <b>stehe</b> um sieben Uhr <b>auf</b>.\n<table border=\"1\" cellpadding=\"4\"><tr><th>Infinitiv</th><th>Ma’nosi</th><th>Gapda</th></tr>\n<tr><td>an|kommen</td><td>yetib kelmoq</td><td>Der Zug kommt um 8 an.</td></tr><tr><td>auf|stehen</td><td>turmoq</td><td>Ich stehe früh auf.</td></tr>\n<tr><td>ein|kaufen</td><td>xarid qilmoq</td><td>Wir kaufen ein.</td></tr><tr><td>mit|kommen</td><td>birga bormoq</td><td>Kommst du mit?</td></tr>\n<tr><td>fern|sehen</td><td>televizor ko‘rmoq</td><td>Er sieht fern.</td></tr><tr><td>an|rufen</td><td>qo‘ng‘iroq qilmoq</td><td>Ich rufe dich an.</td></tr></table><br>\n<b>Ajraladigan prefikslar:</b> ab-, an-, auf-, aus-, ein-, fern-, mit-, vor-, zu-, zurück-.<br>\n<b>Qoidalar:</b><ul><li>Darak gap, savol, buyruqda prefiks oxirga ketadi.</li>\n<li>Modal fe’l bilan yoki infinitivda fe’l ajralmaydi: Ich muss früh aufstehen.</li>\n<li>Prefiks urg‘u oladi: <b>AN</b>kommen.</li>\n<li>Ajralmaydigan prefikslar (be-, ver-, er-, ge-, ent-, zer-) ajralmaydi: Ich verstehe dich.</li></ul>\n<b>Xatolar:</b> \"Ich aufstehe um 7\" – prefiksni ajratmaslik; \"Ich stehe auf um 7 Uhr\" – payt odatda prefiksdan oldin keladi.<br>\n<b>Maslahatlar:</b> 1) Fe’lni har doim prefiks bilan yodlang. 2) Kundalik odatlar haqida gaplar tuzing. 3) Prefiks gap oxiridagi \"yopuvchi qavs\" ekanini eslang.",
+  "examples": [
+   {
+    "de": "Ich stehe um sieben Uhr auf.",
+    "uz": "Men soat yettida turaman."
+   },
+   {
+    "de": "Der Zug kommt um acht Uhr an.",
+    "uz": "Poyezd soat sakkizda yetib keladi."
+   },
+   {
+    "de": "Wir kaufen im Supermarkt ein.",
+    "uz": "Biz supermarketda xarid qilamiz."
+   },
+   {
+    "de": "Kommst du mit?",
+    "uz": "Sen ham birga borasanmi?"
+   },
+   {
+    "de": "Er sieht abends fern.",
+    "uz": "U kechqurunlari televizor ko‘radi."
+   },
+   {
+    "de": "Ich rufe meine Mutter an.",
+    "uz": "Men onamga qo‘ng‘iroq qilaman."
+   },
+   {
+    "de": "Der Unterricht fängt um neun Uhr an.",
+    "uz": "Dars soat to‘qqizda boshlanadi."
+   },
+   {
+    "de": "Mach bitte das Fenster auf!",
+    "uz": "Iltimos, derazani och!"
+   },
+   {
+    "de": "Sie macht die Tür zu.",
+    "uz": "U eshikni yopadi."
+   },
+   {
+    "de": "Ich räume mein Zimmer auf.",
+    "uz": "Men xonamni tartibga solaman."
+   },
+   {
+    "de": "Wann fährst du ab?",
+    "uz": "Qachon jo‘naysan?"
+   },
+   {
+    "de": "Wir steigen in Berlin um.",
+    "uz": "Biz Berlinda boshqa transportga o‘tamiz."
+   },
+   {
+    "de": "Er zieht heute aus.",
+    "uz": "U bugun (uydan) ko‘chib chiqadi."
+   },
+   {
+    "de": "Wann steht ihr am Wochenende auf?",
+    "uz": "Dam olish kunlari qachon turasizlar?"
+   },
+   {
+    "de": "Ich lade dich zum Geburtstag ein.",
+    "uz": "Men seni tug‘ilgan kunimga taklif qilaman."
+   },
+   {
+    "de": "Sie nimmt zwei Kilo ab.",
+    "uz": "U ikki kilo ozadi."
+   },
+   {
+    "de": "Ich muss morgen früh aufstehen.",
+    "uz": "Men ertaga erta turishim kerak."
+   },
+   {
+    "de": "Kannst du bitte das Licht ausmachen?",
+    "uz": "Iltimos, chiroqni o‘chira olasanmi?"
+   },
+   {
+    "de": "Meine Freundin kommt heute Abend aus Wien zurück.",
+    "uz": "Do‘stim (qiz) bugun kechqurun Venadan qaytadi."
+   },
+   {
+    "de": "Zuerst stehe ich auf, dann dusche ich und danach frühstücke ich.",
+    "uz": "Avval turaman, keyin dush qabul qilaman, so‘ng nonushta qilaman."
+   }
+  ]
+ },
+ {
+  "num": 12,
+  "lvl": "A1",
+  "title": "Egalik olmoshlari",
+  "explanation": "<b>Egalik olmoshlari</b> (Possessivartikel) kimga tegishli ekanini bildiradi: <i>mening, sening, uning...</i>\n<table border=\"1\" cellpadding=\"4\"><tr><th>Olmosh</th><th>Egalik</th><th>Ma’nosi</th></tr>\n<tr><td>ich</td><td>mein</td><td>mening</td></tr><tr><td>du</td><td>dein</td><td>sening</td></tr><tr><td>er</td><td>sein</td><td>uning (erkak)</td></tr><tr><td>sie</td><td>ihr</td><td>uning (ayol)</td></tr>\n<tr><td>es</td><td>sein</td><td>uning (narsa)</td></tr><tr><td>wir</td><td>unser</td><td>bizning</td></tr><tr><td>ihr</td><td>euer</td><td>sizlarning</td></tr><tr><td>sie</td><td>ihr</td><td>ularning</td></tr><tr><td>Sie</td><td>Ihr</td><td>Sizning</td></tr></table><br>\n<b>Qo‘shimchalar</b> (ein/kein kabi):\n<table border=\"1\" cellpadding=\"4\"><tr><th></th><th>Maskulin</th><th>Feminin</th><th>Neutral</th><th>Ko‘plik</th></tr><tr><td>Nominativ</td><td>mein</td><td>meine</td><td>mein</td><td>meine</td></tr><tr><td>Akkusativ</td><td>meinen</td><td>meine</td><td>mein</td><td>meine</td></tr></table><br>\n<b>Qoidalar:</b><ul><li>Olmosh egasiga mos tanlanadi, qo‘shimcha esa <b>otning jinsi</b>ga mos: Er liebt <b>seine</b> Frau (u – egasi erkak, Frau – feminin).</li>\n<li>unser, euer ga qo‘shimcha qo‘shilganda: unsere, eure (e tushadi).</li>\n<li>Akkusativda faqat maskulin: meinen Bruder.</li><li>Ko‘plikda hamma jinsda -e: meine Eltern.</li></ul>\n<b>Xatolar:</b> sein va ihr ni aralashtirish: Anna und ihr Bruder (Annaning ukasi).<br>\n<b>Qo‘shimcha:</b> Eslatma: nemis tilida fe’l shakli har doim shaxsga bog‘liq, shuning uchun yangi fe’lni o‘rganganda uning barcha shakllarini ham yozib boring va kundalik gaplarda ishlating.<br><b>Maslahatlar:</b> 1) Avval egasini (kim?), keyin otning jinsini aniqlang. 2) kein jadvalini qayta takrorlang – bir xil. 3) Oila a’zolarini egalik olmoshi bilan yodlang.",
+  "examples": [
+   {
+    "de": "Das ist mein Vater.",
+    "uz": "Bu mening otam."
+   },
+   {
+    "de": "Meine Mutter ist Ärztin.",
+    "uz": "Onam shifokor."
+   },
+   {
+    "de": "Dein Name ist schön.",
+    "uz": "Isming chiroyli."
+   },
+   {
+    "de": "Wo ist dein Handy?",
+    "uz": "Telefoning qayerda?"
+   },
+   {
+    "de": "Sein Bruder wohnt in Bonn.",
+    "uz": "Uning akasi Bonnda yashaydi."
+   },
+   {
+    "de": "Ihr Mann arbeitet bei Siemens.",
+    "uz": "Uning eri Siemensda ishlaydi."
+   },
+   {
+    "de": "Unser Haus ist klein.",
+    "uz": "Bizning uyimiz kichik."
+   },
+   {
+    "de": "Unsere Wohnung hat zwei Zimmer.",
+    "uz": "Bizning kvartiramizda ikki xona bor."
+   },
+   {
+    "de": "Wie ist Ihre Adresse?",
+    "uz": "Sizning manzilingiz qanday?"
+   },
+   {
+    "de": "Ich liebe meine Familie.",
+    "uz": "Men oilamni sevaman."
+   },
+   {
+    "de": "Er besucht seine Großeltern.",
+    "uz": "U buvi-bobolarinikiga boradi."
+   },
+   {
+    "de": "Sie sucht ihren Schlüssel.",
+    "uz": "U kalitini qidiryapti."
+   },
+   {
+    "de": "Hast du deinen Pass dabei?",
+    "uz": "Pasportingni olib keldingmi?"
+   },
+   {
+    "de": "Wir kennen eure Lehrerin.",
+    "uz": "Biz sizlarning o‘qituvchingizni (ayol) tanimiz."
+   },
+   {
+    "de": "Eure Kinder spielen im Garten.",
+    "uz": "Sizlarning bolalaringiz bog‘da o‘ynayapti."
+   },
+   {
+    "de": "Das sind Anna und ihre Schwester.",
+    "uz": "Bular Anna va uning singlisi."
+   },
+   {
+    "de": "Die Kinder machen ihre Hausaufgaben.",
+    "uz": "Bolalar o‘z uy vazifalarini qilishyapti."
+   },
+   {
+    "de": "Ich rufe meinen Freund an, weil sein Auto kaputt ist.",
+    "uz": "Do‘stimga qo‘ng‘iroq qilaman, chunki uning mashinasi buzilgan."
+   },
+   {
+    "de": "Herr Schmidt, ist das Ihr Koffer?",
+    "uz": "Janob Shmidt, bu Sizning chemodaningizmi?"
+   },
+   {
+    "de": "Mein Bruder und seine Frau haben ein Kind, ihr Sohn heißt Tom.",
+    "uz": "Akam va uning xotinining bir farzandi bor, ularning o‘g‘lining ismi Tom."
+   }
+  ]
+ },
+ {
+  "num": 13,
+  "lvl": "A1",
+  "title": "Buyruq mayli (Imperativ)",
+  "explanation": "<b>Imperativ</b> – buyruq, iltimos, maslahat va taklif shakli. Nemis tilida <b>3 ta</b> asosiy shakl bor (du, ihr, Sie) + wir (<i>Lass uns... / Gehen wir...</i>).\n<table border=\"1\" cellpadding=\"4\"><tr><th>Shakl</th><th>Yasalishi</th><th>kommen</th><th>warten</th></tr>\n<tr><td>du</td><td>o‘zak (-st yo‘q, ega yo‘q)</td><td>Komm!</td><td>Warte!</td></tr><tr><td>ihr</td><td>ihr shakli, ega yo‘q</td><td>Kommt!</td><td>Wartet!</td></tr>\n<tr><td>Sie</td><td>infinitiv + Sie</td><td>Kommen Sie!</td><td>Warten Sie!</td></tr><tr><td>wir</td><td>infinitiv + wir</td><td>Kommen wir!</td><td>Warten wir!</td></tr></table><br>\n<b>Qoidalar:</b><ul><li>Fe’l gapda <b>1-o‘rinda</b>, ega odatda tushiriladi (Sie dan tashqari).</li>\n<li>O‘zak -d, -t bilan tugasa: -e: Arbeite!</li><li><b>e → i(e)</b> o‘zgaradigan fe’llarda o‘zgarish saqlanadi: sprechen → Sprich!, lesen → Lies!, nehmen → Nimm!. Lekin <b>a → ä</b> o‘zgarmaydi: Fahr! (Fähr emas).</li>\n<li>Ajraladigan fe’llar: Steh auf! Rufen Sie an!</li>\n<li><b>sein</b>: Sei ruhig! Seid pünktlich! Seien Sie bitte vorsichtig!</li>\n<li>Muloyimlik uchun <b>bitte</b> qo‘shing; gap oxirida undov belgisi.</li></ul>\n<b>Xatolar:</b> \"Du komm!\" yoki \"Kommst!\" – to‘g‘risi \"Komm!\"; \"Sprech!\" o‘rniga \"Sprich!\".<br>\n<b>Maslahatlar:</b> 1) Sie shaklini rasmiy so‘rovlarda ishlating. 2) bitte intonatsiyani yumshatadi. 3) Kundalik buyruqlar (Komm, Warte, Sei ruhig) ni yodlang.",
+  "examples": [
+   {
+    "de": "Komm!",
+    "uz": "Kel!"
+   },
+   {
+    "de": "Komm bitte her!",
+    "uz": "Iltimos, bu yerga kel!"
+   },
+   {
+    "de": "Warte hier!",
+    "uz": "Shu yerda kut!"
+   },
+   {
+    "de": "Hör zu!",
+    "uz": "Quloq sol!"
+   },
+   {
+    "de": "Mach die Tür zu!",
+    "uz": "Eshikni yop!"
+   },
+   {
+    "de": "Setz dich!",
+    "uz": "O‘tir!"
+   },
+   {
+    "de": "Sprich bitte langsam!",
+    "uz": "Iltimos, sekin gapir!"
+   },
+   {
+    "de": "Lies den Text!",
+    "uz": "Matnni o‘qi!"
+   },
+   {
+    "de": "Nimm das Buch!",
+    "uz": "Kitobni ol!"
+   },
+   {
+    "de": "Fahr nicht so schnell!",
+    "uz": "Bunchalik tez haydama!"
+   },
+   {
+    "de": "Sei nicht traurig!",
+    "uz": "Xafa bo‘lma!"
+   },
+   {
+    "de": "Seid bitte leise!",
+    "uz": "Iltimos, jim bo‘linglar!"
+   },
+   {
+    "de": "Kommt herein!",
+    "uz": "Kiringlar!"
+   },
+   {
+    "de": "Macht eure Hausaufgaben!",
+    "uz": "Uy vazifangizni qilinglar!"
+   },
+   {
+    "de": "Kommen Sie bitte herein!",
+    "uz": "Iltimos, kiring!"
+   },
+   {
+    "de": "Nehmen Sie Platz!",
+    "uz": "O‘tiring!"
+   },
+   {
+    "de": "Seien Sie bitte pünktlich!",
+    "uz": "Iltimos, o‘z vaqtida keling!"
+   },
+   {
+    "de": "Rufen Sie mich morgen an!",
+    "uz": "Ertaga menga qo‘ng‘iroq qiling!"
+   },
+   {
+    "de": "Steh auf, es ist schon spät!",
+    "uz": "Tur, allaqachon kech!"
+   },
+   {
+    "de": "Gehen wir ins Kino!",
+    "uz": "Keling, kinoga boraylik!"
+   }
+  ]
+ },
+ {
+  "num": 14,
+  "lvl": "A1",
+  "title": "Vaqt predloglari: am, um, im",
+  "explanation": "<b>Vaqtni bildiruvchi predloglar:</b> <b>am, um, im</b> – \"qachon?\" (Wann?) savoliga javob beradi. Ular <b>Dativ</b>da keladi (am = an dem, im = in dem).\n<table border=\"1\" cellpadding=\"4\"><tr><th>Predlog</th><th>Qachon ishlatiladi</th><th>Misol</th></tr>\n<tr><td><b>am</b></td><td>kunlar, kun qismlari, sanalar, dam olish kunlari</td><td>am Montag, am Morgen, am 5. Mai, am Wochenende</td></tr>\n<tr><td><b>um</b></td><td>aniq soat</td><td>um 8 Uhr, um halb neun</td></tr>\n<tr><td><b>im</b></td><td>oylar, fasllar, yillar (im Jahr 2020)</td><td>im Mai, im Sommer</td></tr></table><br>\n<b>Qoidalar:</b><ul><li><b>am</b> + haftaning kuni va kun qismi: am Dienstag, am Abend, am Nachmittag.</li>\n<li><b>Istisno:</b> <b>in der Nacht</b> (kechasi), <b>um Mitternacht</b>, <b>um Mittag</b> (am emas).</li>\n<li><b>im</b> + oy, fasl: im Januar, im Winter (hamma oylar va fasllar – maskulin/neutral).</li>\n<li>Soatni so‘rash: Wie spät ist es? Wie viel Uhr ist es? Boshlanish: Wann? Um wie viel Uhr?</li>\n<li>Rasmiy vaqt: 14.30 – vierzehn Uhr dreißig; oddiy: halb drei.</li>\n<li>Ko‘plik takrorlanish: montags, abends.</li></ul>\n<b>Xatolar:</b> \"in Montag\", \"am Mai\", \"um Montag\" – noto‘g‘ri; \"im Montag\" ham.<br>\n<b>Maslahatlar:</b> 1) Qisqa qoida: <b>um</b> – soat, <b>am</b> – kun, <b>im</b> – oy/fasl. 2) Ushbu uchlikni qofiya kabi takrorlang. 3) Kun tartibingiz haqida 5 ta gap yozing.",
+  "examples": [
+   {
+    "de": "Der Kurs beginnt um neun Uhr.",
+    "uz": "Kurs soat to‘qqizda boshlanadi."
+   },
+   {
+    "de": "Ich stehe um sechs Uhr auf.",
+    "uz": "Men soat oltida turaman."
+   },
+   {
+    "de": "Wir essen um halb eins zu Mittag.",
+    "uz": "Biz tushlikni soat o‘n ikki yarimda qilamiz."
+   },
+   {
+    "de": "Der Film beginnt um Viertel nach acht.",
+    "uz": "Film sakkizdan o‘n besh daqiqa o‘tganda boshlanadi."
+   },
+   {
+    "de": "Am Montag habe ich Deutschkurs.",
+    "uz": "Dushanba kuni nemis tili kursim bor."
+   },
+   {
+    "de": "Am Dienstag gehe ich zum Arzt.",
+    "uz": "Seshanba kuni shifokorga boraman."
+   },
+   {
+    "de": "Am Morgen trinke ich Tee.",
+    "uz": "Ertalab choy ichaman."
+   },
+   {
+    "de": "Am Abend trinke ich Tee mit Oma.",
+    "uz": "Kechqurun buvim bilan choy ichaman."
+   },
+   {
+    "de": "Am Wochenende besuchen wir die Großeltern.",
+    "uz": "Dam olish kunlari buvi-bobolarni ko‘rgani boramiz."
+   },
+   {
+    "de": "Mein Geburtstag ist am 12. Mai.",
+    "uz": "Mening tug‘ilgan kunim 12-mayda."
+   },
+   {
+    "de": "Im Januar ist es sehr kalt.",
+    "uz": "Yanvarda juda sovuq."
+   },
+   {
+    "de": "Im Sommer fahren wir ans Meer.",
+    "uz": "Yozda biz dengizga boramiz."
+   },
+   {
+    "de": "Im Frühling blühen die Blumen.",
+    "uz": "Bahorda gullar ochiladi."
+   },
+   {
+    "de": "Im Herbst regnet es oft.",
+    "uz": "Kuzda ko‘p yomg‘ir yog‘adi."
+   },
+   {
+    "de": "Im Winter schneit es.",
+    "uz": "Qishda qor yog‘adi."
+   },
+   {
+    "de": "Ich arbeite am Vormittag und am Nachmittag.",
+    "uz": "Men kunning birinchi va ikkinchi yarmida ishlayman."
+   },
+   {
+    "de": "In der Nacht schlafe ich tief.",
+    "uz": "Kechasi men qattiq uxlayman."
+   },
+   {
+    "de": "Um Mitternacht ist die Party vorbei.",
+    "uz": "Yarim kechada ziyofat tugaydi."
+   },
+   {
+    "de": "Um wie viel Uhr treffen wir uns am Samstag?",
+    "uz": "Shanba kuni soat nechada uchrashamiz?"
+   },
+   {
+    "de": "Im August habe ich Urlaub, und am 3. August um sieben Uhr fliegen wir nach Rom.",
+    "uz": "Avgustda ta’tilim bor, 3-avgust kuni soat yettida Rimga uchamiz."
+   }
+  ]
+ }
+]
