@@ -214,31 +214,57 @@ const WORDS = [
 ];
 
 const GRAMMAR = [
-  // A1 (10 dars — app.deutschuz.com ro'yxati asosida)
-  { num: 1, lvl: 'A1', title: 'Alifbo va talaffuz', rule: 'Nemis alifbosida 26 ta harf va 4 ta maxsus belgi bor: ä, ö, ü, ß. Masalan: ei -> ay, ie -> i:, sch -> sh.', q: '“sch” harf birikmasi qanday o‘qiladi?', opts: ['sh', 'sx', 'ch'], ans: 0 },
-  { num: 2, lvl: 'A1', title: 'Shaxs olmoshlari', rule: 'ich (men), du (sen), er/sie/es (u), wir (biz), ihr (sizlar), sie (ular), Sie (Siz — rasmiy).', q: 'Rasmiy “Siz” olmoshi qaysi?', opts: ['ihr', 'Sie', 'du'], ans: 1 },
-  { num: 3, lvl: 'A1', title: 'sein va haben fe‘llari', rule: 'ich bin / habe, du bist / hast, er/sie/es ist / hat, wir sind / haben.', q: 'Ich ___ aus Usbekistan.', opts: ['bist', 'bin', 'ist'], ans: 1 },
-  { num: 4, lvl: 'A1', title: 'Präsens — Hozirgi zamon', rule: 'Fe‘l o‘zagiga shaxs qo‘shimchalari: ich -e, du -st, er/sie/es -t, wir/sie -en.', q: 'Du ___ Deutsch.', opts: ['lerne', 'lernst', 'lernt'], ans: 1 },
-  { num: 5, lvl: 'A1', title: 'Artikl: der, die, das', rule: 'der (mujskoy), die (jenskiy), das (sredniy). Yangi so‘zni doim artikli bilan yodlang!', q: '___ Tisch ist groß.', opts: ['der', 'die', 'das'], ans: 0 },
-  { num: 6, lvl: 'A1', title: 'Nominativ va Akkusativ', rule: 'Akkusativda faqat der -> den ga o‘zgaradi (Ich sehe den Tisch).', q: 'Ich brauche ___ Stift.', opts: ['der', 'den', 'dem'], ans: 1 },
-  { num: 7, lvl: 'A1', title: 'Inkor (nicht va kein)', rule: 'Fe‘l va sifatni inkor qilish uchun “nicht”, otni inkor qilish uchun “kein/keine” ishlatiladi.', q: 'Ich habe ___ Zeit.', opts: ['nicht', 'keine', 'kein'], ans: 1 },
-  { num: 8, lvl: 'A1', title: 'So‘roq gaplar (W-Fragen)', rule: 'Wer? (Kim?), Was? (Nima?), Wo? (Qayerda?), Wann? (Qachon?), Wie? (Qanday?).', q: '___ wohnst du?', opts: ['Was', 'Wo', 'Wer'], ans: 1 },
-  { num: 9, lvl: 'A1', title: 'So‘z tartibi (Wortstellung)', rule: 'Darak gapda tuslangan fe‘l har doim 2-o‘rinda turadi.', q: 'Heute ___ ich Deutsch.', opts: ['lerne', 'lernen', 'lernst'], ans: 0 },
-  { num: 10, lvl: 'A1', title: 'Modal fe‘llar (können, müssen)', rule: 'Modal fe‘l 2-o‘rinda, asosiy fe‘l gap oxirida infinitivda turadi.', q: 'Ich ___ gut sprechen.', opts: ['kann', 'kannst', 'können'], ans: 0 },
-  // A2
-  { num: 1, lvl: 'A2', title: 'Dativ kelishigi', rule: 'Dativ (Kimga?): der -> dem, die -> der, das -> dem, ko‘plik die -> den (+n).', q: 'Ich helfe ___ Freund.', opts: ['den', 'dem', 'der'], ans: 1 },
-  { num: 2, lvl: 'A2', title: 'Perfekt — O‘tgan zamon', rule: 'haben yoki sein + Partizip II. Harakat fe‘llari sein bilan.', q: 'Er ___ nach Berlin geflogen.', opts: ['hat', 'ist', 'war'], ans: 1 },
-  { num: 3, lvl: 'A2', title: 'Präteritum (sein va haben)', rule: 'ich war (edim), ich hatte (menda bor edi).', q: 'Gestern ___ ich zu Hause.', opts: ['bin', 'war', 'hatte'], ans: 1 },
-  // B1
-  { num: 1, lvl: 'B1', title: 'Nebensätze: weil, dass, obwohl', rule: 'Ergash gap bog‘lovchilaridan keyin tuslangan fe‘l gapning ENG OXIRIGA o‘tadi!', q: 'Ich lerne Deutsch, weil es wichtig ___.', opts: ['ist', 'bin', 'sind'], ans: 0 },
-  { num: 2, lvl: 'B1', title: 'Relativsätze (Nisbiy ergash gap)', rule: 'der, die, das nisbiy olmoshlari bilan otni izohlash. Fe‘l oxirida keladi.', q: 'Der Mann, ___ dort steht, ist mein Lehrer.', opts: ['der', 'den', 'dem'], ans: 0 },
-  { num: 3, lvl: 'B1', title: 'Passiv — Majhul nisbat', rule: 'werden + Partizip II. Masalan: Das Haus wird gebaut.', q: 'Der Vertrag ___ heute unterschrieben.', opts: ['wird', 'hat', 'ist'], ans: 0 },
-  // B2
-  { num: 1, lvl: 'B2', title: 'Konjunktiv II (würde, hätte, könnte)', rule: 'Muloyim iltimos va shart/xayoliy gaplar uchun ishlatiladi.', q: '___ Sie mir bitte helfen?', opts: ['Können', 'Könnten', 'Konnten'], ans: 1 },
-  { num: 2, lvl: 'B2', title: 'Zweiteilige Konnektoren', rule: 'sowohl ... als auch (ham ... ham), weder ... noch (na ... na), zwar ... aber.', q: 'Er spricht ___ Deutsch als auch Englisch.', opts: ['sowohl', 'weder', 'entweder'], ans: 0 },
-  // C1
-  { num: 1, lvl: 'C1', title: 'Nominalisierung (Otlashish)', rule: 'Fe‘l yoki sifatlarni bosh harf bilan das artiklida otga aylantirish: beim Lesen.', q: '___ Lesen lernt man viel.', opts: ['Beim', 'In', 'Auf'], ans: 0 },
-  { num: 2, lvl: 'C1', title: 'Partizipialattribute', rule: 'Sifatdoshlar otdan oldin kelib murakkab aniqlovchi yasaydi: die gefundene Lösung.', q: 'Die ___ Lösung ist nachhaltig.', opts: ['gefundene', 'finden', 'gefunden'], ans: 0 }
+  // A1 (12 dars)
+  { num: 1, lvl: "A1", title: "Alifbo va talaffuz", rule: "26 ta harf va ä, ö, ü, ß. ei -> ay, ie -> i:, sch -> sh, ch -> x/h.", q: "“sch” qanday o‘qiladi?", opts: ["sh", "sx", "ch"], ans: 0 },
+  { num: 2, lvl: "A1", title: "Shaxs olmoshlari", rule: "ich, du, er/sie/es, wir, ihr, sie, Sie (Siz).", q: "Rasmiy “Siz” olmoshi?", opts: ["ihr", "Sie", "du"], ans: 1 },
+  { num: 3, lvl: "A1", title: "sein va haben fe‘llari", rule: "ich bin/habe, du bist/hast, er/sie/es ist/hat, wir sind/haben.", q: "Ich ___ aus Usbekistan.", opts: ["bist", "bin", "ist"], ans: 1 },
+  { num: 4, lvl: "A1", title: "Präsens — Hozirgi zamon", rule: "ich -e, du -st, er/sie/es -t, wir/sie -en.", q: "Du ___ Deutsch.", opts: ["lerne", "lernst", "lernt"], ans: 1 },
+  { num: 5, lvl: "A1", title: "Artikl: der, die, das", rule: "der (mujskoy), die (jenskiy), das (sredniy).", q: "___ Tisch ist groß.", opts: ["der", "die", "das"], ans: 0 },
+  { num: 6, lvl: "A1", title: "Noaniq artikl: ein, eine", rule: "der/das -> ein, die -> eine. Ko‘plikda noaniq artikl yo‘q.", q: "Das ist ___ Buch.", opts: ["ein", "eine", "einen"], ans: 0 },
+  { num: 7, lvl: "A1", title: "Nominativ va Akkusativ", rule: "Akkusativda faqat der -> den ga o‘zgaradi.", q: "Ich brauche ___ Stift.", opts: ["der", "den", "dem"], ans: 1 },
+  { num: 8, lvl: "A1", title: "Inkor: nicht va kein", rule: "Fe‘l/sifat uchun nicht, ot uchun kein/keine.", q: "Ich habe ___ Zeit.", opts: ["nicht", "keine", "kein"], ans: 1 },
+  { num: 9, lvl: "A1", title: "So‘roq gaplar (W-Fragen)", rule: "Wer? Was? Wo? Wann? Wie? Warum?", q: "___ wohnst du?", opts: ["Was", "Wo", "Wer"], ans: 1 },
+  { num: 10, lvl: "A1", title: "So‘z tartibi (Wortstellung)", rule: "Darak gapda tuslangan fe‘l 2-o‘rinda turadi.", q: "Heute ___ ich Deutsch.", opts: ["lerne", "lernen", "lernst"], ans: 0 },
+  { num: 11, lvl: "A1", title: "Modal fe‘llar (können, müssen)", rule: "Modal fe‘l 2-o‘rinda, asosiy fe‘l oxirida infinitivda.", q: "Ich ___ gut sprechen.", opts: ["kann", "kannst", "können"], ans: 0 },
+  { num: 12, lvl: "A1", title: "Buyruq mayli (Imperativ)", rule: "Komm! (du), Kommt! (ihr), Kommen Sie! (Sie).", q: "___ Sie bitte hier!", opts: ["Kommen", "Kommst", "Komm"], ans: 0 },
+  // A2 (10 dars)
+  { num: 1, lvl: "A2", title: "Dativ kelishigi", rule: "der->dem, die->der, das->dem, ko‘plik die->den (+n).", q: "Ich helfe ___ Freund.", opts: ["den", "dem", "der"], ans: 1 },
+  { num: 2, lvl: "A2", title: "Perfekt (haben bilan)", rule: "haben + Partizip II (ge-...-t / ge-...-en).", q: "Ich ___ viel gelernt.", opts: ["bin", "habe", "hat"], ans: 1 },
+  { num: 3, lvl: "A2", title: "Perfekt (sein bilan)", rule: "Harakat fe‘llari (gehen, fahren, fliegen) sein bilan.", q: "Er ___ nach Berlin geflogen.", opts: ["hat", "ist", "war"], ans: 1 },
+  { num: 4, lvl: "A2", title: "Präteritum (sein va haben)", rule: "ich war (edim), ich hatte (menda bor edi).", q: "Gestern ___ ich zu Hause.", opts: ["bin", "war", "hatte"], ans: 1 },
+  { num: 5, lvl: "A2", title: "Wechselpräpositionen (in, an, auf)", rule: "Wohin? -> Akkusativ; Wo? -> Dativ.", q: "Das Buch liegt auf ___ Tisch.", opts: ["den", "dem", "der"], ans: 1 },
+  { num: 6, lvl: "A2", title: "Sifat darajalari (Komparativ)", rule: "groß -> größer -> am größten; gut -> besser -> am besten.", q: "Berlin ist ___ als Taschkent.", opts: ["groß", "größer", "am größten"], ans: 1 },
+  { num: 7, lvl: "A2", title: "O‘zlik fe‘llari (Reflexive Verben)", rule: "sich freuen, sich interessieren für, sich beeilen.", q: "Ich freue ___ sehr.", opts: ["mir", "mich", "sich"], ans: 1 },
+  { num: 8, lvl: "A2", title: "weil va dass bog‘lovchilari", rule: "weil (chunki), dass (ki) — fe‘l gap oxiriga o‘tadi.", q: "Ich lerne, weil es wichtig ___.", opts: ["ist", "bin", "sind"], ans: 0 },
+  { num: 9, lvl: "A2", title: "wenn va als bog‘lovchilari", rule: "wenn (agar/qachonki), als (o‘tgan zamonda bir marta).", q: "___ ich Kind war, spielte ich viel.", opts: ["Wenn", "Als", "Weil"], ans: 1 },
+  { num: 10, lvl: "A2", title: "Sifatlarning turlanishi (boshlang‘ich)", rule: "der gute Mann, die schöne Stadt, das neue Buch.", q: "Das ___ Buch ist hier.", opts: ["neue", "neuen", "neuer"], ans: 0 },
+  // B1 (10 dars)
+  { num: 1, lvl: "B1", title: "Nebensätze: obwohl, trotzdem", rule: "obwohl (garchi — fe‘l oxirida), trotzdem (shunga qaramay — fe‘l 2-o‘rinda).", q: "___ es regnet, gehen wir spazieren.", opts: ["Obwohl", "Trotzdem", "Weil"], ans: 0 },
+  { num: 2, lvl: "B1", title: "Relativsätze (Nisbiy ergash gap)", rule: "der, die, das nisbiy olmoshlari bilan otni izohlash.", q: "Der Mann, ___ dort steht, ist Arzt.", opts: ["der", "den", "dem"], ans: 0 },
+  { num: 3, lvl: "B1", title: "Passiv (Präsens)", rule: "werden + Partizip II. Das Haus wird gebaut.", q: "Der Vertrag ___ unterschrieben.", opts: ["wird", "hat", "ist"], ans: 0 },
+  { num: 4, lvl: "B1", title: "Passiv (Präteritum)", rule: "wurde + Partizip II. Das Haus wurde gebaut.", q: "Die Arbeit ___ gestern gemacht.", opts: ["wird", "wurde", "ist"], ans: 1 },
+  { num: 5, lvl: "B1", title: "Infinitiv + zu (um...zu, ohne...zu)", rule: "Maqsadni bildirish: Ich lerne Deutsch, um in Deutschland zu arbeiten.", q: "Ich komme, ___ dir zu helfen.", opts: ["um", "damit", "für"], ans: 0 },
+  { num: 6, lvl: "B1", title: "Plusquamperfekt", rule: "hatte/war + Partizip II (o‘tgan zamondan oldingi harakat).", q: "Nachdem ich gegessen ___, ging ich los.", opts: ["habe", "hatte", "bin"], ans: 1 },
+  { num: 7, lvl: "B1", title: "Futur I — Kelasi zamon", rule: "werden + Infinitiv. Ich werde morgen kommen.", q: "Wir ___ bald reisen.", opts: ["werden", "wurden", "sind"], ans: 0 },
+  { num: 8, lvl: "B1", title: "Genitiv kelishigi", rule: "des (+s/es), der. Das Auto des Vaters.", q: "Das ist das Büro ___ Chefs.", opts: ["dem", "den", "des"], ans: 2 },
+  { num: 9, lvl: "B1", title: "Präpositionen mit Genitiv (wegen, trotz)", rule: "wegen (sababli), trotz (qaramay), während (davomida).", q: "___ des Regens bleiben wir hier.", opts: ["Wegen", "Weil", "Mit"], ans: 0 },
+  { num: 10, lvl: "B1", title: "Konjunktiv II (boshlang‘ich)", rule: "würde + Infinitiv, hätte, wäre, könnte.", q: "Ich ___ gern einen Tee.", opts: ["hätte", "habe", "hatte"], ans: 0 },
+  // B2 (8 dars)
+  { num: 1, lvl: "B2", title: "Kengaytirilgan Konjunktiv II", rule: "O‘tgan zamon sharti: hätte/wäre + Partizip II.", q: "Wenn ich Zeit gehabt ___, wäre ich gekommen.", opts: ["habe", "hätte", "hatte"], ans: 1 },
+  { num: 2, lvl: "B2", title: "Passiv mit Modalverben", rule: "muss/kann + Partizip II + werden.", q: "Das Problem muss gelöst ___.", opts: ["werden", "wurde", "worden"], ans: 0 },
+  { num: 3, lvl: "B2", title: "Zweiteilige Konnektoren", rule: "sowohl...als auch, weder...noch, entweder...oder, nicht nur...sondern auch.", q: "Er spricht ___ Deutsch als auch Englisch.", opts: ["sowohl", "weder", "entweder"], ans: 0 },
+  { num: 4, lvl: "B2", title: "Partizip I va Partizip II sifat sifatida", rule: "der lachende Junge (I), das gekaufte Buch (II).", q: "Das ___ Kind schläft.", opts: ["spielende", "gespielte", "spielen"], ans: 0 },
+  { num: 5, lvl: "B2", title: "Indirekte Rede (Konjunktiv I)", rule: "Er sagt, er sei krank / er habe Zeit.", q: "Sie sagte, sie ___ keine Zeit.", opts: ["habe", "hat", "hätte"], ans: 0 },
+  { num: 6, lvl: "B2", title: "Nomen-Verb-Verbindungen", rule: "eine Entscheidung treffen, eine Frage stellen, Platz nehmen.", q: "Wir müssen eine Entscheidung ___.", opts: ["machen", "treffen", "tun"], ans: 1 },
+  { num: 7, lvl: "B2", title: "je ... desto / umso", rule: "Je mehr man lernt, desto besser spricht man.", q: "Je schneller, ___ besser.", opts: ["desto", "als", "wie"], ans: 0 },
+  { num: 8, lvl: "B2", title: "es-Sätze va Vorfeld-es", rule: "Es freut mich, dass... / Es gibt...", q: "___ freut mich, Sie zu sehen.", opts: ["Es", "Das", "Er"], ans: 0 },
+  // C1 (6 dars)
+  { num: 1, lvl: "C1", title: "Nominalisierung (Otlashish)", rule: "Fe‘l/sifatni otga aylantirish: beim Lesen, zur Lösung.", q: "___ Lesen lernt man viel.", opts: ["Beim", "In", "Auf"], ans: 0 },
+  { num: 2, lvl: "C1", title: "Partizipialattribute (kengaytirilgan)", rule: "der in Berlin lebende Student.", q: "Die ___ Lösung ist nachhaltig.", opts: ["gefundene", "finden", "gefunden"], ans: 0 },
+  { num: 3, lvl: "C1", title: "Subjektive Modalverben", rule: "Er muss/dürfte/könnte zu Hause sein (taxmin).", q: "Er ___ wohl krank sein.", opts: ["dürfte", "darf", "durfte"], ans: 0 },
+  { num: 4, lvl: "C1", title: "Modalpartikeln (doch, ja, eben, halt)", rule: "Nutqqa hissiyot va tabiiylik beruvchi yuklamalar.", q: "Das ist ___ klar!", opts: ["doch", "ob", "weil"], ans: 0 },
+  { num: 5, lvl: "C1", title: "Konzessive & Kausale Präpositionen", rule: "ungeachtet, aufgrund, infolge (+Genitiv).", q: "___ des Wetters fand das Fest statt.", opts: ["Ungeachtet", "Wegen", "Für"], ans: 0 },
+  { num: 6, lvl: "C1", title: "Passiversatzformen", rule: "sein + zu + Infinitiv, sich lassen + Infinitiv, -bar.", q: "Das Problem lässt sich leicht ___.", opts: ["lösen", "gelöst", "zu lösen"], ans: 0 }
 ];
 
 let state = {
