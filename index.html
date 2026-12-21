@@ -150,6 +150,7 @@
         <button id="btn-lat" class="active" onclick="setScript('latin')">Lotin</button>
         <button id="btn-cyr" onclick="setScript('cyrillic')">Кирилл</button>
       </div>
+      <button class="lvl-chip" style="padding:5px 10px" onclick="shareApp()" title="Ulashish">📤</button>
       <div class="streak-pill">🔥 <span id="streak-val">1</span></div>
     </div>
   </header>
@@ -247,6 +248,22 @@ function speak(text) {
   u.lang = 'de-DE';
   u.rate = 0.92;
   window.speechSynthesis.speak(u);
+}
+
+
+async function shareApp() {
+  const url = "https://liontigersurgery-ai.github.io/deutschuz-app/";
+  const title = "DeutschUz — Nemis tilini o‘rganing (A1–C1)";
+  const text = "5 620 ta so‘z va 88 ta grammatika darsi (A1–C1) — bepul!";
+  if (navigator.share) {
+    try { await navigator.share({ title, text, url }); return; } catch(e) {}
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    alert(toCyr("Havola nusxalandi: ") + url);
+  } catch(e) {
+    prompt(toCyr("Havolani nusxalang:"), url);
+  }
 }
 
 function setScript(s) {
