@@ -327,8 +327,25 @@ function toCyrHtml(htmlStr) {
   return htmlStr.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => tag ? tag : toCyr(text));
 }
 
-function getDetailedRule(g) {
-  return toCyrHtml(g.explanation || "");
+function splitExplanationCards(g) {
+  const raw = toCyrHtml(g.explanation || "");
+  const tableMatch = raw.match(/<table[\s\S]*?<\/table>/i);
+  if (tableMatch) {
+    const idx = raw.indexOf(tableMatch[0]);
+    const before = raw.slice(0, idx).replace(/(<br\s*\/?>\s*)+$/i, "").trim();
+    const tableHtml = tableMatch[0];
+    const after = raw.slice(idx + tableMatch[0].length).replace(/^(<br\s*\/?>\s*)+/i, "").trim();
+    return { summary: before, table: tableHtml, details: after };
+  }
+  const parts = raw.split(/<br\s*\/?>\s*<br\s*\/?>/i);
+  if (parts.length >= 2) {
+    return {
+      summary: parts[0].trim(),
+      table: "",
+      details: parts.slice(1).join("<br><br>").trim()
+    };
+  }
+  return { summary: raw, table: "", details: "" };
 }
 
 function getExamplesForLesson(g) {
@@ -486,16 +503,32 @@ function render() {
       const key = `${g.lvl}_${g.num}`;
       const chosen = state.quizAns[key];
       const examples = getExamplesForLesson(g);
+      const sec = splitExplanationCards(g);
       root.innerHTML = `
         <button class="lvl-chip" style="margin-bottom:12px" onclick="state.activeGrammar=null;render()">← ${toCyr('Grammatikaga qaytish')}</button>
-        <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-            <b style="font-size:18px">${g.num}. ${toCyr(g.title)}</b>
-            <span class="badge der">${g.lvl}</span>
+
+        <div style="margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border)">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
+            <div style="font-size:22px;font-weight:800;line-height:1.25">${g.num}. ${toCyr(g.title)}</div>
+            <span class="badge der" style="flex-shrink:0;margin-top:4px">${g.lvl}</span>
           </div>
-          <div style="font-weight:700;color:var(--primary);margin-bottom:6px">${toCyr('Batafsil qoida')}</div>
-          <div style="font-size:15px;line-height:1.6;color:var(--text)">${toCyr(g.rule)}</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:6px">DeutschUz · ${g.lvl} ${toCyr('daraja · 20 ta misol')}</div>
         </div>
+
+        <div class="card" style="border:1px solid var(--border);box-shadow:none;line-height:1.65;font-size:14.5px">
+          ${sec.summary}
+        </div>
+
+        ${sec.table ? `
+        <div class="card" style="border:1px solid var(--border);box-shadow:none;overflow-x:auto">
+          ${sec.table}
+        </div>` : ''}
+
+        ${sec.details ? `
+        <div class="card" style="border:1px solid var(--border);box-shadow:none;line-height:1.65;font-size:14.5px">
+          <div style="color:var(--muted);font-size:13px;font-weight:600;margin-bottom:8px">${toCyr('Batafsil')}</div>
+          ${sec.details}
+        </div>` : ''}
 
         <div class="card">
           <div style="font-weight:700;margin-bottom:10px">${toCyr('20 ta misol (talaffuz bilan)')}</div>
