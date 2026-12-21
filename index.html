@@ -252,7 +252,7 @@ function speak(text) {
 
 
 async function shareApp() {
-  const url = "https://liontigersurgery-ai.github.io/deutschuz-app/";
+  const url = window.location.href.split("#")[0];
   const title = "DeutschUz — Nemis tilini o‘rganing (A1–C1)";
   const text = "5 620 ta so‘z va 88 ta grammatika darsi (A1–C1) — bepul!";
   if (navigator.share) {
